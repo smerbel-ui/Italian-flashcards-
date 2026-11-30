@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-30",
     "total_patterns_tracked": 30,
     "language": "Italian"
   },
@@ -56,14 +56,14 @@
       "subcategory": "past_tenses",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-11-24",
-      "last_occurred": "2026-11-24",
-      "next_review": "2026-11-25",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "ho tanti più soldi / ho molto fame / non tanti ristoranti sono aperti",
@@ -88,6 +88,12 @@
           "correct": "A volte andavamo in campeggio",
           "context": "One slip in the summers turn; the Christmas turn had 10/10 verbs in the imperfetto",
           "date": "2026-11-24"
+        },
+        {
+          "incorrect": "non facevamo il lavoro in giardino e guardavamo un film",
+          "correct": "non abbiamo lavorato in giardino e abbiamo guardato un film",
+          "context": "Now OVER-using the imperfetto for completed single events; taught the film test (scenery vs plot)",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""
@@ -97,21 +103,15 @@
       "subcategory": "agreement",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-24",
-      "last_occurred": "2026-11-24",
-      "next_review": "2026-11-25",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "tantissimi genti / molto fame",
-          "correct": "tantissima gente / molta fame",
-          "context": "gente is singular feminine; fame is feminine",
-          "date": "2026-11-17"
-        },
         {
           "incorrect": "il colazione",
           "correct": "la colazione",
@@ -135,6 +135,12 @@
           "correct": "la gente non festeggiava / la famiglia era tedesca",
           "context": "gente and famiglia are singular, so the verb is singular (gente first came up in session 1)",
           "date": "2026-11-24"
+        },
+        {
+          "incorrect": "i nostri decorazioni",
+          "correct": "le nostre decorazioni",
+          "context": "-zione feminine, repeated",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""
@@ -266,21 +272,15 @@
       "subcategory": "false_friends",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "dinari / germanico / pesche / un po piatti / così gnocchi",
-          "correct": "soldi / tedesco / pesce / alcuni piatti / come gli gnocchi",
-          "context": "Word choice errors across the session",
-          "date": "2026-11-17"
-        },
         {
           "incorrect": "il remoto / Finalmente (lastly) / Primo / prima volte",
           "correct": "il telecomando / Infine / Prima di tutto / all'inizio",
@@ -304,6 +304,12 @@
           "correct": "programmi / le decorazioni / parco per cani / con un mio amico",
           "context": "Weekend plans",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "troppo molto / ho passato con un amico / parco di cane / non puliva (dirty) / il mio amico (a friend of mine)",
+          "correct": "molto / ho passato la giornata con / parco per cani / è tornato sporchissimo / un mio amico",
+          "context": "Weekend recap",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""
@@ -693,14 +699,14 @@
       "subcategory": "prepositions",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "andavamo dalla spiaggia / dall'isola di Fraser Island",
@@ -713,6 +719,12 @@
           "correct": "Andavamo in spiaggia / in montagna",
           "context": "Wrong in review rounds 1 and 2, but correct in free speech (in giardino, in un locale). Taught the 'who?' test.",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "Vado di mia mamma e di montagna",
+          "correct": "Vado da mia mamma e in montagna",
+          "context": "Review round",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""
@@ -774,20 +786,26 @@
       "subcategory": "connectors",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Millie ha una cena, siccome vado in un locale",
           "correct": "Millie ha una cena, quindi vado in un locale",
           "context": "siccome = since (cause); quindi = so (result)",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "qualcuno (for quindi)",
+          "correct": "quindi",
+          "context": "Hook: Penso, quindi sono",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""

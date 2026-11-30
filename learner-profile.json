@@ -12,10 +12,10 @@
     "timeline": "2+ years"
   },
   "profile_created": "2026-11-17",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-30",
   "current_streak_days": 1,
-  "total_sessions": 7,
-  "total_study_minutes": 145,
+  "total_sessions": 8,
+  "total_study_minutes": 165,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -25,15 +25,15 @@
     },
     "speaking": {
       "current_level": 1,
-      "confidence": 27,
-      "last_practiced": "2026-11-26",
-      "total_practice_time": 60
+      "confidence": 49,
+      "last_practiced": "2026-11-30",
+      "total_practice_time": 72
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 55,
-      "last_practiced": "2026-11-26",
-      "total_practice_time": 58
+      "confidence": 60,
+      "last_practiced": "2026-11-30",
+      "total_practice_time": 66
     },
     "reading": {
       "current_level": 1,

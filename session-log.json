@@ -2,7 +2,7 @@
   "metadata": {
     "language": "Italian",
     "learner_name": "Sam",
-    "total_sessions": 7
+    "total_sessions": 8
   },
   "sessions": [
     {
@@ -253,6 +253,42 @@
         "Encourage 10-min daily reviews: backlog of 90+ items"
       ],
       "notes": "Missed 25 Nov. Wife is Millie. Weekend: gardening, helping with chores, Millie's dinner while Sam goes to a bar with a friend, dog park with Eddie if no rain, hanging Christmas decorations on Sunday. Never-reviewed items fade fast; the review backlog is large (92).",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-008",
+      "date": "2026-11-30",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary",
+        "speaking"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 11,
+      "accuracy": 0.727,
+      "score_breakdown": {
+        "vocabulary": 0.7,
+        "speaking": 1.0
+      },
+      "topics_covered": [
+        "spaced_review",
+        "weekend_recap",
+        "passato_prossimo_vs_imperfetto"
+      ],
+      "breakthroughs": [
+        "Best first review round ever (7.5/10) after a 4-day gap: second exposures stick",
+        "siccome and un mio amico used correctly in free speech",
+        "Used the irregular participle 'appeso' immediately",
+        "Mixing both past tenses in one narrative"
+      ],
+      "focus_next_session": [
+        "Film test: imperfetto = scenery, passato prossimo = plot",
+        "-zione = feminine (le decorazioni)",
+        "quindi",
+        "Keep sessions review-focused to shrink the backlog (106)"
+      ],
+      "notes": "4-day gap. Weekend: cleaned the whole house, hung Christmas decorations, rain so no gardening and watched a film; Sunday Millie worked and Sam spent the day with a friend; dog park with Eddie, who came back filthy. Best overall session accuracy so far.",
       "achievements_earned": [],
       "streak_day": 1
     }

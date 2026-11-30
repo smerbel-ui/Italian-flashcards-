@@ -1,8 +1,8 @@
 {
   "metadata": {
     "algorithm": "SM-2",
-    "last_updated": "2026-11-26",
-    "total_items_tracked": 109,
+    "last_updated": "2026-11-30",
+    "total_items_tracked": 111,
     "language": "Italian"
   },
   "daily_limits": {
@@ -15,6 +15,7 @@
       "vocab_valigia",
       "vocab_cupola",
       "vocab_soldi",
+      "vocab_tedesco",
       "vocab_un_misto",
       "vocab_alcuni",
       "vocab_mi_ricorda",
@@ -27,10 +28,12 @@
       "vocab_le_tombe",
       "vocab_salato",
       "grammar_gli_le",
+      "grammar_piacere_agreement",
       "grammar_auxiliary_essere_avere",
-      "grammar_imperfetto_vs_passato_prossimo",
+      "grammar_piacere_construction",
       "grammar_noun_gender_agreement",
       "grammar_prepositions_articulated",
+      "grammar_comparative_piu_migliore",
       "grammar_reflexive_chiamarsi",
       "vocab_word_choice",
       "reading_incomplete_answers",
@@ -69,8 +72,10 @@
       "vocab_da_persona",
       "vocab_giocare_a",
       "vocab_vinto",
-      "vocab_passare_tempo",
+      "vocab_partita",
       "vocab_lo_scorso",
+      "vocab_fare_passeggiata",
+      "vocab_invece_di_inf",
       "vocab_piu_bravo_di",
       "vocab_suoceri",
       "vocab_non_so_come_si_dice",
@@ -78,31 +83,30 @@
       "vocab_galline",
       "vocab_tranquillo",
       "grammar_chiamarsi_forms",
-      "grammar_tutti_i_miei",
       "grammar_da_plus_person",
       "grammar_giocare_a",
       "grammar_comparative_di",
       "grammar_e_vs_è",
       "grammar_word_order_misc",
-      "vocab_andare_in_campeggio",
-      "vocab_gamberi",
-      "grammar_nationalities_lowercase",
-      "vocab_zii"
-    ],
-    "tomorrow": [
-      "grammar_zione_feminine",
-      "vocab_partita",
-      "vocab_fare_passeggiata",
-      "vocab_invece_di_inf",
       "vocab_vigilia_natale",
       "vocab_aprire_regali",
       "vocab_diverso_da",
       "vocab_gavettoni",
-      "vocab_siccome",
       "vocab_venire_da_noi",
+      "vocab_andare_in_campeggio",
+      "vocab_gamberi",
+      "grammar_nationalities_lowercase",
+      "vocab_zii",
+      "grammar_verb_person_agreement",
+      "vocab_locale",
+      "grammar_pensare_not_reflexive"
+    ],
+    "tomorrow": [
+      "grammar_zione_feminine",
+      "vocab_passare_tempo",
+      "vocab_siccome",
       "grammar_places_prepositions",
       "grammar_da_overgeneralised_to_places",
-      "grammar_verb_person_agreement",
       "vocab_programmi",
       "vocab_faccende_casa",
       "vocab_appendere_decorazioni",
@@ -111,16 +115,14 @@
       "vocab_un_mio_amico",
       "grammar_non_verb_niente",
       "grammar_days_no_preposition",
-      "vocab_locale",
       "vocab_siccome_vs_quindi",
-      "grammar_pensare_not_reflexive"
+      "vocab_sporco",
+      "grammar_appeso"
     ],
     "this_week": [
-      "vocab_tedesco",
-      "grammar_piacere_agreement",
-      "grammar_piacere_construction",
-      "grammar_comparative_piu_migliore",
-      "grammar_negation_non"
+      "grammar_imperfetto_vs_passato_prossimo",
+      "grammar_negation_non",
+      "grammar_tutti_i_miei"
     ],
     "later": [
       "vocab_piovere",
@@ -815,16 +817,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-11-17",
-      "due_date": "2026-11-25",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.04,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-06",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.9,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-24",
-      "last_quality": 4,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 3,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -840,6 +842,11 @@
         {
           "date": "2026-11-24",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "quality": 3,
           "score": 0
         }
       ]
@@ -1829,16 +1836,16 @@
       "category": "noun_gender",
       "difficulty": "A2",
       "created_date": "2026-11-22",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.04,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 1.72,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -1849,6 +1856,11 @@
         {
           "date": "2026-11-26",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -2009,21 +2021,26 @@
       "category": "verbs",
       "difficulty": "A2",
       "created_date": "2026-11-23",
-      "due_date": "2026-11-25",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-24",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-11-24",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -2285,21 +2302,26 @@
       "category": "word_order",
       "difficulty": "A2",
       "created_date": "2026-11-23",
-      "due_date": "2026-11-25",
-      "interval_days": 1,
-      "repetitions": 1,
+      "due_date": "2026-12-06",
+      "interval_days": 6,
+      "repetitions": 2,
       "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-24",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-11-24",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "quality": 4,
           "score": 0
         }
       ]
@@ -2520,21 +2542,26 @@
       "category": "connectors",
       "difficulty": "B1",
       "created_date": "2026-11-24",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.18,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-11-26",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -2574,20 +2601,25 @@
       "category": "prepositions",
       "difficulty": "A2",
       "created_date": "2026-11-24",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.18,
+      "easiness_factor": 1.86,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-26",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2026-11-30",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-11-26",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
           "quality": 2,
           "score": 0
         }
@@ -2681,20 +2713,25 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-11-24",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.18,
+      "easiness_factor": 1.86,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
-      "last_reviewed": "2026-11-26",
+      "consecutive_incorrect": 3,
+      "last_reviewed": "2026-11-30",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-11-26",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-30",
           "quality": 2,
           "score": 0
         }
@@ -2735,17 +2772,24 @@
       "category": "plans",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_faccende_casa": {
       "id": "vocab_faccende_casa",
@@ -2755,17 +2799,24 @@
       "category": "home",
       "difficulty": "B1",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_appendere_decorazioni": {
       "id": "vocab_appendere_decorazioni",
@@ -2775,17 +2826,24 @@
       "category": "holidays",
       "difficulty": "B1",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 4,
+          "score": 0
+        }
+      ]
     },
     "vocab_quindi": {
       "id": "vocab_quindi",
@@ -2795,17 +2853,24 @@
       "category": "connectors",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 1.96,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 2,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 1,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 1,
+          "score": 0
+        }
+      ]
     },
     "vocab_parco_per_cani": {
       "id": "vocab_parco_per_cani",
@@ -2815,17 +2880,24 @@
       "category": "places",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-11-30",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "low"
+      "total_reviews": 1,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "vocab_un_mio_amico": {
       "id": "vocab_un_mio_amico",
@@ -2835,17 +2907,24 @@
       "category": "people",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "grammar_non_verb_niente": {
       "id": "grammar_non_verb_niente",
@@ -2855,17 +2934,24 @@
       "category": "negation",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 2,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "grammar_days_no_preposition": {
       "id": "grammar_days_no_preposition",
@@ -2875,17 +2961,24 @@
       "category": "prepositions",
       "difficulty": "A2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 1,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_locale": {
       "id": "vocab_locale",
@@ -2915,17 +3008,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2026-12-01",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-26",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2026-11-30",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-30",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "grammar_pensare_not_reflexive": {
       "id": "grammar_pensare_not_reflexive",
@@ -2946,6 +3046,46 @@
       "mastery_level": 0,
       "total_reviews": 0,
       "priority": "high"
+    },
+    "vocab_sporco": {
+      "id": "vocab_sporco",
+      "type": "vocabulary",
+      "content": "sporco / sporchissimo",
+      "answer": "dirty / filthy",
+      "category": "descriptions",
+      "difficulty": "A2",
+      "created_date": "2026-11-30",
+      "due_date": "2026-12-01",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 1,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "grammar_appeso": {
+      "id": "grammar_appeso",
+      "type": "grammar",
+      "content": "appendere → abbiamo appeso",
+      "answer": "to hang → we hung (irregular participle)",
+      "category": "participles",
+      "difficulty": "B1",
+      "created_date": "2026-11-30",
+      "due_date": "2026-12-01",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-30",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
     }
   },
   "algorithm_notes": {
