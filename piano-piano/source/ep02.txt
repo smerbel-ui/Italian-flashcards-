@@ -1,0 +1,57 @@
+it: Il ragazzo del porto
+en: The Boy at the Harbour
+new: il; barca; ragazzo; porto; blu; scusa; grazie; e
+grammar: Il and la
+body: Every Italian noun is either masculine or feminine. Most nouns ending in -o are masculine and take *il*. Most nouns ending in -a are feminine and take *la*. A few, like *mare*, you simply get used to.
+hook: He comes in every morning at seven, and from tomorrow it's Tess who makes the coffee.
+teaser: Tomorrow: Tess, a coffee machine, and two white jars with no labels.
+---
+The voice belongs to a [ragazzo]. He is standing at the end of the [porto] with a paintbrush in his hand, and he is staring at the [barca] as if somebody has died.
+"[La barca]<The boat>!" he says. "§[La barca è blu]<The boat is blue>!"
+Tess looks down at her dress. "I know [la barca è blu]<the boat is blue>," she says. "Now I am [blu] too."
+
+She tries to remember her Italian. She downloaded an app for the plane. She did one lesson, and then she watched a film about a dog.
+"[Scusa]," she says.
+It is the right word. [Il ragazzo]<The boy> does not look impressed.
+"[Scusa, scusa, scusa]<Sorry, sorry, sorry>." She waves a hand at the whole disaster. "[La barca]<The boat>. [Scusa]."
+
+[Il ragazzo]<The boy> walks slowly around her. He doesn't ask if she is all right. He bends down and studies the side of [la barca]<the boat>, where there is now a smooth, pale shape in the paint. It is, without any doubt, the shape of Tess.
+He shuts his eyes for a moment.
+"[Bello{lovely}]," he says.
+She has only been in Italy for three hours, but she knows sarcasm when she hears it.
+
+"[Sono Tess]<I'm Tess>," she says, because her mother raised her properly, and she holds out her hand. Her [blu] hand.
+[Il ragazzo]<The boy> looks at the hand. He looks at [la barca]<the boat>. He keeps his own hands exactly where they are, and says something long and fast. Tess catches [barca], [e], [blu], [mare], and one word that is probably not in the app.
+
+She has very little Italian left, so she uses all of it.
+"[Grazie]," says Tess.
+He looks up. For a second he seems more confused than angry. "[Grazie]?"
+"[No]! [No, scusa]<No, sorry>. Not [grazie]. [Scusa e]<Sorry and>... [ciao{bye}]."
+"[Ciao{bye}]," says [il ragazzo]<the boy>, in the voice of a man closing a door. He has already turned back to [la barca]<the boat>.
+
+It is a long walk home in a [blu] dress. §[Il porto è bello]<The harbour is beautiful> in the evening, and the whole town has come out to look at it. They look at [il porto, il mare e]<the harbour, the sea and> Tess. The old man on the bench lifts his hat again. Then he sees the stripe.
+"[È{it is} blu]<It's blue>," he tells her helpfully.
+"[Sì]," says Tess. "[Grazie]."
+Two little girls follow her as far as the church. A woman on a balcony calls across to a woman on another balcony. By the time Tess reaches the café, [la zia]<her aunt> is already at the door.
+
+Rosa looks at the dress for a long time. She puts one hand over her mouth.
+"[La barca]<The boat>," says Tess.
+"[La barca blu]<The blue boat>? At the end of [il porto]<the harbour>?"
+"[Sì, zia]<Yes, Aunt Rosa>."
+"And you sat on it."
+"I sat on it."
+"[E il ragazzo]<And the boy>?"
+"He was there. [Sì]."
+[Zia Rosa]<Aunt Rosa> laughs until she has to hold on to a chair. She laughs until she cries. Then she makes more [caffè], because that is what she does with every feeling.
+
+"[Scusa]," says Rosa, wiping her eyes. "[Scusa, Tess]<Sorry, Tess>. Drink your [caffè], and I will tell you about [il ragazzo]<the boy>."
+"He hates me."
+"[No, no]<No, no>. He is only careful. He is careful with [il porto]<the harbour>, careful with [la barca]<the boat>, and very careful with his words."
+"Does he have a name?"
+"Luca." Her [zia] is smiling in a way that Tess does not trust at all. "You will see him again. He comes in every morning at seven."
+"Every morning? What for?"
+"For [il caffè]<the coffee>," says Rosa. "[E]<And>, from tomorrow, the person who makes [il caffè]<the coffee> is you."
+---
+Q: What is the boy most worried about? | Tess's dress | *His boat | The cat
+Q: What does Tess say to him by mistake? | *Thank you | Good night | Beautiful
+Q: When will Tess see Luca again? | Never, she hopes | On Sunday | *Tomorrow morning at seven

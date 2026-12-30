@@ -1,0 +1,816 @@
+{
+ "schemaVersion": 1,
+ "episode": 1,
+ "title": {
+  "it": "La barca blu",
+  "en": "The Blue Boat"
+ },
+ "newWords": [
+  {
+   "lemma": "ciao",
+   "pos": "greeting",
+   "meaning": "hi, bye"
+  },
+  {
+   "lemma": "sì",
+   "pos": "word",
+   "meaning": "yes"
+  },
+  {
+   "lemma": "no",
+   "pos": "word",
+   "meaning": "no"
+  },
+  {
+   "lemma": "essere",
+   "pos": "verb",
+   "meaning": "to be"
+  },
+  {
+   "lemma": "zia",
+   "pos": "noun",
+   "meaning": "aunt"
+  },
+  {
+   "lemma": "caffè",
+   "pos": "noun",
+   "meaning": "coffee"
+  },
+  {
+   "lemma": "mare",
+   "pos": "noun",
+   "meaning": "sea"
+  },
+  {
+   "lemma": "bello",
+   "pos": "adjective",
+   "meaning": "beautiful"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "The last bus leaves Tess at the edge of the sea. There is no station and no sign, only a low white wall and a great deal of blue. The driver puts her suitcase on the road, points at the water and says, very seriously, “Beautiful.”\n“Yes, yes,” says Tess. “It’s beautiful.”\nThat is most of her Italian gone already.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "The last bus leaves Tess at the edge of the sea.",
+     "tokens": [
+        {"text":"The last bus leaves","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"at the edge of the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "There is no station and no sign, only a low white wall and a great deal of blue.",
+     "tokens": [
+        {"text":"There is no station and no sign, only a low white wall and a great deal of blue","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "The driver puts her suitcase on the road, points at the water and says, very seriously, “Beautiful.”",
+     "tokens": [
+        {"text":"The driver puts her suitcase on the road, points at the water and says, very seriously","lang":"en","post":", "},
+        {"text":"Bello","lang":"it","lemma":"bello","meaning":"beautiful","new":true,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“Yes, yes,” says Tess.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":true,"pre":"“","post":", "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "“It’s beautiful.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":true,"pre":"“","post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "That is most of her Italian gone already.",
+     "tokens": [
+        {"text":"That is most of her Italian gone already","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "She is twenty-four. She has one suitcase, one white dress that was a bad idea for travelling, and a return ticket for the first of September. In Perth there is a job waiting for her, with a desk and a plastic name badge. Everyone is very pleased about it. Tess tells people that she is pleased too.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "She is twenty-four.",
+     "tokens": [
+        {"text":"She is twenty-four","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "She has one suitcase, one white dress that was a bad idea for travelling, and a return ticket for the first of September.",
+     "tokens": [
+        {"text":"She has one suitcase, one white dress that was a bad idea for travelling, and a return ticket for the first of September","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "In Perth there is a job waiting for her, with a desk and a plastic name badge.",
+     "tokens": [
+        {"text":"In","lang":"en","post":" "},
+        {"text":"Perth","lang":"name","post":" "},
+        {"text":"there is a job waiting for her, with a desk and a plastic name badge","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "Everyone is very pleased about it.",
+     "tokens": [
+        {"text":"Everyone is very pleased about it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "Tess tells people that she is pleased too.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"tells people that she is pleased too","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "“Hi! Hi, hi!”\nA small woman in an apron runs out of the café with her arms open.\n“You’re Tess! Yes?”\n“Yes, I’m Tess.”\n“I’m Aunt Rosa!”\nThen there is a hug. It smells of sugar and it lasts for some time.\n“You call me aunt,” says Rosa. “Not Aunt Rosa. Aunt Rosa sounds like a woman with nine cats.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "“Hi!",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":true,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Hi, hi!”",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"post":", "},
+        {"text":"ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "A small woman in an apron runs out of the café with her arms open.",
+     "tokens": [
+        {"text":"A small woman in an apron runs out of the café with her arms open","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“You’re Tess!",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Yes?”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“Yes, I’m Tess.”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“I’m Aunt Rosa!”",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":true,"post":" "},
+        {"text":"Rosa","lang":"name","post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "Then there is a hug.",
+     "tokens": [
+        {"text":"Then there is a hug","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "It smells of sugar and it lasts for some time.",
+     "tokens": [
+        {"text":"It smells of sugar and it lasts for some time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“You call me aunt,” says Rosa.",
+     "tokens": [
+        {"text":"You call me","lang":"en","pre":"“","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "“Not Aunt Rosa.",
+     "tokens": [
+        {"text":"Not Aunt","lang":"en","pre":"“","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "Aunt Rosa sounds like a woman with nine cats.”",
+     "tokens": [
+        {"text":"Aunt","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"sounds like a woman with nine cats","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Rosa was born in Fremantle, on the same street as Tess’s mother. Long ago she came to Porto Sereno for one summer, and nobody in the family has ever explained why she stayed. When Tess asks, her aunt puts a cup down in front of her.\n“Coffee,” says Rosa.\nIt is tiny. Tess looks into it. “Is there more?”\n“No, no. This is coffee. The thing you drink in Perth is soup.”\nTess tries it. It is like being shouted at by something wonderful. “It’s beautiful!”\n“The sea is beautiful,” says Rosa kindly. “The coffee is… never mind. Tomorrow.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Rosa was born in Fremantle, on the same street as Tess’s mother.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"was born in","lang":"en","post":" "},
+        {"text":"Fremantle","lang":"name","post":", "},
+        {"text":"on the same street as","lang":"en","post":" "},
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"mother","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "Long ago she came to Porto Sereno for one summer, and nobody in the family has ever explained why she stayed.",
+     "tokens": [
+        {"text":"Long ago she came to","lang":"en","post":" "},
+        {"text":"Porto Sereno","lang":"name","post":" "},
+        {"text":"for one summer, and nobody in the family has ever explained why she stayed","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "When Tess asks, her aunt puts a cup down in front of her.",
+     "tokens": [
+        {"text":"When","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"asks, her","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"puts a cup down in front of her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "“Coffee,” says Rosa.",
+     "tokens": [
+        {"text":"Caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":true,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "newLine": true,
+     "translation": "It is tiny.",
+     "tokens": [
+        {"text":"It is tiny","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "Tess looks into it.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"looks into it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "“Is there more?”",
+     "tokens": [
+        {"text":"Is there more","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "“No, no.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":true,"pre":"“","post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "This is coffee.",
+     "tokens": [
+        {"text":"This is","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "The thing you drink in Perth is soup.”",
+     "tokens": [
+        {"text":"The thing you drink in","lang":"en","post":" "},
+        {"text":"Perth","lang":"name","post":" "},
+        {"text":"is soup","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "Tess tries it.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"tries it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "It is like being shouted at by something wonderful.",
+     "tokens": [
+        {"text":"It is like being shouted at by something wonderful","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "“It’s beautiful!”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“The sea is beautiful,” says Rosa kindly.",
+     "tokens": [
+        {"text":"The","lang":"en","pre":"“","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"kindly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "“The coffee is… never mind.",
+     "tokens": [
+        {"text":"The","lang":"en","pre":"“","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"… "},
+        {"text":"never mind","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "Tomorrow.”",
+     "tokens": [
+        {"text":"Tomorrow","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "There is bread, there are tomatoes, and there is a second coffee that Tess did not ask for. Her aunt asks about the flight, the bus and her mother. She does not ask about the job. Tess notices this and loves her for it.\n“Now go,” says Rosa. “Go and see the sea before the light is gone. Yes?”\n“Yes, Aunt Rosa, yes!”\n“Bye, Tess!”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "There is bread, there are tomatoes, and there is a second coffee that Tess did not ask for.",
+     "tokens": [
+        {"text":"There is bread, there are tomatoes, and there is a second","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"that","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"did not ask for","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "Her aunt asks about the flight, the bus and her mother.",
+     "tokens": [
+        {"text":"Her","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"asks about the flight, the bus and her mother","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "She does not ask about the job.",
+     "tokens": [
+        {"text":"She does not ask about the job","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "Tess notices this and loves her for it.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"notices this and loves her for it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“Now go,” says Rosa.",
+     "tokens": [
+        {"text":"Now go,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "“Go and see the sea before the light is gone.",
+     "tokens": [
+        {"text":"Go and see the","lang":"en","pre":"“","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"before the light is gone","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "Yes?”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "newLine": true,
+     "translation": "“Yes, Aunt Rosa, yes!”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":", "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "“Bye, Tess!”",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"bye","new":false,"pre":"“","post":", "},
+        {"text":"Tess","lang":"name","post":"!”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "The harbour is gold at this time of day. The boats knock gently against each other. An old man on a bench lifts his hat.\n“Hi, hi.”\n“Hi!” says Tess, and feels that she has passed an exam. A thin orange cat is sitting on the wall. “Hi, handsome,” she tells it. The cat is not interested.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "The harbour is gold at this time of day.",
+     "tokens": [
+        {"text":"The harbour is gold at this time of day","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "The boats knock gently against each other.",
+     "tokens": [
+        {"text":"The boats knock gently against each other","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "An old man on a bench lifts his hat.",
+     "tokens": [
+        {"text":"An old man on a bench lifts his hat","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "newLine": true,
+     "translation": "“Hi, hi.”",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"pre":"“","post":", "},
+        {"text":"ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "newLine": true,
+     "translation": "“Hi!” says Tess, and feels that she has passed an exam.",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"pre":"“","post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"and feels that she has passed an exam","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "A thin orange cat is sitting on the wall.",
+     "tokens": [
+        {"text":"A thin orange cat is sitting on the wall","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "“Hi, handsome,” she tells it.",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"pre":"“","post":", "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"handsome","new":false,"post":",” "},
+        {"text":"she tells it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "The cat is not interested.",
+     "tokens": [
+        {"text":"The cat is not interested","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "The sea is beautiful. It is so beautiful that it makes her chest hurt a little. She thinks about the desk, and the plastic badge, and the first of September. Is she happy? Yes. Well, no. She would like to sit down.",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "The sea is beautiful.",
+     "tokens": [
+        {"text":"The","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "It is so beautiful that it makes her chest hurt a little.",
+     "tokens": [
+        {"text":"It is so","lang":"en","post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"that it makes her chest hurt a little","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "translation": "She thinks about the desk, and the plastic badge, and the first of September.",
+     "tokens": [
+        {"text":"She thinks about the desk, and the plastic badge, and the first of September","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "translation": "Is she happy?",
+     "tokens": [
+        {"text":"Is she happy","lang":"en","post":"?"}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "translation": "Well, no.",
+     "tokens": [
+        {"text":"Well","lang":"en","post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "translation": "She would like to sit down.",
+     "tokens": [
+        {"text":"She would like to sit down","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "At the end of the harbour there is an old wooden boat, upside down, as if it is asleep. It is blue, a deep, shining, perfect blue. Tess sits on it and looks at the sea.\n“I’m Tess,” she tells the water. “I am…” But she doesn’t have the word for what comes next. She isn’t sure that she has it in English.\nFor one whole minute, everything is quiet.",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "At the end of the harbour there is an old wooden boat, upside down, as if it is asleep.",
+     "tokens": [
+        {"text":"At the end of the harbour there is an old wooden boat, upside down, as if it is asleep","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "It is blue, a deep, shining, perfect blue.",
+     "tokens": [
+        {"text":"It is blue, a deep, shining, perfect blue","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "translation": "Tess sits on it and looks at the sea.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sits on it and looks at the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "newLine": true,
+     "translation": "“I’m Tess,” she tells the water.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":",” "},
+        {"text":"she tells the water","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "translation": "“I am…”",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":"…”"}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "translation": "But she doesn’t have the word for what comes next.",
+     "tokens": [
+        {"text":"But she doesn’t have the word for what comes next","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "translation": "She isn’t sure that she has it in English.",
+     "tokens": [
+        {"text":"She isn’t sure that she has it in English","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "newLine": true,
+     "translation": "For one whole minute, everything is quiet.",
+     "tokens": [
+        {"text":"For one whole minute, everything is quiet","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "translation": "“No!”\nThe voice comes from behind her.\n“No, no, no, no!”\nTess knows that word. She puts one hand on the boat to stand up, and the boat is wet. She looks at her hand. Her hand is blue.\nVery slowly, she turns to look at the back of her white dress.",
+   "sentences": [
+    {
+     "id": "p9s1",
+     "translation": "“No!”",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p9s2",
+     "newLine": true,
+     "translation": "The voice comes from behind her.",
+     "tokens": [
+        {"text":"The voice comes from behind her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p9s3",
+     "newLine": true,
+     "translation": "“No, no, no, no!”",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p9s4",
+     "newLine": true,
+     "translation": "Tess knows that word.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"knows that word","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p9s5",
+     "translation": "She puts one hand on the boat to stand up, and the boat is wet.",
+     "tokens": [
+        {"text":"She puts one hand on the boat to stand up, and the boat is wet","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p9s6",
+     "translation": "She looks at her hand.",
+     "tokens": [
+        {"text":"She looks at her hand","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p9s7",
+     "translation": "Her hand is blue.",
+     "tokens": [
+        {"text":"Her hand is blue","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p9s8",
+     "newLine": true,
+     "translation": "Very slowly, she turns to look at the back of her white dress.",
+     "tokens": [
+        {"text":"Very slowly, she turns to look at the back of her white dress","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Sono, sei, è",
+  "body": "The verb “to be” is *essere*. It changes with the person: *sono* is “I am”, *sei* is “you are”, and *è* is “he is”, “she is” or “it is”. Italian usually leaves out “I”, “you” and “it”, because the verb already tells you.",
+  "examples": [
+   {
+    "sentence": "p3s6",
+    "translation": "“Yes, I’m Tess.”"
+   },
+   {
+    "sentence": "p4s13",
+    "translation": "“It’s beautiful!”"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "How long is Tess planning to stay?",
+   "options": [
+    "A week",
+    "Until the first of September",
+    "Forever"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Rosa not ask about?",
+   "options": [
+    "The job in Perth",
+    "The flight",
+    "Tess’s mother"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "Why does someone shout at Tess?",
+   "options": [
+    "She took his seat",
+    "She kicked his cat",
+    "She sat on wet paint"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "“No!” The paint is wet, and so is the back of her dress.",
+ "teaser": "Tomorrow: the owner of the boat, and a very blue walk home."
+}

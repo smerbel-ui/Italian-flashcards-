@@ -1,0 +1,53 @@
+it: La barca blu
+en: The Blue Boat
+new: ciao; sì; no; essere; zia; caffè; mare; bello
+grammar: Sono, sei, è
+body: The verb "to be" is *essere*. It changes with the person: *sono* is "I am", *sei* is "you are", and *è* is "he is", "she is" or "it is". Italian usually leaves out "I", "you" and "it", because the verb already tells you.
+hook: "No!" The paint is wet, and so is the back of her dress.
+teaser: Tomorrow: the owner of the boat, and a very blue walk home.
+---
+The last bus leaves Tess at the edge of the [mare]. There is no station and no sign, only a low white wall and a great deal of blue. The driver puts her suitcase on the road, points at the water and says, very seriously, "[Bello]."
+"[Sì, sì]<Yes, yes>," says Tess. "[È{it is} bello]<It's beautiful>."
+That is most of her Italian gone already.
+
+She is twenty-four. She has one suitcase, one white dress that was a bad idea for travelling, and a return ticket for the first of September. In Perth there is a job waiting for her, with a desk and a plastic name badge. Everyone is very pleased about it. Tess tells people that she is pleased too.
+
+"[Ciao]! [Ciao, ciao]<Hi, hi>!"
+A small woman in an apron runs out of the café with her arms open.
+"[Sei Tess]<You're Tess>! [Sì]?"
+"§[Sì, sono Tess]<Yes, I'm Tess>."
+"[Sono zia Rosa]<I'm Aunt Rosa>!"
+Then there is a hug. It smells of sugar and it lasts for some time.
+"You call me [zia]," says Rosa. "Not Aunt Rosa. Aunt Rosa sounds like a woman with nine cats."
+
+Rosa was born in Fremantle, on the same street as Tess's mother. Long ago she came to Porto Sereno for one summer, and nobody in the family has ever explained why she stayed. When Tess asks, her [zia] puts a cup down in front of her.
+"[Caffè]," says Rosa.
+It is tiny. Tess looks into it. "Is there more?"
+"[No, no]<No, no>. This is [caffè]. The thing you drink in Perth is soup."
+Tess tries it. It is like being shouted at by something wonderful. "§[È{it is} bello]<It's beautiful>!"
+"The [mare è bello]<sea is beautiful>," says Rosa kindly. "The [caffè è]<coffee is>... never mind. Tomorrow."
+
+There is bread, there are tomatoes, and there is a second [caffè] that Tess did not ask for. Her [zia] asks about the flight, the bus and her mother. She does not ask about the job. Tess notices this and loves her for it.
+"Now go," says Rosa. "Go and see the [mare] before the light is gone. [Sì]?"
+"[Sì, zia, sì]<Yes, Aunt Rosa, yes>!"
+"[Ciao{bye}, Tess]<Bye, Tess>!"
+
+The harbour is gold at this time of day. The boats knock gently against each other. An old man on a bench lifts his hat.
+"[Ciao, ciao]<Hi, hi>."
+"[Ciao]!" says Tess, and feels that she has passed an exam. A thin orange cat is sitting on the wall. "[Ciao, bello{handsome}]<Hi, handsome>," she tells it. The cat is not interested.
+
+The [mare è bello]<sea is beautiful>. It is so [bello] that it makes her chest hurt a little. She thinks about the desk, and the plastic badge, and the first of September. Is she happy? [Sì]. Well, [no]. She would like to sit down.
+
+At the end of the harbour there is an old wooden boat, upside down, as if it is asleep. It is blue, a deep, shining, perfect blue. Tess sits on it and looks at the [mare].
+"[Sono Tess]<I'm Tess>," she tells the water. "[Sono]..." But she doesn't have the word for what comes next. She isn't sure that she has it in English.
+For one whole minute, everything is quiet.
+
+"[No]!"
+The voice comes from behind her.
+"[No, no, no, no]<No, no, no, no>!"
+Tess knows that word. She puts one hand on the boat to stand up, and the boat is wet. She looks at her hand. Her hand is blue.
+Very slowly, she turns to look at the back of her white dress.
+---
+Q: How long is Tess planning to stay? | A week | *Until the first of September | Forever
+Q: What does Rosa not ask about? | *The job in Perth | The flight | Tess's mother
+Q: Why does someone shout at Tess? | She took his seat | She kicked his cat | *She sat on wet paint

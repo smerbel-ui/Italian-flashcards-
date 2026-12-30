@@ -1,0 +1,60 @@
+it: Sale
+en: Salt
+new: un; buongiorno; per favore; acqua; cornetto; zucchero; sale; buono; molto
+grammar: Un and una
+body: "A" is *un* for masculine nouns and *una* for feminine nouns: *un caffè*, *una barca*. Before a vowel, *una* becomes *un'*, as in *un'acqua*. The word *molto* means "very" before an adjective, and there it never changes.
+hook: It was salt. He drank the whole cup and never said a word.
+teaser: Tomorrow: Tess makes a friend, and learns what nobody is allowed to touch.
+---
+At half past six Tess ties on an apron, and [zia Rosa]<Aunt Rosa> gives her the lesson.
+"Someone comes in. You say [buongiorno]. They say [buongiorno]. They ask for [un caffè, per_favore]<a coffee, please>. You make [un caffè]<a coffee>. [Grazie, ciao{bye}]<Thank you, bye>, finished."
+"And if they want something else?"
+"They won't. [Un caffè, un cornetto, un'acqua]<A coffee, a croissant, a water>. That is all of Italy before nine o'clock."
+
+The coffee machine is the size of a small car, and it hisses like a car with a problem. Beside it are two white jars with no labels.
+"What are these?"
+"[Zucchero e sale]<Sugar and salt>," says Rosa, who is already walking away. "Don't mix them up."
+"Which one is [lo zucchero]<the sugar>?" Tess calls. But her [zia] is in the kitchen, singing.
+
+The first customer is the old man with the hat.
+"[Buongiorno]!"
+"[Buongiorno]!" says Tess.
+"§[Un caffè e un cornetto, per_favore]<A coffee and a croissant, please>."
+Tess gives him [un'acqua]<a water>. He studies it for a while. "[È{it is} un'acqua]<It's a water>," he says, and because he is a kind man, he drinks it. Then he waits. She brings him [un cornetto]<a croissant>, and he tries it.
+"[Buono]," he says. "[Molto buono]<Very good>. [E il caffè]<And the coffee>?"
+
+In twenty minutes she gives [un cornetto]<a croissant> to a woman who wanted [un'acqua]<a water>, and [un'acqua]<a water> to a dog. She says [scusa] eleven times. She says [grazie] to the coffee machine.
+The old man is in no hurry. He nods at the window, at the [porto] and the [barca blu]<blue boat>. "§[È{it is} una barca molto bella]<It's a very beautiful boat>," he says.
+"[Sì]," says Tess. "I have sat on it."
+
+At seven exactly the door opens, and the café goes quiet. Or perhaps that is only Tess.
+He has paint on his arms. It is [blu], naturally.
+"[Buongiorno]," she says.
+Luca looks at the apron. He looks past her, in case there is somebody else. There is nobody else.
+"[Buongiorno]," he says at last. Then, after a while, "[Un caffè]<A coffee>." And after another while, "[Per_favore]."
+
+Tess wants this one to be perfect. It isn't for him. It's for [zia Rosa]<Aunt Rosa>, and for Australia. She warms the cup. She watches the thin dark line fall into it, and [sì], this time it looks like a real [caffè]. [È{it is} molto bello]<It's very beautiful>.
+Luca points at the jars. "[Zucchero, per_favore]<Sugar, please>."
+"[Zucchero]! [Sì]!" She takes the jar on the left. One spoon. He holds up two fingers. Two spoons.
+"[Molto{a lot of} zucchero]<A lot of sugar>," says Tess. It is nearly a joke. [Il ragazzo]<The boy> nearly smiles, but not quite.
+
+He drinks. He stops.
+Something happens in his face. It is very small, like wind moving over [l'acqua]<the water>. He looks into the cup, and then he looks at Tess, and he goes on looking. His eyes are dark, and there is a tiny spot of [blu] beside the left one. She is holding the spoon with both hands.
+"[È{is it} buono]<Is it good>?" she asks.
+Luca picks up the cup again. He finishes it, all of it, and puts it down as gently as an egg.
+"[Molto buono]<Very good>," he says. "[Grazie]."
+He leaves a coin on the bar, and a [blu] thumbprint on the white cup, and he goes.
+
+"[Zia]<Aunt Rosa>! He said [molto buono]<very good>!" Tess is almost dancing. "He said [grazie]!"
+Rosa comes out of the kitchen. She looks at the cup. She looks at the jar on the left. Then she puts one finger in it and tries it.
+"Tess," she says. "How many spoons?"
+"Two. Why?"
+Rosa tries it again, to be sure.
+"This is not [zucchero]," she says. "[È{it is} sale]<It's salt>."
+Tess turns to look at the cup.
+"[Sale]?" she whispers. "[No]. [Il sale]<The salt>?"
+There isn't one drop left.
+---
+Q: What does the old man get first? | A coffee | A croissant | *A glass of water
+Q: What does Tess put in Luca's coffee? | Sugar | *Salt | Nothing at all
+Q: What does Luca say about the coffee? | *That it's very good | That it's terrible | That it's too hot

@@ -1,0 +1,1013 @@
+{
+ "schemaVersion": 1,
+ "episode": 3,
+ "title": {
+  "it": "Sale",
+  "en": "Salt"
+ },
+ "newWords": [
+  {
+   "lemma": "un",
+   "pos": "word",
+   "meaning": "a, an"
+  },
+  {
+   "lemma": "buongiorno",
+   "pos": "greeting",
+   "meaning": "good morning"
+  },
+  {
+   "lemma": "per favore",
+   "pos": "word",
+   "meaning": "please"
+  },
+  {
+   "lemma": "acqua",
+   "pos": "noun",
+   "meaning": "water"
+  },
+  {
+   "lemma": "cornetto",
+   "pos": "noun",
+   "meaning": "Italian croissant"
+  },
+  {
+   "lemma": "zucchero",
+   "pos": "noun",
+   "meaning": "sugar"
+  },
+  {
+   "lemma": "sale",
+   "pos": "noun",
+   "meaning": "salt"
+  },
+  {
+   "lemma": "buono",
+   "pos": "adjective",
+   "meaning": "good"
+  },
+  {
+   "lemma": "molto",
+   "pos": "word",
+   "meaning": "very, a lot"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "At half past six Tess ties on an apron, and Aunt Rosa gives her the lesson.\n“Someone comes in. You say good morning. They say good morning. They ask for a coffee, please. You make a coffee. Thank you, bye, finished.”\n“And if they want something else?”\n“They won’t. A coffee, a croissant, a water. That is all of Italy before nine o’clock.”",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "At half past six Tess ties on an apron, and Aunt Rosa gives her the lesson.",
+     "tokens": [
+        {"text":"At half past six","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"ties on an apron, and","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"gives her the lesson","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "newLine": true,
+     "translation": "“Someone comes in.",
+     "tokens": [
+        {"text":"Someone comes in","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "You say good morning.",
+     "tokens": [
+        {"text":"You say","lang":"en","post":" "},
+        {"text":"buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "They say good morning.",
+     "tokens": [
+        {"text":"They say","lang":"en","post":" "},
+        {"text":"buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "They ask for a coffee, please.",
+     "tokens": [
+        {"text":"They ask for","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":true,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "You make a coffee.",
+     "tokens": [
+        {"text":"You make","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "Thank you, bye, finished.”",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":", "},
+        {"text":"ciao","lang":"it","lemma":"ciao","meaning":"bye","new":false,"post":", "},
+        {"text":"finished","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "newLine": true,
+     "translation": "“And if they want something else?”",
+     "tokens": [
+        {"text":"And if they want something else","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“They won’t.",
+     "tokens": [
+        {"text":"They won’t","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "A coffee, a croissant, a water.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":true,"post":", "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "That is all of Italy before nine o’clock.”",
+     "tokens": [
+        {"text":"That is all of","lang":"en","post":" "},
+        {"text":"Italy","lang":"name","post":" "},
+        {"text":"before nine o’clock","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "The coffee machine is the size of a small car, and it hisses like a car with a problem. Beside it are two white jars with no labels.\n“What are these?”\n“Sugar and salt,” says Rosa, who is already walking away. “Don’t mix them up.”\n“Which one is the sugar?” Tess calls. But her aunt is in the kitchen, singing.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "The coffee machine is the size of a small car, and it hisses like a car with a problem.",
+     "tokens": [
+        {"text":"The coffee machine is the size of a small car, and it hisses like a car with a problem","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Beside it are two white jars with no labels.",
+     "tokens": [
+        {"text":"Beside it are two white jars with no labels","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“What are these?”",
+     "tokens": [
+        {"text":"What are these","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“Sugar and salt,” says Rosa, who is already walking away.",
+     "tokens": [
+        {"text":"Zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":true,"pre":"“","post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":true,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"who is already walking away","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "“Don’t mix them up.”",
+     "tokens": [
+        {"text":"Don’t mix them up","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "“Which one is the sugar?”",
+     "tokens": [
+        {"text":"Which one is","lang":"en","pre":"“","post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "Tess calls.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"calls","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "But her aunt is in the kitchen, singing.",
+     "tokens": [
+        {"text":"But her","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"is in the kitchen, singing","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "The first customer is the old man with the hat.\n“Good morning!”\n“Good morning!” says Tess.\n“A coffee and a croissant, please.”\nTess gives him a water. He studies it for a while. “It’s a water,” he says, and because he is a kind man, he drinks it. Then he waits. She brings him a croissant, and he tries it.\n“Good,” he says. “Very good. And the coffee?”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "The first customer is the old man with the hat.",
+     "tokens": [
+        {"text":"The first customer is the old man with the hat","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "“Good morning!”",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“Good morning!” says Tess.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“A coffee and a croissant, please.”",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "newLine": true,
+     "translation": "Tess gives him a water.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"gives him","lang":"en","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "He studies it for a while.",
+     "tokens": [
+        {"text":"He studies it for a while","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "“It’s a water,” he says, and because he is a kind man, he drinks it.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":",” "},
+        {"text":"he says, and because he is a kind man, he drinks it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "Then he waits.",
+     "tokens": [
+        {"text":"Then he waits","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "She brings him a croissant, and he tries it.",
+     "tokens": [
+        {"text":"She brings him","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":", "},
+        {"text":"and he tries it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“Good,” he says.",
+     "tokens": [
+        {"text":"Buono","lang":"it","lemma":"buono","meaning":"good","new":true,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "“Very good.",
+     "tokens": [
+        {"text":"Molto","lang":"it","lemma":"molto","meaning":"very","new":true,"pre":"“","post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "And the coffee?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"?”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "In twenty minutes she gives a croissant to a woman who wanted a water, and a water to a dog. She says sorry eleven times. She says thank you to the coffee machine.\nThe old man is in no hurry. He nods at the window, at the harbour and the blue boat. “It’s a very beautiful boat,” he says.\n“Yes,” says Tess. “I have sat on it.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "In twenty minutes she gives a croissant to a woman who wanted a water, and a water to a dog.",
+     "tokens": [
+        {"text":"In twenty minutes she gives","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":" "},
+        {"text":"to a woman who wanted","lang":"en","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":", "},
+        {"text":"and","lang":"en","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":" "},
+        {"text":"to a dog","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "She says sorry eleven times.",
+     "tokens": [
+        {"text":"She says","lang":"en","post":" "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":" "},
+        {"text":"eleven times","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "She says thank you to the coffee machine.",
+     "tokens": [
+        {"text":"She says","lang":"en","post":" "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":" "},
+        {"text":"to the coffee machine","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "The old man is in no hurry.",
+     "tokens": [
+        {"text":"The old man is in no hurry","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "He nods at the window, at the harbour and the blue boat.",
+     "tokens": [
+        {"text":"He nods at the window, at the","lang":"en","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":" "},
+        {"text":"and the","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "“It’s a very beautiful boat,” he says.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "“Yes,” says Tess.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "“I have sat on it.”",
+     "tokens": [
+        {"text":"I have sat on it","lang":"en","pre":"“","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "At seven exactly the door opens, and the café goes quiet. Or perhaps that is only Tess.\nHe has paint on his arms. It is blue, naturally.\n“Good morning,” she says.\nLuca looks at the apron. He looks past her, in case there is somebody else. There is nobody else.\n“Good morning,” he says at last. Then, after a while, “A coffee.” And after another while, “Please.”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "At seven exactly the door opens, and the café goes quiet.",
+     "tokens": [
+        {"text":"At seven exactly the door opens, and the café goes quiet","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "Or perhaps that is only Tess.",
+     "tokens": [
+        {"text":"Or perhaps that is only","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "He has paint on his arms.",
+     "tokens": [
+        {"text":"He has paint on his arms","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "It is blue, naturally.",
+     "tokens": [
+        {"text":"It is","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":", "},
+        {"text":"naturally","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“Good morning,” she says.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "Luca looks at the apron.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"looks at the apron","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "He looks past her, in case there is somebody else.",
+     "tokens": [
+        {"text":"He looks past her, in case there is somebody else","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "There is nobody else.",
+     "tokens": [
+        {"text":"There is nobody else","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "“Good morning,” he says at last.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":",” "},
+        {"text":"he says at last","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "Then, after a while, “A coffee.”",
+     "tokens": [
+        {"text":"Then, after a while","lang":"en","post":", "},
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "And after another while, “Please.”",
+     "tokens": [
+        {"text":"And after another while","lang":"en","post":", "},
+        {"text":"Per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"pre":"“","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Tess wants this one to be perfect. It isn’t for him. It’s for Aunt Rosa, and for Australia. She warms the cup. She watches the thin dark line fall into it, and yes, this time it looks like a real coffee. It’s very beautiful.\nLuca points at the jars. “Sugar, please.”\n“Sugar! Yes!” She takes the jar on the left. One spoon. He holds up two fingers. Two spoons.\n“A lot of sugar,” says Tess. It is nearly a joke. The boy nearly smiles, but not quite.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Tess wants this one to be perfect.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"wants this one to be perfect","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "It isn’t for him.",
+     "tokens": [
+        {"text":"It isn’t for him","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "It’s for Aunt Rosa, and for Australia.",
+     "tokens": [
+        {"text":"It’s for","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"and for","lang":"en","post":" "},
+        {"text":"Australia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "She warms the cup.",
+     "tokens": [
+        {"text":"She warms the cup","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "She watches the thin dark line fall into it, and yes, this time it looks like a real coffee.",
+     "tokens": [
+        {"text":"She watches the thin dark line fall into it, and","lang":"en","post":" "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":", "},
+        {"text":"this time it looks like a real","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "It’s very beautiful.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "newLine": true,
+     "translation": "Luca points at the jars.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"points at the jars","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "“Sugar, please.”",
+     "tokens": [
+        {"text":"Zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"pre":"“","post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "newLine": true,
+     "translation": "“Sugar!",
+     "tokens": [
+        {"text":"Zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "Yes!”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "translation": "She takes the jar on the left.",
+     "tokens": [
+        {"text":"She takes the jar on the left","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "One spoon.",
+     "tokens": [
+        {"text":"One spoon","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "translation": "He holds up two fingers.",
+     "tokens": [
+        {"text":"He holds up two fingers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "translation": "Two spoons.",
+     "tokens": [
+        {"text":"Two spoons","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "newLine": true,
+     "translation": "“A lot of sugar,” says Tess.",
+     "tokens": [
+        {"text":"Molto","lang":"it","lemma":"molto","meaning":"a lot of","new":false,"pre":"“","post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "translation": "It is nearly a joke.",
+     "tokens": [
+        {"text":"It is nearly a joke","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "translation": "The boy nearly smiles, but not quite.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"nearly smiles, but not quite","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "He drinks. He stops.\nSomething happens in his face. It is very small, like wind moving over the water. He looks into the cup, and then he looks at Tess, and he goes on looking. His eyes are dark, and there is a tiny spot of blue beside the left one. She is holding the spoon with both hands.\n“Is it good?” she asks.\nLuca picks up the cup again. He finishes it, all of it, and puts it down as gently as an egg.\n“Very good,” he says. “Thank you.”\nHe leaves a coin on the bar, and a blue thumbprint on the white cup, and he goes.",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "He drinks.",
+     "tokens": [
+        {"text":"He drinks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "He stops.",
+     "tokens": [
+        {"text":"He stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "newLine": true,
+     "translation": "Something happens in his face.",
+     "tokens": [
+        {"text":"Something happens in his face","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "translation": "It is very small, like wind moving over the water.",
+     "tokens": [
+        {"text":"It is very small, like wind moving over","lang":"en","post":" "},
+        {"text":"l’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "He looks into the cup, and then he looks at Tess, and he goes on looking.",
+     "tokens": [
+        {"text":"He looks into the cup, and then he looks at","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"and he goes on looking","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "translation": "His eyes are dark, and there is a tiny spot of blue beside the left one.",
+     "tokens": [
+        {"text":"His eyes are dark, and there is a tiny spot of","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"beside the left one","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "translation": "She is holding the spoon with both hands.",
+     "tokens": [
+        {"text":"She is holding the spoon with both hands","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "newLine": true,
+     "translation": "“Is it good?” she asks.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is it","new":false,"pre":"“","post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "newLine": true,
+     "translation": "Luca picks up the cup again.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"picks up the cup again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s10",
+     "translation": "He finishes it, all of it, and puts it down as gently as an egg.",
+     "tokens": [
+        {"text":"He finishes it, all of it, and puts it down as gently as an egg","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s11",
+     "newLine": true,
+     "translation": "“Very good,” he says.",
+     "tokens": [
+        {"text":"Molto","lang":"it","lemma":"molto","meaning":"very","new":false,"pre":"“","post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s12",
+     "translation": "“Thank you.”",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p7s13",
+     "newLine": true,
+     "translation": "He leaves a coin on the bar, and a blue thumbprint on the white cup, and he goes.",
+     "tokens": [
+        {"text":"He leaves a coin on the bar, and a","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"thumbprint on the white cup, and he goes","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "“Aunt Rosa! He said very good!” Tess is almost dancing. “He said thank you!”\nRosa comes out of the kitchen. She looks at the cup. She looks at the jar on the left. Then she puts one finger in it and tries it.\n“Tess,” she says. “How many spoons?”\n“Two. Why?”\nRosa tries it again, to be sure.\n“This is not sugar,” she says. “It’s salt.”\nTess turns to look at the cup.\n“Salt?” she whispers. “No. The salt?”\nThere isn’t one drop left.",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "“Aunt Rosa!",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "He said very good!”",
+     "tokens": [
+        {"text":"He said","lang":"en","post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "translation": "Tess is almost dancing.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is almost dancing","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "translation": "“He said thank you!”",
+     "tokens": [
+        {"text":"He said","lang":"en","pre":"“","post":" "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "newLine": true,
+     "translation": "Rosa comes out of the kitchen.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"comes out of the kitchen","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "translation": "She looks at the cup.",
+     "tokens": [
+        {"text":"She looks at the cup","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "translation": "She looks at the jar on the left.",
+     "tokens": [
+        {"text":"She looks at the jar on the left","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "translation": "Then she puts one finger in it and tries it.",
+     "tokens": [
+        {"text":"Then she puts one finger in it and tries it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s9",
+     "newLine": true,
+     "translation": "“Tess,” she says.",
+     "tokens": [
+        {"text":"Tess","lang":"name","pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s10",
+     "translation": "“How many spoons?”",
+     "tokens": [
+        {"text":"How many spoons","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s11",
+     "newLine": true,
+     "translation": "“Two.",
+     "tokens": [
+        {"text":"Two","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p8s12",
+     "translation": "Why?”",
+     "tokens": [
+        {"text":"Why","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s13",
+     "newLine": true,
+     "translation": "Rosa tries it again, to be sure.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"tries it again, to be sure","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s14",
+     "newLine": true,
+     "translation": "“This is not sugar,” she says.",
+     "tokens": [
+        {"text":"This is not","lang":"en","pre":"“","post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s15",
+     "translation": "“It’s salt.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p8s16",
+     "newLine": true,
+     "translation": "Tess turns to look at the cup.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"turns to look at the cup","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s17",
+     "newLine": true,
+     "translation": "“Salt?” she whispers.",
+     "tokens": [
+        {"text":"Sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"pre":"“","post":"?” "},
+        {"text":"she whispers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s18",
+     "translation": "“No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p8s19",
+     "translation": "The salt?”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s20",
+     "newLine": true,
+     "translation": "There isn’t one drop left.",
+     "tokens": [
+        {"text":"There isn’t one drop left","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Un and una",
+  "body": "“A” is *un* for masculine nouns and *una* for feminine nouns: *un caffè*, *una barca*. Before a vowel, *una* becomes *un’*, as in *un’acqua*. The word *molto* means “very” before an adjective, and there it never changes.",
+  "examples": [
+   {
+    "sentence": "p3s4",
+    "translation": "“A coffee and a croissant, please.”"
+   },
+   {
+    "sentence": "p4s6",
+    "translation": "“It’s a very beautiful boat,” he says."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does the old man get first?",
+   "options": [
+    "A coffee",
+    "A croissant",
+    "A glass of water"
+   ],
+   "answer": 2
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess put in Luca’s coffee?",
+   "options": [
+    "Sugar",
+    "Salt",
+    "Nothing at all"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Luca say about the coffee?",
+   "options": [
+    "That it’s very good",
+    "That it’s terrible",
+    "That it’s too hot"
+   ],
+   "answer": 0
+  }
+ ],
+ "hook": "It was salt. He drank the whole cup and never said a word.",
+ "teaser": "Tomorrow: Tess makes a friend, and learns what nobody is allowed to touch."
+}

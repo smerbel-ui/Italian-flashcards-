@@ -1,0 +1,281 @@
+{
+ "episodes": [
+  {
+   "n": 1,
+   "it": "La barca blu",
+   "en": "The Blue Boat",
+   "hook": "“No!” The paint is wet, and so is the back of her dress.",
+   "teaser": "Tomorrow: the owner of the boat, and a very blue walk home.",
+   "words": [
+    "ciao",
+    "sì",
+    "no",
+    "essere",
+    "zia",
+    "caffè",
+    "mare",
+    "bello"
+   ]
+  },
+  {
+   "n": 2,
+   "it": "Il ragazzo del porto",
+   "en": "The Boy at the Harbour",
+   "hook": "He comes in every morning at seven, and from tomorrow it’s Tess who makes the coffee.",
+   "teaser": "Tomorrow: Tess, a coffee machine, and two white jars with no labels.",
+   "words": [
+    "il",
+    "barca",
+    "ragazzo",
+    "porto",
+    "blu",
+    "scusa",
+    "grazie",
+    "e"
+   ]
+  },
+  {
+   "n": 3,
+   "it": "Sale",
+   "en": "Salt",
+   "hook": "It was salt. He drank the whole cup and never said a word.",
+   "teaser": "Tomorrow: Tess makes a friend, and learns what nobody is allowed to touch.",
+   "words": [
+    "un",
+    "buongiorno",
+    "per favore",
+    "acqua",
+    "cornetto",
+    "zucchero",
+    "sale",
+    "buono",
+    "molto"
+   ]
+  }
+ ],
+ "words": {
+  "ciao": {
+   "ep": 1,
+   "pos": "greeting",
+   "meaning": "hi, bye",
+   "refs": [
+    "1:p6s7",
+    "2:p5s10",
+    "3:p1s7"
+   ]
+  },
+  "sì": {
+   "ep": 1,
+   "pos": "word",
+   "meaning": "yes",
+   "refs": [
+    "1:p5s8",
+    "2:p6s7",
+    "3:p4s7"
+   ]
+  },
+  "no": {
+   "ep": 1,
+   "pos": "word",
+   "meaning": "no",
+   "refs": [
+    "1:p9s3",
+    "2:p5s7",
+    "3:p8s18"
+   ]
+  },
+  "essere": {
+   "ep": 1,
+   "pos": "verb",
+   "meaning": "to be",
+   "refs": [
+    "1:p4s14",
+    "2:p1s6",
+    "3:p4s6"
+   ]
+  },
+  "zia": {
+   "ep": 1,
+   "pos": "noun",
+   "meaning": "aunt",
+   "refs": [
+    "1:p3s10",
+    "2:p7s12",
+    "3:p6s3"
+   ]
+  },
+  "caffè": {
+   "ep": 1,
+   "pos": "noun",
+   "meaning": "coffee",
+   "refs": [
+    "1:p4s4",
+    "2:p8s15",
+    "3:p1s10"
+   ]
+  },
+  "mare": {
+   "ep": 1,
+   "pos": "noun",
+   "meaning": "sea",
+   "refs": [
+    "1:p4s14",
+    "2:p6s3"
+   ]
+  },
+  "bello": {
+   "ep": 1,
+   "pos": "adjective",
+   "meaning": "beautiful",
+   "refs": [
+    "1:p4s14",
+    "2:p3s6",
+    "3:p4s6"
+   ]
+  },
+  "il": {
+   "ep": 2,
+   "pos": "word",
+   "meaning": "the",
+   "refs": [
+    "2:p6s3",
+    "3:p6s17"
+   ]
+  },
+  "barca": {
+   "ep": 2,
+   "pos": "noun",
+   "meaning": "boat",
+   "refs": [
+    "2:p1s6",
+    "3:p4s6"
+   ]
+  },
+  "ragazzo": {
+   "ep": 2,
+   "pos": "noun",
+   "meaning": "boy, young man",
+   "refs": [
+    "2:p2s6",
+    "3:p6s17"
+   ]
+  },
+  "porto": {
+   "ep": 2,
+   "pos": "noun",
+   "meaning": "harbour",
+   "refs": [
+    "2:p6s3",
+    "3:p4s5"
+   ]
+  },
+  "blu": {
+   "ep": 2,
+   "pos": "adjective",
+   "meaning": "blue",
+   "refs": [
+    "2:p1s6",
+    "3:p4s5"
+   ]
+  },
+  "scusa": {
+   "ep": 2,
+   "pos": "word",
+   "meaning": "sorry",
+   "refs": [
+    "2:p8s1",
+    "3:p4s2"
+   ]
+  },
+  "grazie": {
+   "ep": 2,
+   "pos": "word",
+   "meaning": "thank you",
+   "refs": [
+    "2:p5s2",
+    "3:p4s3"
+   ]
+  },
+  "e": {
+   "ep": 2,
+   "pos": "word",
+   "meaning": "and",
+   "refs": [
+    "2:p6s3",
+    "3:p3s4"
+   ]
+  },
+  "un": {
+   "ep": 3,
+   "pos": "word",
+   "meaning": "a, an",
+   "refs": [
+    "3:p4s6"
+   ]
+  },
+  "buongiorno": {
+   "ep": 3,
+   "pos": "greeting",
+   "meaning": "good morning",
+   "refs": [
+    "3:p5s9"
+   ]
+  },
+  "per favore": {
+   "ep": 3,
+   "pos": "word",
+   "meaning": "please",
+   "refs": [
+    "3:p3s4"
+   ]
+  },
+  "acqua": {
+   "ep": 3,
+   "pos": "noun",
+   "meaning": "water",
+   "refs": [
+    "3:p1s10"
+   ]
+  },
+  "cornetto": {
+   "ep": 3,
+   "pos": "noun",
+   "meaning": "Italian croissant",
+   "refs": [
+    "3:p1s10"
+   ]
+  },
+  "zucchero": {
+   "ep": 3,
+   "pos": "noun",
+   "meaning": "sugar",
+   "refs": [
+    "3:p2s4"
+   ]
+  },
+  "sale": {
+   "ep": 3,
+   "pos": "noun",
+   "meaning": "salt",
+   "refs": [
+    "3:p2s4"
+   ]
+  },
+  "buono": {
+   "ep": 3,
+   "pos": "adjective",
+   "meaning": "good",
+   "refs": [
+    "3:p7s8"
+   ]
+  },
+  "molto": {
+   "ep": 3,
+   "pos": "word",
+   "meaning": "very, a lot",
+   "refs": [
+    "3:p4s6"
+   ]
+  }
+ }
+}

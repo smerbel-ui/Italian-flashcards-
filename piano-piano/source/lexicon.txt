@@ -1,0 +1,30 @@
+# base form | kind | meaning : form=meaning; form=meaning ...
+names: Tess, Rosa, Luca, Sofia, Piero, Davide, Elena, Porto Sereno, Puglia, Perth, Australia, Fremantle, Bari, Italy, Per Elena, Per Tess
+# --- 1
+ciao|greeting|hi, bye:
+sì|word|yes:
+no|word|no:
+essere|verb|to be: sono=I am; sei=you are; è=is; siamo=we are; siete=you are; era=was; ero=I was; eri=you were; erano=were; eravamo=we were; stato=been; stata=been; sarà=will be; sarò=I will be; sarai=you will be; saremo=we will be; sarebbe=would be
+zia|noun|aunt:
+caffè|noun|coffee:
+mare|noun|sea:
+bello|adjective|beautiful: bella=beautiful; belli=beautiful; belle=beautiful; bel=beautiful; bell'=beautiful; bei=beautiful
+# --- 2
+il|word|the: la=the; lo=the; l'=the; i=the; gli=the; le=the
+barca|noun|boat: barche=boats
+ragazzo|noun|boy, young man: ragazza=girl; ragazzi=boys
+porto|noun|harbour:
+blu|adjective|blue:
+scusa|word|sorry: scusi=sorry
+grazie|word|thank you:
+e|word|and:
+# --- 3
+un|word|a, an: una=a; un'=a; uno=a
+buongiorno|greeting|good morning:
+per favore|word|please:
+acqua|noun|water:
+cornetto|noun|Italian croissant: cornetti=croissants
+zucchero|noun|sugar:
+sale|noun|salt:
+buono|adjective|good: buona=good; buoni=good; buone=good; buon=good
+molto|word|very, a lot: molta=a lot of; molti=many; molte=many

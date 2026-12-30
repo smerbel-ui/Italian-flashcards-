@@ -1,0 +1,874 @@
+{
+ "schemaVersion": 1,
+ "episode": 2,
+ "title": {
+  "it": "Il ragazzo del porto",
+  "en": "The Boy at the Harbour"
+ },
+ "newWords": [
+  {
+   "lemma": "il",
+   "pos": "word",
+   "meaning": "the"
+  },
+  {
+   "lemma": "barca",
+   "pos": "noun",
+   "meaning": "boat"
+  },
+  {
+   "lemma": "ragazzo",
+   "pos": "noun",
+   "meaning": "boy, young man"
+  },
+  {
+   "lemma": "porto",
+   "pos": "noun",
+   "meaning": "harbour"
+  },
+  {
+   "lemma": "blu",
+   "pos": "adjective",
+   "meaning": "blue"
+  },
+  {
+   "lemma": "scusa",
+   "pos": "word",
+   "meaning": "sorry"
+  },
+  {
+   "lemma": "grazie",
+   "pos": "word",
+   "meaning": "thank you"
+  },
+  {
+   "lemma": "e",
+   "pos": "word",
+   "meaning": "and"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "The voice belongs to a boy. He is standing at the end of the harbour with a paintbrush in his hand, and he is staring at the boat as if somebody has died.\n“The boat!” he says. “The boat is blue!”\nTess looks down at her dress. “I know the boat is blue,” she says. “Now I am blue too.”",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "The voice belongs to a boy.",
+     "tokens": [
+        {"text":"The voice belongs to a","lang":"en","post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "He is standing at the end of the harbour with a paintbrush in his hand, and he is staring at the boat as if somebody has died.",
+     "tokens": [
+        {"text":"He is standing at the end of the","lang":"en","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":true,"post":" "},
+        {"text":"with a paintbrush in his hand, and he is staring at the","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":true,"post":" "},
+        {"text":"as if somebody has died","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "newLine": true,
+     "translation": "“The boat!” he says.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":true,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"!” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "“The boat is blue!”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":true,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "Tess looks down at her dress.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"looks down at her dress","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "“I know the boat is blue,” she says.",
+     "tokens": [
+        {"text":"I know","lang":"en","pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "“Now I am blue too.”",
+     "tokens": [
+        {"text":"Now I am","lang":"en","pre":"“","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"too","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "She tries to remember her Italian. She downloaded an app for the plane. She did one lesson, and then she watched a film about a dog.\n“Sorry,” she says.\nIt is the right word. The boy does not look impressed.\n“Sorry, sorry, sorry.” She waves a hand at the whole disaster. “The boat. Sorry.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "She tries to remember her Italian.",
+     "tokens": [
+        {"text":"She tries to remember her Italian","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "She downloaded an app for the plane.",
+     "tokens": [
+        {"text":"She downloaded an app for the plane","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "She did one lesson, and then she watched a film about a dog.",
+     "tokens": [
+        {"text":"She did one lesson, and then she watched a film about a dog","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“Sorry,” she says.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":true,"pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "It is the right word.",
+     "tokens": [
+        {"text":"It is the right word","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "The boy does not look impressed.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"does not look impressed","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "newLine": true,
+     "translation": "“Sorry, sorry, sorry.”",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "She waves a hand at the whole disaster.",
+     "tokens": [
+        {"text":"She waves a hand at the whole disaster","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "“The boat.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "Sorry.”",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "The boy walks slowly around her. He doesn’t ask if she is all right. He bends down and studies the side of the boat, where there is now a smooth, pale shape in the paint. It is, without any doubt, the shape of Tess.\nHe shuts his eyes for a moment.\n“Lovely,” he says.\nShe has only been in Italy for three hours, but she knows sarcasm when she hears it.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "The boy walks slowly around her.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"walks slowly around her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "He doesn’t ask if she is all right.",
+     "tokens": [
+        {"text":"He doesn’t ask if she is all right","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "He bends down and studies the side of the boat, where there is now a smooth, pale shape in the paint.",
+     "tokens": [
+        {"text":"He bends down and studies the side of","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"where there is now a smooth, pale shape in the paint","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "It is, without any doubt, the shape of Tess.",
+     "tokens": [
+        {"text":"It is, without any doubt, the shape of","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "newLine": true,
+     "translation": "He shuts his eyes for a moment.",
+     "tokens": [
+        {"text":"He shuts his eyes for a moment","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“Lovely,” he says.",
+     "tokens": [
+        {"text":"Bello","lang":"it","lemma":"bello","meaning":"lovely","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "She has only been in Italy for three hours, but she knows sarcasm when she hears it.",
+     "tokens": [
+        {"text":"She has only been in","lang":"en","post":" "},
+        {"text":"Italy","lang":"name","post":" "},
+        {"text":"for three hours, but she knows sarcasm when she hears it","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "“I’m Tess,” she says, because her mother raised her properly, and she holds out her hand. Her blue hand.\nThe boy looks at the hand. He looks at the boat. He keeps his own hands exactly where they are, and says something long and fast. Tess catches boat, and, blue, sea, and one word that is probably not in the app.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "“I’m Tess,” she says, because her mother raised her properly, and she holds out her hand.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":",” "},
+        {"text":"she says, because her mother raised her properly, and she holds out her hand","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "Her blue hand.",
+     "tokens": [
+        {"text":"Her","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"hand","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "The boy looks at the hand.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"looks at the hand","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "He looks at the boat.",
+     "tokens": [
+        {"text":"He looks at","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "He keeps his own hands exactly where they are, and says something long and fast.",
+     "tokens": [
+        {"text":"He keeps his own hands exactly where they are, and says something long and fast","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "Tess catches boat, and, blue, sea, and one word that is probably not in the app.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"catches","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":true,"post":", "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":", "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":", "},
+        {"text":"and one word that is probably not in the app","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "She has very little Italian left, so she uses all of it.\n“Thank you,” says Tess.\nHe looks up. For a second he seems more confused than angry. “Thank you?”\n“No! No, sorry. Not thank you. Sorry and… bye.”\n“Bye,” says the boy, in the voice of a man closing a door. He has already turned back to the boat.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "She has very little Italian left, so she uses all of it.",
+     "tokens": [
+        {"text":"She has very little Italian left, so she uses all of it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "newLine": true,
+     "translation": "“Thank you,” says Tess.",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":true,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "He looks up.",
+     "tokens": [
+        {"text":"He looks up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "For a second he seems more confused than angry.",
+     "tokens": [
+        {"text":"For a second he seems more confused than angry","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "“Thank you?”",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "“No!",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "No, sorry.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "Not thank you.",
+     "tokens": [
+        {"text":"Not","lang":"en","post":" "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "Sorry and… bye.”",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":"… "},
+        {"text":"ciao","lang":"it","lemma":"ciao","meaning":"bye","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "newLine": true,
+     "translation": "“Bye,” says the boy, in the voice of a man closing a door.",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"bye","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":", "},
+        {"text":"in the voice of a man closing a door","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "He has already turned back to the boat.",
+     "tokens": [
+        {"text":"He has already turned back to","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "It is a long walk home in a blue dress. The harbour is beautiful in the evening, and the whole town has come out to look at it. They look at the harbour, the sea and Tess. The old man on the bench lifts his hat again. Then he sees the stripe.\n“It’s blue,” he tells her helpfully.\n“Yes,” says Tess. “Thank you.”\nTwo little girls follow her as far as the church. A woman on a balcony calls across to a woman on another balcony. By the time Tess reaches the café, her aunt is already at the door.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "It is a long walk home in a blue dress.",
+     "tokens": [
+        {"text":"It is a long walk home in a","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"dress","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "The harbour is beautiful in the evening, and the whole town has come out to look at it.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"in the evening, and the whole town has come out to look at it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "They look at the harbour, the sea and Tess.",
+     "tokens": [
+        {"text":"They look at","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "The old man on the bench lifts his hat again.",
+     "tokens": [
+        {"text":"The old man on the bench lifts his hat again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "Then he sees the stripe.",
+     "tokens": [
+        {"text":"Then he sees the stripe","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“It’s blue,” he tells her helpfully.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":",” "},
+        {"text":"he tells her helpfully","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "newLine": true,
+     "translation": "“Yes,” says Tess.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "“Thank you.”",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "newLine": true,
+     "translation": "Two little girls follow her as far as the church.",
+     "tokens": [
+        {"text":"Two little girls follow her as far as the church","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "A woman on a balcony calls across to a woman on another balcony.",
+     "tokens": [
+        {"text":"A woman on a balcony calls across to a woman on another balcony","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "translation": "By the time Tess reaches the café, her aunt is already at the door.",
+     "tokens": [
+        {"text":"By the time","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"reaches the café","lang":"en","post":", "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"is already at the door","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "Rosa looks at the dress for a long time. She puts one hand over her mouth.\n“The boat,” says Tess.\n“The blue boat? At the end of the harbour?”\n“Yes, Aunt Rosa.”\n“And you sat on it.”\n“I sat on it.”\n“And the boy?”\n“He was there. Yes.”\nAunt Rosa laughs until she has to hold on to a chair. She laughs until she cries. Then she makes more coffee, because that is what she does with every feeling.",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "Rosa looks at the dress for a long time.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"looks at the dress for a long time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "She puts one hand over her mouth.",
+     "tokens": [
+        {"text":"She puts one hand over her mouth","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "newLine": true,
+     "translation": "“The boat,” says Tess.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "newLine": true,
+     "translation": "“The blue boat?",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "At the end of the harbour?”",
+     "tokens": [
+        {"text":"At the end of","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "newLine": true,
+     "translation": "“Yes, Aunt Rosa.”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "newLine": true,
+     "translation": "“And you sat on it.”",
+     "tokens": [
+        {"text":"And you sat on it","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "newLine": true,
+     "translation": "“I sat on it.”",
+     "tokens": [
+        {"text":"I sat on it","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "newLine": true,
+     "translation": "“And the boy?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p7s10",
+     "newLine": true,
+     "translation": "“He was there.",
+     "tokens": [
+        {"text":"He was there","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p7s11",
+     "translation": "Yes.”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p7s12",
+     "newLine": true,
+     "translation": "Aunt Rosa laughs until she has to hold on to a chair.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"laughs until she has to hold on to a chair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s13",
+     "translation": "She laughs until she cries.",
+     "tokens": [
+        {"text":"She laughs until she cries","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s14",
+     "translation": "Then she makes more coffee, because that is what she does with every feeling.",
+     "tokens": [
+        {"text":"Then she makes more","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"because that is what she does with every feeling","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "“Sorry,” says Rosa, wiping her eyes. “Sorry, Tess. Drink your coffee, and I will tell you about the boy.”\n“He hates me.”\n“No, no. He is only careful. He is careful with the harbour, careful with the boat, and very careful with his words.”\n“Does he have a name?”\n“Luca.” Her aunt is smiling in a way that Tess does not trust at all. “You will see him again. He comes in every morning at seven.”\n“Every morning? What for?”\n“For the coffee,” says Rosa. “And, from tomorrow, the person who makes the coffee is you.”",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "“Sorry,” says Rosa, wiping her eyes.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"wiping her eyes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "“Sorry, Tess.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":", "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "translation": "Drink your coffee, and I will tell you about the boy.”",
+     "tokens": [
+        {"text":"Drink your","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"and I will tell you about","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "newLine": true,
+     "translation": "“He hates me.”",
+     "tokens": [
+        {"text":"He hates me","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "newLine": true,
+     "translation": "“No, no.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "translation": "He is only careful.",
+     "tokens": [
+        {"text":"He is only careful","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "translation": "He is careful with the harbour, careful with the boat, and very careful with his words.”",
+     "tokens": [
+        {"text":"He is careful with","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"careful with","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"and very careful with his words","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "newLine": true,
+     "translation": "“Does he have a name?”",
+     "tokens": [
+        {"text":"Does he have a name","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s9",
+     "newLine": true,
+     "translation": "“Luca.”",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s10",
+     "translation": "Her aunt is smiling in a way that Tess does not trust at all.",
+     "tokens": [
+        {"text":"Her","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"is smiling in a way that","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"does not trust at all","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s11",
+     "translation": "“You will see him again.",
+     "tokens": [
+        {"text":"You will see him again","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p8s12",
+     "translation": "He comes in every morning at seven.”",
+     "tokens": [
+        {"text":"He comes in every morning at seven","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s13",
+     "newLine": true,
+     "translation": "“Every morning?",
+     "tokens": [
+        {"text":"Every morning","lang":"en","pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p8s14",
+     "translation": "What for?”",
+     "tokens": [
+        {"text":"What for","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s15",
+     "newLine": true,
+     "translation": "“For the coffee,” says Rosa.",
+     "tokens": [
+        {"text":"For","lang":"en","pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p8s16",
+     "translation": "“And, from tomorrow, the person who makes the coffee is you.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":", "},
+        {"text":"from tomorrow, the person who makes","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"is you","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Il and la",
+  "body": "Every Italian noun is either masculine or feminine. Most nouns ending in -o are masculine and take *il*. Most nouns ending in -a are feminine and take *la*. A few, like *mare*, you simply get used to.",
+  "examples": [
+   {
+    "sentence": "p1s4",
+    "translation": "“The boat is blue!”"
+   },
+   {
+    "sentence": "p6s2",
+    "translation": "The harbour is beautiful in the evening, and the whole town has come out to look at it."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What is the boy most worried about?",
+   "options": [
+    "Tess’s dress",
+    "His boat",
+    "The cat"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess say to him by mistake?",
+   "options": [
+    "Thank you",
+    "Good night",
+    "Beautiful"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "When will Tess see Luca again?",
+   "options": [
+    "Never, she hopes",
+    "On Sunday",
+    "Tomorrow morning at seven"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "He comes in every morning at seven, and from tomorrow it’s Tess who makes the coffee.",
+ "teaser": "Tomorrow: Tess, a coffee machine, and two white jars with no labels."
+}
