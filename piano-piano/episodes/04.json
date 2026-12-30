@@ -1,0 +1,1080 @@
+{
+ "schemaVersion": 1,
+ "episode": 4,
+ "title": {
+  "it": "Sofia",
+  "en": "Sofia"
+ },
+ "newWords": [
+  {
+   "lemma": "avere",
+   "pos": "verb",
+   "meaning": "to have"
+  },
+  {
+   "lemma": "anno",
+   "pos": "noun",
+   "meaning": "year"
+  },
+  {
+   "lemma": "fratello",
+   "pos": "noun",
+   "meaning": "brother"
+  },
+  {
+   "lemma": "sorella",
+   "pos": "noun",
+   "meaning": "sister"
+  },
+  {
+   "lemma": "amico",
+   "pos": "noun",
+   "meaning": "friend"
+  },
+  {
+   "lemma": "casa",
+   "pos": "noun",
+   "meaning": "house, home"
+  },
+  {
+   "lemma": "di",
+   "pos": "word",
+   "meaning": "of, from"
+  },
+  {
+   "lemma": "bene",
+   "pos": "word",
+   "meaning": "well"
+  },
+  {
+   "lemma": "come",
+   "pos": "word",
+   "meaning": "how, like"
+  },
+  {
+   "lemma": "stare",
+   "pos": "verb",
+   "meaning": "to be, to stay"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "By Thursday Tess knows where the sugar is. She has written it on the jar, in red, in two languages. The salt now lives on a high shelf in the kitchen, behind the rice, like a prisoner.\nLuca still comes in at seven. He asks for a coffee, please, and he says thank you, and he has not mentioned the salt. Not once. It is terrible.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "By Thursday Tess knows where the sugar is.",
+     "tokens": [
+        {"text":"By Thursday","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"knows where","lang":"en","post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":" "},
+        {"text":"is","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "She has written it on the jar, in red, in two languages.",
+     "tokens": [
+        {"text":"She has written it on the jar, in red, in two languages","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "The salt now lives on a high shelf in the kitchen, behind the rice, like a prisoner.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":" "},
+        {"text":"now lives on a high shelf in the kitchen, behind the rice, like a prisoner","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "Luca still comes in at seven.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"still comes in at seven","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "He asks for a coffee, please, and he says thank you, and he has not mentioned the salt.",
+     "tokens": [
+        {"text":"He asks for","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":", "},
+        {"text":"and he says","lang":"en","post":" "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":", "},
+        {"text":"and he has not mentioned","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "Not once.",
+     "tokens": [
+        {"text":"Not once","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "It is terrible.",
+     "tokens": [
+        {"text":"It is terrible","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "At eight the door flies open. A girl with very short hair and very large earrings walks in, already talking.\n“Hi! Good morning! How are you? You’re Tess? Of course you are. I’m Sofia. I work here. I go away for one week, and everything happens. So. How are you?”\n“Good,” says Tess. “I mean, well.”\n“Well! But all of it, please.” Sofia holds up one finger, like a teacher. “I’m well, thank you.”\n“I’m well, thank you.”\n“Very good! Now we are friends.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "At eight the door flies open.",
+     "tokens": [
+        {"text":"At eight the door flies open","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "A girl with very short hair and very large earrings walks in, already talking.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ragazza","lang":"it","lemma":"ragazzo","meaning":"girl","new":false,"post":" "},
+        {"text":"with very short hair and very large earrings walks in, already talking","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Hi!",
+     "tokens": [
+        {"text":"Ciao","lang":"it","lemma":"ciao","meaning":"hi","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "Good morning!",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "How are you?",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":true,"phrase":"come stai: how are you?","post":" "},
+        {"text":"stai","lang":"it","lemma":"stare","meaning":"you are","new":true,"phrase":"come stai: how are you?","post":"?"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "You’re Tess?",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"?"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "Of course you are.",
+     "tokens": [
+        {"text":"Of course you are","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "I’m Sofia.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "I work here.",
+     "tokens": [
+        {"text":"I work here","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "I go away for one week, and everything happens.",
+     "tokens": [
+        {"text":"I go away for one week, and everything happens","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "So.",
+     "tokens": [
+        {"text":"So","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "How are you?”",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"phrase":"come stai: how are you?","post":" "},
+        {"text":"stai","lang":"it","lemma":"stare","meaning":"you are","new":false,"phrase":"come stai: how are you?","post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "newLine": true,
+     "translation": "“Good,” says Tess.",
+     "tokens": [
+        {"text":"Good,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "“I mean, well.”",
+     "tokens": [
+        {"text":"I mean","lang":"en","pre":"“","post":", "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "“Well!",
+     "tokens": [
+        {"text":"Bene","lang":"it","lemma":"bene","meaning":"well","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "But all of it, please.”",
+     "tokens": [
+        {"text":"But all of it, please","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "translation": "Sofia holds up one finger, like a teacher.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"holds up one finger, like a teacher","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "translation": "“I’m well, thank you.”",
+     "tokens": [
+        {"text":"Sto","lang":"it","lemma":"stare","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":", "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s19",
+     "newLine": true,
+     "translation": "“I’m well, thank you.”",
+     "tokens": [
+        {"text":"Sto","lang":"it","lemma":"stare","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":", "},
+        {"text":"grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s20",
+     "newLine": true,
+     "translation": "“Very good!",
+     "tokens": [
+        {"text":"Molto","lang":"it","lemma":"molto","meaning":"very","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p2s21",
+     "translation": "Now we are friends.”",
+     "tokens": [
+        {"text":"Now we are","lang":"en","post":" "},
+        {"text":"amiche","lang":"it","lemma":"amico","meaning":"friends","new":true,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "This seems to be decided. Sofia ties on her apron, and the questions begin.\n“Do you have a brother?”\n“No. I have a sister.”\n“A sister! Is she beautiful?”\n“She thinks so. She’s thirty.”\n“In Italian you don’t say *she is* thirty. You say has. She has thirty years. You have all your years, like shoes in a cupboard.”\nTess likes that. It sounds as if you could try on a different one. “I have… twenty-four years.”\n“Good, very good!”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "This seems to be decided.",
+     "tokens": [
+        {"text":"This seems to be decided","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Sofia ties on her apron, and the questions begin.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"ties on her apron, and the questions begin","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“Do you have a brother?”",
+     "tokens": [
+        {"text":"Hai","lang":"it","lemma":"avere","meaning":"you have","new":true,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":true,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "I have a sister.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“A sister!",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "Is she beautiful?”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is she","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "“She thinks so.",
+     "tokens": [
+        {"text":"She thinks so","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "She’s thirty.”",
+     "tokens": [
+        {"text":"She’s thirty","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“In Italian you don’t say *she is* thirty.",
+     "tokens": [
+        {"text":"In Italian you don’t say *she is* thirty","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "You say has.",
+     "tokens": [
+        {"text":"You say","lang":"en","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "She has thirty years.",
+     "tokens": [
+        {"text":"She has thirty","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "You have all your years, like shoes in a cupboard.”",
+     "tokens": [
+        {"text":"You have all your","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":", "},
+        {"text":"like shoes in a cupboard","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "newLine": true,
+     "translation": "Tess likes that.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"likes that","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "It sounds as if you could try on a different one.",
+     "tokens": [
+        {"text":"It sounds as if you could try on a different one","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "“I have… twenty-four years.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":"… "},
+        {"text":"twenty-four","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "newLine": true,
+     "translation": "“Good, very good!”",
+     "tokens": [
+        {"text":"Bene","lang":"it","lemma":"bene","meaning":"well","new":false,"pre":"“","post":", "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"!”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "They carry the tables outside.\n“Do you have a beautiful house in Australia?”\n“It’s the house of my mother. It’s a house like… a museum.”\n“And a boyfriend? Do you have a boyfriend?”\nA tray of cups nearly goes over.\n“No,” says Tess.\n“Good,” says Sofia. “I mean, sad. Sorry. But also good.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "They carry the tables outside.",
+     "tokens": [
+        {"text":"They carry the tables outside","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“Do you have a beautiful house in Australia?”",
+     "tokens": [
+        {"text":"Hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":true,"post":" "},
+        {"text":"in","lang":"en","post":" "},
+        {"text":"Australia","lang":"name","post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "“It’s the house of my mother.",
+     "tokens": [
+        {"text":"It’s","lang":"en","pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":true,"post":" "},
+        {"text":"my mother","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "It’s a house like… a museum.”",
+     "tokens": [
+        {"text":"It’s","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":"… "},
+        {"text":"a museum","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "newLine": true,
+     "translation": "“And a boyfriend?",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "Do you have a boyfriend?”",
+     "tokens": [
+        {"text":"Hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boyfriend","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "A tray of cups nearly goes over.",
+     "tokens": [
+        {"text":"A tray of cups nearly goes over","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "“No,” says Tess.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "“Good,” says Sofia.",
+     "tokens": [
+        {"text":"Good,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "“I mean, sad.",
+     "tokens": [
+        {"text":"I mean, sad","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "Sorry.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "But also good.”",
+     "tokens": [
+        {"text":"But also good","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "The old man with the hat arrives for his Italian croissant. He is a friend of the family, Sofia explains, which means that he never pays. At ten the café empties, and the two friends sit on the step in the sun with a water and a croissant. The harbour is white and gold.\n“Now,” says Sofia. “Tell me everything you have done here. In order.”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "The old man with the hat arrives for his Italian croissant.",
+     "tokens": [
+        {"text":"The old man with the hat arrives for his","lang":"en","post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "He is a friend of the family, Sofia explains, which means that he never pays.",
+     "check": "Is this how you'd say \"a friend of the family\"?",
+     "tokens": [
+        {"text":"He is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"amico","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":", "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"explains, which means that he never pays","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "At ten the café empties, and the two friends sit on the step in the sun with a water and a croissant.",
+     "tokens": [
+        {"text":"At ten the café empties, and","lang":"en","post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"extra":true,"post":" "},
+        {"text":"amiche","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":" "},
+        {"text":"sit on the step in the sun with","lang":"en","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "The harbour is white and gold.",
+     "tokens": [
+        {"text":"The","lang":"en","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":" "},
+        {"text":"is white and gold","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“Now,” says Sofia.",
+     "tokens": [
+        {"text":"Now,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "“Tell me everything you have done here.",
+     "tokens": [
+        {"text":"Tell me everything you have done here","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "In order.”",
+     "tokens": [
+        {"text":"In order","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "So Tess tells her about the bus, and her aunt, and the coffee. She tells it well. She is good at this, she realises, even in a language made mostly of elbows. When she gets to the white dress, Sofia laughs so much that she has to put down her Italian croissant.\n“You sat on a boat! Oh, I like you. Which boat?”\n“At the end of the harbour. It’s beautiful, it’s blue…”\nSofia has stopped laughing.\n“Luca’s boat?”\n“Yes. He is made of stone, that man.”",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "So Tess tells her about the bus, and her aunt, and the coffee.",
+     "tokens": [
+        {"text":"So","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"tells her about the bus, and","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":", "},
+        {"text":"and","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "She tells it well.",
+     "tokens": [
+        {"text":"She tells it well","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "She is good at this, she realises, even in a language made mostly of elbows.",
+     "tokens": [
+        {"text":"She is good at this, she realises, even in a language made mostly of elbows","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "When she gets to the white dress, Sofia laughs so much that she has to put down her Italian croissant.",
+     "tokens": [
+        {"text":"When she gets to the white dress","lang":"en","post":", "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"laughs so much that she has to put down her","lang":"en","post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "newLine": true,
+     "translation": "“You sat on a boat!",
+     "tokens": [
+        {"text":"You sat on","lang":"en","pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "Oh, I like you.",
+     "tokens": [
+        {"text":"Oh, I like you","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "Which boat?”",
+     "tokens": [
+        {"text":"Which","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "“At the end of the harbour.",
+     "tokens": [
+        {"text":"At the end of the","lang":"en","pre":"“","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "It’s beautiful, it’s blue…”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":", "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "newLine": true,
+     "translation": "Sofia has stopped laughing.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"has stopped laughing","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "“Luca’s boat?”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "translation": "He is made of stone, that man.”",
+     "tokens": [
+        {"text":"He is made of stone, that man","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "For a moment Sofia looks out at the sea.\n“How is he?” she asks, in a different voice. “You see him every morning. Is he well?”\n“How would I know? He says four words a day. Why, do you know him?”\n“A little,” says Sofia. “I have a brother. He has twenty-seven years. He is very good with a boat, and very bad with people.”\nTess puts down her glass. “A brother,” she says slowly.\n“I’m Luca’s sister,” says Sofia.\n“Sorry,” says Tess. “Sorry, sorry, sorry.”",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "For a moment Sofia looks out at the sea.",
+     "tokens": [
+        {"text":"For a moment","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"looks out at the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "newLine": true,
+     "translation": "“How is he?” she asks, in a different voice.",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"phrase":"come sta: how is he? how is she?","pre":"“","post":" "},
+        {"text":"sta","lang":"it","lemma":"stare","meaning":"is","new":false,"phrase":"come sta: how is he? how is she?","post":"?” "},
+        {"text":"she asks, in a different voice","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "translation": "“You see him every morning.",
+     "tokens": [
+        {"text":"You see him every morning","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "translation": "Is he well?”",
+     "tokens": [
+        {"text":"Sta","lang":"it","lemma":"stare","meaning":"is he","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "newLine": true,
+     "translation": "“How would I know?",
+     "tokens": [
+        {"text":"How would I know","lang":"en","pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "translation": "He says four words a day.",
+     "tokens": [
+        {"text":"He says four words a day","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "translation": "Why, do you know him?”",
+     "tokens": [
+        {"text":"Why, do you know him","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "newLine": true,
+     "translation": "“A little,” says Sofia.",
+     "tokens": [
+        {"text":"A little,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "translation": "“I have a brother.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s10",
+     "translation": "He has twenty-seven years.",
+     "tokens": [
+        {"text":"He has twenty-seven","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s11",
+     "translation": "He is very good with a boat, and very bad with people.”",
+     "tokens": [
+        {"text":"He is very good with","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"and very bad with people","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p7s12",
+     "newLine": true,
+     "translation": "Tess puts down her glass.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"puts down her glass","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s13",
+     "translation": "“A brother,” she says slowly.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":",” "},
+        {"text":"she says slowly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s14",
+     "newLine": true,
+     "translation": "“I’m Luca’s sister,” says Sofia.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p7s15",
+     "newLine": true,
+     "translation": "“Sorry,” says Tess.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p7s16",
+     "translation": "“Sorry, sorry, sorry.”",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "But Sofia isn’t angry. She is turning her glass round and round on the stone.\n“That boat was there before I was born. It has sixty years, maybe more. Two years ago my brother started to work on it. He doesn’t say why. And nobody touches that boat, Tess. Not his friends. Not even his sister.”\nShe looks Tess up and down, like someone doing a sum.\n“And you sat on it,” she says, “and you’re fine. You are still alive.”",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "But Sofia isn’t angry.",
+     "tokens": [
+        {"text":"But","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"isn’t angry","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "She is turning her glass round and round on the stone.",
+     "tokens": [
+        {"text":"She is turning her glass round and round on the stone","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "newLine": true,
+     "translation": "“That boat was there before I was born.",
+     "tokens": [
+        {"text":"That","lang":"en","pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"was there before I was born","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "translation": "It has sixty years, maybe more.",
+     "tokens": [
+        {"text":"It has sixty","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":", "},
+        {"text":"maybe more","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "translation": "Two years ago my brother started to work on it.",
+     "tokens": [
+        {"text":"Two","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":" "},
+        {"text":"ago my","lang":"en","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":" "},
+        {"text":"started to work on it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "translation": "He doesn’t say why.",
+     "tokens": [
+        {"text":"He doesn’t say why","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "translation": "And nobody touches that boat, Tess.",
+     "tokens": [
+        {"text":"And nobody touches that","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "translation": "Not his friends.",
+     "tokens": [
+        {"text":"Not his","lang":"en","post":" "},
+        {"text":"amici","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s9",
+     "translation": "Not even his sister.”",
+     "tokens": [
+        {"text":"Not even his","lang":"en","post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p8s10",
+     "newLine": true,
+     "translation": "She looks Tess up and down, like someone doing a sum.",
+     "tokens": [
+        {"text":"She looks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"up and down, like someone doing a sum","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s11",
+     "newLine": true,
+     "translation": "“And you sat on it,” she says, “and you’re fine.",
+     "tokens": [
+        {"text":"And you sat on it,” she says","lang":"en","pre":"“","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"stai","lang":"it","lemma":"stare","meaning":"you are","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s12",
+     "translation": "You are still alive.”",
+     "tokens": [
+        {"text":"You are still alive","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Ho, hai, ha",
+  "body": "The verb “to have” is *avere*: *ho* is “I have”, *hai* is “you have”, *ha* is “he has” or “she has”. The h is silent. Italians also “have” their age: *ho ventiquattro anni* means “I’m twenty-four”.",
+  "examples": [
+   {
+    "sentence": "p4s2",
+    "translation": "“Do you have a beautiful house in Australia?”"
+   },
+   {
+    "sentence": "p7s9",
+    "translation": "“I have a brother."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does Sofia decide in the first five minutes?",
+   "options": [
+    "That Tess should go home",
+    "That she and Tess are friends",
+    "That the coffee is terrible"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Who is Sofia?",
+   "options": [
+    "Luca’s girlfriend",
+    "Rosa’s daughter",
+    "Luca’s sister"
+   ],
+   "answer": 2
+  },
+  {
+   "lang": "en",
+   "prompt": "What surprises Sofia at the end?",
+   "options": [
+    "That Tess touched the boat and is still alive",
+    "That Tess is twenty-four",
+    "That Luca drinks coffee"
+   ],
+   "answer": 0
+  }
+ ],
+ "hook": "“Nobody touches that boat. Not his friends. Not even his sister.”",
+ "teaser": "Tomorrow: a peace offering, with sugar this time."
+}

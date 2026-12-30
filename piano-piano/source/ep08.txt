@@ -1,0 +1,48 @@
+it: Due limoni
+en: Two Lemons
+new: mercato; limone; fiore; occhio; verde; sorriso; comprare; due; tutto; a; ci
+grammar: More than one, and c'è
+body: To make a plural, *-o* becomes *-i*, *-a* becomes *-e*, and *-e* becomes *-i*: *occhi*, *barche*, *limoni*, *fiori*. To say "there is", use *c'è*. For "there are", use *ci sono*.
+hook: "I'm Davide. You must be the girl who sat on the boat."
+teaser: Tomorrow: a list of questions, and one that Luca won't answer.
+---
+On Saturday there is [un mercato]<a market>, and the whole town goes [al mercato]<to the market>. [Il mercato è grande]<The market is big>, and loud, and it smells of peaches. [Ci sono fiori]<There are flowers>. [Ci sono limoni]<There are lemons>. There are cheeses like car wheels. [C'è un uomo]<There's a man> with nine hats on his head, and [c'è una donna molto vecchia]<there's a very old woman> who sells garlic and only garlic.
+"[Guarda{look}, Tess]<Look, Tess>," says Sofia. "[Qui c'è tutto]<There's everything here>."
+
+[Zia Rosa]<Aunt Rosa> has given them a list. They must [comprare] tomatoes, bread, fish, [due limoni e un fiore]<two lemons and a flower>.
+"Why only [un fiore]<one flower>?" asks Tess.
+"For the bar. Rosa says that a café without [un fiore]<a flower> is a garage." Sofia stops at a stall. "§[I fiori sono belli]<The flowers are beautiful>! [Compriamo questo]<Let's buy this one>? [Questo bianco]<This white one>?"
+"[Sì]. [È{it is} bello]<It's beautiful>."
+"[Buongiorno, belle]<Good morning, beautiful girls>!" a man shouts at them. "[Comprate i limoni]<Buy the lemons>! [Limoni grandi, limoni buoni]<Big lemons, good lemons>!"
+Sofia looks bored, which is part of the game. "[Due limoni, per_favore]<Two lemons, please>," she says. "Small price."
+
+In her bag, inside a [cornetto] packet, Tess has the [foto]. It has been there for [due giorni]<two days>. She hasn't shown it [a zia Rosa]<to Aunt Rosa>. She hasn't shown it [a Sofia]<to Sofia>. Twice, at the boatyard, she has opened her mouth to tell Luca, and closed it again.
+"[Stai bene]<Are you all right>?" asks Sofia.
+"[Sì, sì]<Yes, yes>. [Tutto bene]<Everything's fine>."
+
+Then somebody laughs. It is a good laugh, low and surprised, like a door that isn't opened very often. Tess looks for it between the hats and [i fiori]<the flowers>, and she finds it, and it belongs to Luca.
+He is with [una donna piccola e vecchia, con gli occhi verdi]<a small old woman with green eyes>. She is holding up [due] tomatoes, and she has a lot to say about them. And Luca [ha un sorriso]<has a smile>. [È{it is} un sorriso grande]<It's a big smile>. It goes all the way up [agli occhi]<to his eyes>, and it changes [tutto].
+"Who is *that*?" says Tess.
+"That is my [fratello]. You [lavori con]<work with> him."
+"[No]. The man I know doesn't have [un sorriso]<a smile>."
+"Ah," says Sofia. "[Ci sono due Luca]<There are two Lucas>. [Un Luca lavora]<One Luca works>. [Un Luca compra]<One Luca buys> tomatoes."
+
+He looks up. Across a table of fish, his [occhi] find Tess. [Il sorriso]<The smile> does not go away as fast as it should.
+Tess lifts [una mano]<a hand>. She also takes one step back, for no reason that she can explain later, and there is a table exactly there.
+[Limoni]. [Limoni, limoni, limoni]<Lemons, lemons, lemons>. They roll under the fish. They roll between people's feet, and past [la donna]<the woman> with the garlic, and away down the hill towards the [porto]. A child cheers.
+"[Scusa]!" Tess is on her [mani] and knees. "[Scusa]! [Compro tutto]<I'll buy everything>! [Compro tutti{all} i limoni]<I'll buy all the lemons>!"
+[L'uomo dei limoni]<The lemon man> has [una mano]<a hand> over his [occhi].
+
+Then there are shoes in front of her. They are very clean shoes. Above them is a [bianca] shirt, and above that is [un sorriso]<a smile>. [È{it is} un sorriso molto bello]<It's a very beautiful smile>, and it knows it.
+"The last two," he says, in perfect English, and he holds them out. "The others are free now. Let them go."
+He helps her up. [Ha gli occhi verdi]<He has green eyes>, [verdi come il mare]<green like the sea> close to the wall. He says a few quiet words [all'uomo dei limoni]<to the lemon man>, and gives him some money, and the shouting stops.
+"[Grazie]," says Tess. "You didn't have to do that."
+"I wanted to meet you."
+In his hand §[ci sono due limoni]<there are two lemons>. He gives her one, like [un fiore]<a flower>.
+"I'm Davide," he says. "And you must be the girl who sat on [la barca]<the boat>."
+Tess laughs. Then she looks past his [bianca] shirt, across the [mercato], to the table with the tomatoes. [La donna con gli occhi verdi]<The woman with the green eyes> is there.
+[Luca non c'è]<Luca isn't there>.
+---
+Q: What has Tess not told anyone about? | The lemons | *The photo | Her job
+Q: What does Tess see Luca do for the first time? | *Laugh | Shout | Buy flowers
+Q: Who helps Tess with the lemons? | Luca | The old man with the hat | *A stranger called Davide

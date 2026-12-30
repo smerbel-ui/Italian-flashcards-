@@ -1,0 +1,62 @@
+it: Piano piano
+en: Little by Little
+new: non; capire; io; tu; parlare; italiano; inglese; parola; piano; qui
+grammar: Saying no with non
+body: To make a sentence negative, put *non* in front of the verb. There is no "do" or "does" to worry about: *parlo* is "I speak", *non parlo* is "I don't speak". You only need *io* and *tu* when you want to stress who.
+hook: One hour a day, until the paint is paid for. And he understood every word she said.
+teaser: Tomorrow: sore hands, old paint, and something hidden underneath it.
+---
+"Take him [un caffè]<a coffee>," says [zia Rosa]<Aunt Rosa> on Friday. "[E un cornetto]<And a croissant>. And the face of a person who is sorry."
+"I've said [scusa] a hundred times."
+"You haven't said it with food." Rosa puts a little paper packet on the tray. "Look. [Zucchero]. I tried it myself. Twice."
+
+The boatyard is a long stone shed at the end of [il porto]<the harbour>, open to the [mare] on one side. Luca is on his knees beside [la barca blu]<the blue boat>.
+"[Buongiorno]," says Tess. She holds out the tray. "[Per_favore]. [Un caffè e un cornetto]<A coffee and a croissant>. [Non è{it is} sale]<It isn't salt>."
+He looks at the cup for quite a long time. He opens the packet, and he puts one finger in [lo zucchero]<the sugar> and tries it. Only then does he drink.
+"[Non è{it is} sale]<It isn't salt>," he agrees. "[È{it is} buono]<It's good>. [Grazie]."
+
+After that there is a silence, with waves in it.
+"[Parli inglese]<Do you speak English>?" asks Tess.
+"[No]. [Io parlo italiano]<I speak Italian>. [Tu parli inglese]<You speak English>."
+"[Sì, sì]<Yes, yes>. §[Io non parlo italiano]<I don't speak Italian>."
+"[Tu parli italiano]<You speak Italian>," says Luca. "[Tu parli]<You speak>... a little."
+"[Io]? [No]!" She holds up six fingers. "[Ho]... six [parole]."
+He seems to think about this. Then he puts down the cup and points.
+"[Barca]," he says.
+
+So it becomes a game. [Una parola]<A word> for [una parola]<a word>. [Barca], boat. He says it like "bot".
+"[È{is it} inglese]<Is that English>?" asks Tess.
+"[È{it is} inglese]<It's English>," says Luca calmly. "Bot."
+[Acqua], water. [Mare], sea. [Casa], house. [Amico], friend. [Sorella], sister. He makes a face at that one. Neither of them says [sale].
+He learns fast. He learns very fast, thinks Tess, for a man who [non parla inglese]<doesn't speak English>.
+
+Then he says something long.
+"§[Non capisco]<I don't understand>," says Tess.
+"[Non capisci]<You don't understand>?"
+"[No, scusa]<No, sorry>. [Non capisco]<I don't understand>. You need to [parlare]... slow."
+He tries again, with his hands. [La barca]<The boat>. The pale shape in the paint. Tess. He rubs his fingers together. Boat, paint, money. Oh.
+Her heart sinks. "[Io capisco]<I understand>. But [io non ho]<I don't have>..." She turns out her pockets. There is a hair clip and half [un cornetto]<a croissant>. "[Ho un cornetto]<I have a croissant>."
+
+Luca studies the half [cornetto]. Then he puts a square of sandpaper in her hand.
+"[Tu]," he says. "[Qui]." He points at the side of [la barca]<the boat>.
+"[Io]? [Qui]?"
+"[Tu, qui]<You, here>."
+All right. Tess thinks of a desk and a plastic name badge, and she attacks. Dust flies. After one minute Luca makes the noise of a man in pain.
+"[No, no, no]<No, no, no>! [Piano]!"
+"Piano? Like the music? [Non capisco]<I don't understand>."
+
+He puts his hand flat on top of hers. It is warm, and rough, and quite [blu]. He moves her hand along the wood, slowly, the way you would stroke a cat that might change its mind.
+"[Piano]," he says. "[Piano piano]<Slowly, little by little>."
+Oh. [Piano]. It means slowly. It means gently. Something in her shoulders that has been tight since Perth begins to let go.
+He takes his hand away, one second later than he needs to.
+
+They work. The light moves across the [mare]. [Piano piano]<Little by little>, a small patch of wood appears, as smooth as the inside of a shell.
+"[Molto bene]<Very good>," says Luca, and he doesn't even look up. Tess is ridiculously proud.
+When the church bell rings, he takes back the sandpaper. He holds up one finger and points at the clock. One hour. He points at the floor. "[Qui]." Then he draws a circle in the air, like the sun going round, and another one.
+"One hour a day," says Tess slowly. "Until I have paid for the paint."
+"[Non capisco]<I don't understand>," says Luca. "[Io parlo italiano]<I speak Italian>. [Io non parlo inglese]<I don't speak English>."
+But he has turned back to [la barca]<the boat> a little too quickly, and she is almost sure that he understood every [parola].
+---
+Q: What does Luca do before he drinks the coffee? | He smells it | *He tastes the sugar | He gives it to a cat
+Q: What does "piano" mean when Luca says it? | A musical instrument | Louder | *Slowly, gently
+Q: How will Tess pay for the paint? | *By working one hour a day | With her plane ticket | With free coffee

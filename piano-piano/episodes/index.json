@@ -51,6 +51,520 @@
     "buono",
     "molto"
    ]
+  },
+  {
+   "n": 4,
+   "it": "Sofia",
+   "en": "Sofia",
+   "hook": "“Nobody touches that boat. Not his friends. Not even his sister.”",
+   "teaser": "Tomorrow: a peace offering, with sugar this time.",
+   "words": [
+    "avere",
+    "anno",
+    "fratello",
+    "sorella",
+    "amico",
+    "casa",
+    "di",
+    "bene",
+    "come",
+    "stare"
+   ]
+  },
+  {
+   "n": 5,
+   "it": "Piano piano",
+   "en": "Little by Little",
+   "hook": "One hour a day, until the paint is paid for. And he understood every word she said.",
+   "teaser": "Tomorrow: sore hands, old paint, and something hidden underneath it.",
+   "words": [
+    "non",
+    "capire",
+    "io",
+    "tu",
+    "parlare",
+    "italiano",
+    "inglese",
+    "parola",
+    "piano",
+    "qui"
+   ]
+  },
+  {
+   "n": 6,
+   "it": "Il nome",
+   "en": "The Name",
+   "hook": "Under the paint there is a name. It’s her grandmother’s.",
+   "teaser": "Tomorrow: a broken cup, and a photo from 1965.",
+   "words": [
+    "lavorare",
+    "guardare",
+    "trovare",
+    "giorno",
+    "mano",
+    "vecchio",
+    "nome",
+    "nonna",
+    "con",
+    "questo"
+   ]
+  },
+  {
+   "n": 7,
+   "it": "Una foto",
+   "en": "A Photograph",
+   "hook": "The man beside her grandmother isn’t her grandfather.",
+   "teaser": "Tomorrow: market day, too many lemons, and a stranger in a white shirt.",
+   "words": [
+    "piccolo",
+    "grande",
+    "nuovo",
+    "giovane",
+    "bianco",
+    "foto",
+    "donna",
+    "uomo",
+    "in",
+    "forse"
+   ]
+  },
+  {
+   "n": 8,
+   "it": "Due limoni",
+   "en": "Two Lemons",
+   "hook": "“I’m Davide. You must be the girl who sat on the boat.”",
+   "teaser": "Tomorrow: a list of questions, and one that Luca won’t answer.",
+   "words": [
+    "mercato",
+    "limone",
+    "fiore",
+    "occhio",
+    "verde",
+    "sorriso",
+    "comprare",
+    "due",
+    "tutto",
+    "a",
+    "ci"
+   ]
+  },
+  {
+   "n": 9,
+   "it": "Domande",
+   "en": "Questions",
+   "hook": "“Sunday. Lunch. You come.” And then: “Don’t show him the photo.”",
+   "teaser": "Tomorrow: Sunday lunch, and an old man who has seen a ghost.",
+   "words": [
+    "chi",
+    "cosa",
+    "dove",
+    "perché",
+    "quando",
+    "domanda",
+    "sapere",
+    "lui",
+    "ma",
+    "vero"
+   ]
+  },
+  {
+   "n": 10,
+   "it": "Domenica",
+   "en": "Sunday",
+   "hook": "The bread falls from his hands. “Elena?”",
+   "teaser": "Tomorrow: the summer of 1965.",
+   "words": [
+    "mio",
+    "tuo",
+    "suo",
+    "famiglia",
+    "domenica",
+    "mangiare",
+    "pane",
+    "vino",
+    "madre",
+    "lei",
+    "poi"
+   ]
+  },
+  {
+   "n": 11,
+   "it": "Un'estate",
+   "en": "One Summer",
+   "hook": "“I asked her to stay. She never answered.”",
+   "teaser": "Tomorrow: a green notebook, and a sentence that Tess isn’t allowed to read.",
+   "words": [
+    "noi",
+    "voi",
+    "loro",
+    "insieme",
+    "storia",
+    "estate",
+    "amore",
+    "raccontare",
+    "ricordare",
+    "per",
+    "che"
+   ]
+  },
+  {
+   "n": 12,
+   "it": "Il quaderno",
+   "en": "The Notebook",
+   "hook": "He writes one whole sentence and closes the cover. “Read it when you know enough.”",
+   "teaser": "Tomorrow: a day off, a small motorboat, and nobody else for miles.",
+   "words": [
+    "leggere",
+    "scrivere",
+    "vedere",
+    "prendere",
+    "lettera",
+    "quaderno",
+    "sera",
+    "sempre",
+    "ancora",
+    "vicino",
+    "anche"
+   ]
+  },
+  {
+   "n": 13,
+   "it": "Lontano",
+   "en": "Far Out",
+   "hook": "The engine coughs and stops. The sun is going down, and neither phone has a signal.",
+   "teaser": "Tomorrow: a very long night, and one jacket between two.",
+   "words": [
+    "andare",
+    "fare",
+    "oggi",
+    "sole",
+    "vento",
+    "onda",
+    "paura",
+    "lontano",
+    "cielo",
+    "adesso",
+    "volta"
+   ]
+  },
+  {
+   "n": 14,
+   "it": "La notte",
+   "en": "The Night",
+   "hook": "He leans closer. Then a searchlight hits them both.",
+   "teaser": "Tomorrow: dinner with the hero of the week.",
+   "words": [
+    "sentire",
+    "dormire",
+    "aprire",
+    "finire",
+    "notte",
+    "stella",
+    "cuore",
+    "voce",
+    "niente",
+    "silenzio",
+    "così"
+   ]
+  },
+  {
+   "n": 15,
+   "it": "La cena",
+   "en": "Dinner",
+   "hook": "Luca looks at the two of them through the glass. Then he walks away.",
+   "teaser": "Tomorrow: a job that Tess loves, and one word she doesn’t know.",
+   "words": [
+    "da",
+    "su",
+    "piazza",
+    "strada",
+    "cena",
+    "tavolo",
+    "porta",
+    "finestra",
+    "dopo",
+    "invitare",
+    "quello"
+   ]
+  },
+  {
+   "n": 16,
+   "it": "Una parola",
+   "en": "One Word",
+   "hook": "There’s one word she doesn’t know. She means to look it up tomorrow.",
+   "teaser": "Tomorrow: a storm, a kitchen with no lights, and two very short words.",
+   "words": [
+    "potere",
+    "volere",
+    "dovere",
+    "aiutare",
+    "lavoro",
+    "soldi",
+    "problema",
+    "facile",
+    "domani",
+    "cantiere",
+    "o"
+   ]
+  },
+  {
+   "n": 17,
+   "it": "La pioggia",
+   "en": "Rain",
+   "hook": "“Mi piaci,” he says, very quietly. Then Sofia is at the door, soaked. “It’s Grandpa.”",
+   "teaser": "Tomorrow: a night in plastic chairs, and an old man’s confession.",
+   "words": [
+    "piacere",
+    "mi",
+    "ti",
+    "pioggia",
+    "cucina",
+    "musica",
+    "ballare",
+    "ridere",
+    "luce",
+    "quasi",
+    "primo"
+   ]
+  },
+  {
+   "n": 18,
+   "it": "La verità di Piero",
+   "en": "Piero's Truth",
+   "hook": "“I never gave Elena the letter. I hid it. It’s still in the boat.”",
+   "teaser": "Tomorrow: lanterns, fried fish, and an envelope on the boatyard door.",
+   "words": [
+    "lo",
+    "ospedale",
+    "medico",
+    "chiamare",
+    "malato",
+    "forte",
+    "portare",
+    "vita",
+    "cercare",
+    "dentro",
+    "altro"
+   ]
+  },
+  {
+   "n": 19,
+   "it": "Prima della festa",
+   "en": "Before the Festival",
+   "hook": "There’s an envelope on the boatyard door. Someone is buying the yard.",
+   "teaser": "Tomorrow: the night of the shooting stars.",
+   "words": [
+    "festa",
+    "paese",
+    "preparare",
+    "vendere",
+    "nessuno",
+    "pronto",
+    "settimana",
+    "contento",
+    "mentre",
+    "più"
+   ]
+  },
+  {
+   "n": 20,
+   "it": "La notte delle stelle",
+   "en": "The Night of Stars",
+   "hook": "“You helped them?”",
+   "teaser": "Tomorrow: an empty chair at seven o’clock, and a story that Rosa has never told.",
+   "words": [
+    "ieri",
+    "pensare",
+    "desiderio",
+    "bacio",
+    "già",
+    "mai",
+    "sbagliare",
+    "credere",
+    "davvero",
+    "verità"
+   ]
+  },
+  {
+   "n": 21,
+   "it": "Partito",
+   "en": "Gone",
+   "hook": "There’s a knock at the door. It isn’t Luca.",
+   "teaser": "Tomorrow: Tess is angry in perfect Italian, and Sofia brings a key.",
+   "words": [
+    "venire",
+    "tornare",
+    "arrivare",
+    "uscire",
+    "partire",
+    "triste",
+    "piangere",
+    "senza",
+    "colpa",
+    "solo"
+   ]
+  },
+  {
+   "n": 22,
+   "it": "La chiave",
+   "en": "The Key",
+   "hook": "Behind a loose board is an envelope, yellow with age. “Per Elena.”",
+   "teaser": "Tomorrow: a letter arrives, sixty years late.",
+   "words": [
+    "dire",
+    "mettere",
+    "chiave",
+    "chiudere",
+    "rispondere",
+    "padre",
+    "arrabbiato",
+    "sotto",
+    "carta",
+    "momento"
+   ]
+  },
+  {
+   "n": 23,
+   "it": "Per Elena",
+   "en": "For Elena",
+   "hook": "“Don’t be like me,” Piero says. And Tess reaches for her notebook.",
+   "teaser": "Tomorrow: Tess reads Luca’s sentence. So can you.",
+   "words": [
+    "si",
+    "sedersi",
+    "fermarsi",
+    "innamorarsi",
+    "svegliarsi",
+    "se",
+    "restare",
+    "coraggio",
+    "caro",
+    "tardi"
+   ]
+  },
+  {
+   "n": 24,
+   "it": "Solo una barca",
+   "en": "Only a Boat",
+   "hook": "She doesn’t call him. She picks up the pen and starts a list.",
+   "teaser": "Tomorrow: the whole town in one small café, and Tess on a chair.",
+   "words": [
+    "prima",
+    "bambino",
+    "sogno",
+    "felice",
+    "diverso",
+    "stesso",
+    "mondo",
+    "scegliere",
+    "allora"
+   ]
+  },
+  {
+   "n": 25,
+   "it": "Davanti a tutti",
+   "en": "In Front of Everyone",
+   "hook": "Someone is standing by the door, still in his work clothes. He has heard everything.",
+   "teaser": "Tomorrow: a long walk, and the hardest conversation of the summer.",
+   "words": [
+    "idea",
+    "ascoltare",
+    "provare",
+    "firmare",
+    "qualcuno",
+    "ogni",
+    "abbastanza",
+    "importante",
+    "gente",
+    "continuare"
+   ]
+  },
+  {
+   "n": 26,
+   "it": "Più difficile",
+   "en": "Harder",
+   "hook": "Five days are left on her ticket, and Perth wants an answer by tomorrow.",
+   "teaser": "Tomorrow: a phone call, a decision, and an open suitcase.",
+   "words": [
+    "meno",
+    "meglio",
+    "difficile",
+    "lungo",
+    "dolce",
+    "giusto",
+    "perdonare",
+    "fiducia",
+    "tempo"
+   ]
+  },
+  {
+   "n": 27,
+   "it": "La decisione",
+   "en": "The Decision",
+   "hook": "Luca sees an open suitcase and a ticket, and he leaves without saying what he came to say.",
+   "teaser": "Tomorrow: the *Elena* goes back to the sea.",
+   "words": [
+    "decidere",
+    "cambiare",
+    "sperare",
+    "settembre",
+    "biglietto",
+    "presto",
+    "telefono",
+    "città",
+    "studiare"
+   ]
+  },
+  {
+   "n": 28,
+   "it": "Elena in mare",
+   "en": "Elena at Sea",
+   "hook": "“I won’t ask you to stay,” he says. She waits for the rest. There isn’t any.",
+   "teaser": "Tomorrow: the first of September, and a bus.",
+   "words": [
+    "lasciare",
+    "valigia",
+    "libero",
+    "ultimo",
+    "abbracciare",
+    "finalmente",
+    "promettere",
+    "chiedere"
+   ]
+  },
+  {
+   "n": 29,
+   "it": "Il primo settembre",
+   "en": "The First of September",
+   "hook": "A blue hand pushes a folded page through the window of a moving bus. “Per Tess.”",
+   "teaser": "Tomorrow: the last page. This letter arrives.",
+   "words": [
+    "autobus",
+    "correre",
+    "salire",
+    "minuto",
+    "ora",
+    "mancare",
+    "subito",
+    "verso"
+   ]
+  },
+  {
+   "n": 30,
+   "it": "Piano piano",
+   "en": "Little by Little",
+   "hook": "The end. And the beginning.",
+   "teaser": "The story is finished, and it’s yours to read again whenever you like.",
+   "words": [
+    "scendere",
+    "amare",
+    "baciare",
+    "vestito",
+    "cominciare",
+    "fine",
+    "sorpresa",
+    "perfetto"
+   ]
   }
  ],
  "words": {
@@ -61,7 +575,8 @@
    "refs": [
     "1:p6s7",
     "2:p5s10",
-    "3:p1s7"
+    "3:p1s7",
+    "4:p2s3"
    ]
   },
   "sì": {
@@ -71,7 +586,27 @@
    "refs": [
     "1:p5s8",
     "2:p6s7",
-    "3:p4s7"
+    "3:p4s7",
+    "4:p6s12",
+    "5:p3s6",
+    "6:p5s4",
+    "7:p1s3",
+    "8:p3s7",
+    "9:p4s12",
+    "10:p1s7",
+    "12:p4s2",
+    "13:p5s21",
+    "14:p3s25",
+    "15:p1s12",
+    "16:p2s4",
+    "19:p3s11",
+    "20:p1s18",
+    "21:p2s10",
+    "26:p5s9",
+    "27:p2s18",
+    "28:p1s12",
+    "29:p1s7",
+    "30:p4s6"
    ]
   },
   "no": {
@@ -81,7 +616,25 @@
    "refs": [
     "1:p9s3",
     "2:p5s7",
-    "3:p8s18"
+    "3:p8s18",
+    "4:p4s8",
+    "5:p6s13",
+    "6:p6s11",
+    "8:p4s12",
+    "11:p1s1",
+    "13:p5s16",
+    "14:p5s7",
+    "15:p5s7",
+    "16:p3s16",
+    "17:p3s17",
+    "19:p1s8",
+    "22:p1s13",
+    "23:p2s3",
+    "24:p3s10",
+    "26:p5s9",
+    "27:p4s3",
+    "28:p4s29",
+    "30:p5s5"
    ]
   },
   "essere": {
@@ -91,7 +644,34 @@
    "refs": [
     "1:p4s14",
     "2:p1s6",
-    "3:p4s6"
+    "3:p4s6",
+    "4:p7s14",
+    "5:p2s11",
+    "6:p8s6",
+    "7:p5s3",
+    "8:p6s14",
+    "9:p3s10",
+    "10:p2s2",
+    "11:p1s6",
+    "12:p3s3",
+    "13:p1s10",
+    "14:p1s2",
+    "15:p3s6",
+    "16:p4s8",
+    "17:p2s2",
+    "18:p4s9",
+    "19:p4s14",
+    "20:p2s4",
+    "21:p1s2",
+    "22:p3s26",
+    "23:p1s6",
+    "24:p1s1",
+    "25:p2s5",
+    "26:p4s1",
+    "27:p2s10",
+    "28:p4s21",
+    "29:p3s10",
+    "30:p5s2"
    ]
   },
   "zia": {
@@ -101,7 +681,31 @@
    "refs": [
     "1:p3s10",
     "2:p7s12",
-    "3:p6s3"
+    "3:p6s3",
+    "4:p6s1",
+    "5:p1s1",
+    "6:p1s4",
+    "7:p3s2",
+    "8:p3s3",
+    "9:p1s10",
+    "10:p3s4",
+    "12:p5s3",
+    "13:p3s9",
+    "14:p1s9",
+    "15:p5s5",
+    "16:p3s14",
+    "17:p3s1",
+    "19:p4s2",
+    "20:p2s3",
+    "21:p2s9",
+    "22:p2s1",
+    "23:p4s4",
+    "24:p5s4",
+    "25:p1s3",
+    "27:p2s13",
+    "28:p3s2",
+    "29:p1s2",
+    "30:p3s31"
    ]
   },
   "caffè": {
@@ -111,7 +715,22 @@
    "refs": [
     "1:p4s4",
     "2:p8s15",
-    "3:p1s10"
+    "3:p1s10",
+    "4:p6s1",
+    "5:p2s6",
+    "6:p1s2",
+    "9:p3s10",
+    "10:p3s7",
+    "11:p6s1",
+    "12:p2s2",
+    "15:p1s7",
+    "17:p2s8",
+    "18:p2s1",
+    "21:p1s6",
+    "22:p2s1",
+    "24:p5s17",
+    "25:p1s3",
+    "30:p4s11"
    ]
   },
   "mare": {
@@ -120,7 +739,25 @@
    "meaning": "sea",
    "refs": [
     "1:p4s14",
-    "2:p6s3"
+    "2:p6s3",
+    "4:p7s1",
+    "5:p8s2",
+    "7:p6s7",
+    "8:p6s9",
+    "11:p3s8",
+    "13:p2s3",
+    "14:p4s1",
+    "17:p1s7",
+    "18:p2s6",
+    "19:p1s7",
+    "20:p2s2",
+    "21:p4s6",
+    "23:p3s3",
+    "24:p3s6",
+    "26:p1s2",
+    "27:p1s8",
+    "28:p3s7",
+    "29:p4s1"
    ]
   },
   "bello": {
@@ -130,7 +767,22 @@
    "refs": [
     "1:p4s14",
     "2:p3s6",
-    "3:p4s6"
+    "3:p4s6",
+    "4:p4s2",
+    "6:p7s15",
+    "8:p6s4",
+    "9:p4s5",
+    "10:p4s17",
+    "11:p4s14",
+    "12:p3s3",
+    "13:p2s2",
+    "15:p3s1",
+    "17:p2s2",
+    "22:p1s27",
+    "25:p3s9",
+    "26:p1s1",
+    "27:p3s11",
+    "30:p3s33"
    ]
   },
   "il": {
@@ -139,7 +791,34 @@
    "meaning": "the",
    "refs": [
     "2:p6s3",
-    "3:p6s17"
+    "3:p6s17",
+    "4:p7s14",
+    "5:p2s2",
+    "6:p2s8",
+    "7:p5s3",
+    "8:p6s20",
+    "9:p3s10",
+    "10:p2s14",
+    "11:p1s6",
+    "12:p1s8",
+    "13:p5s19",
+    "14:p2s5",
+    "15:p1s1",
+    "16:p1s8",
+    "17:p2s8",
+    "18:p4s9",
+    "19:p1s3",
+    "20:p2s4",
+    "21:p3s21",
+    "22:p1s10",
+    "23:p1s6",
+    "24:p1s1",
+    "25:p2s5",
+    "26:p4s1",
+    "27:p3s6",
+    "28:p2s7",
+    "29:p3s10",
+    "30:p5s10"
    ]
   },
   "barca": {
@@ -148,7 +827,28 @@
    "meaning": "boat",
    "refs": [
     "2:p1s6",
-    "3:p4s6"
+    "3:p4s6",
+    "4:p6s11",
+    "5:p2s2",
+    "6:p4s3",
+    "7:p5s3",
+    "8:p6s17",
+    "9:p1s5",
+    "11:p1s6",
+    "12:p6s2",
+    "13:p2s1",
+    "18:p4s28",
+    "19:p2s2",
+    "20:p2s2",
+    "21:p3s6",
+    "22:p3s15",
+    "23:p1s6",
+    "24:p2s1",
+    "25:p3s4",
+    "26:p3s2",
+    "27:p4s3",
+    "28:p2s8",
+    "29:p2s15"
    ]
   },
   "ragazzo": {
@@ -157,7 +857,14 @@
    "meaning": "boy, young man",
    "refs": [
     "2:p2s6",
-    "3:p6s17"
+    "3:p6s17",
+    "4:p4s5",
+    "7:p7s3",
+    "9:p5s12",
+    "11:p2s1",
+    "15:p2s11",
+    "18:p4s18",
+    "23:p3s4"
    ]
   },
   "porto": {
@@ -166,7 +873,18 @@
    "meaning": "harbour",
    "refs": [
     "2:p6s3",
-    "3:p4s5"
+    "3:p4s5",
+    "4:p5s4",
+    "5:p2s1",
+    "7:p4s3",
+    "8:p5s9",
+    "15:p4s7",
+    "18:p4s10",
+    "20:p2s1",
+    "21:p1s3",
+    "23:p4s5",
+    "28:p4s1",
+    "29:p3s5"
    ]
   },
   "blu": {
@@ -175,7 +893,19 @@
    "meaning": "blue",
    "refs": [
     "2:p1s6",
-    "3:p4s5"
+    "3:p4s5",
+    "4:p6s9",
+    "5:p2s2",
+    "6:p5s2",
+    "7:p6s9",
+    "11:p1s6",
+    "13:p2s3",
+    "15:p4s11",
+    "19:p4s1",
+    "21:p4s10",
+    "28:p2s7",
+    "29:p2s8",
+    "30:p5s2"
    ]
   },
   "scusa": {
@@ -184,7 +914,12 @@
    "meaning": "sorry",
    "refs": [
     "2:p8s1",
-    "3:p4s2"
+    "3:p4s2",
+    "4:p7s16",
+    "5:p1s4",
+    "7:p1s8",
+    "8:p5s11",
+    "30:p5s3"
    ]
   },
   "grazie": {
@@ -193,7 +928,12 @@
    "meaning": "thank you",
    "refs": [
     "2:p5s2",
-    "3:p4s3"
+    "3:p4s3",
+    "4:p2s18",
+    "5:p2s13",
+    "8:p6s11",
+    "20:p4s9",
+    "27:p3s4"
    ]
   },
   "e": {
@@ -202,7 +942,34 @@
    "meaning": "and",
    "refs": [
     "2:p6s3",
-    "3:p3s4"
+    "3:p3s4",
+    "4:p8s11",
+    "5:p2s6",
+    "6:p6s16",
+    "7:p3s6",
+    "8:p2s2",
+    "9:p3s12",
+    "10:p6s15",
+    "11:p3s5",
+    "12:p2s3",
+    "13:p3s5",
+    "14:p2s5",
+    "15:p4s16",
+    "16:p5s10",
+    "17:p3s18",
+    "18:p1s1",
+    "19:p4s14",
+    "20:p2s4",
+    "21:p3s21",
+    "22:p1s14",
+    "23:p2s2",
+    "24:p1s1",
+    "25:p3s11",
+    "26:p2s19",
+    "27:p4s12",
+    "28:p4s21",
+    "29:p2s13",
+    "30:p2s13"
    ]
   },
   "un": {
@@ -210,7 +977,34 @@
    "pos": "word",
    "meaning": "a, an",
    "refs": [
-    "3:p4s6"
+    "3:p4s6",
+    "4:p4s2",
+    "5:p2s6",
+    "6:p6s16",
+    "7:p3s5",
+    "8:p6s4",
+    "9:p1s5",
+    "10:p2s2",
+    "11:p4s14",
+    "12:p4s12",
+    "13:p2s1",
+    "14:p3s2",
+    "15:p3s6",
+    "16:p4s8",
+    "17:p2s2",
+    "18:p1s3",
+    "19:p1s10",
+    "20:p5s3",
+    "21:p1s2",
+    "22:p2s11",
+    "23:p2s8",
+    "24:p3s1",
+    "25:p2s21",
+    "26:p2s21",
+    "27:p3s6",
+    "28:p4s31",
+    "29:p3s9",
+    "30:p5s2"
    ]
   },
   "buongiorno": {
@@ -218,7 +1012,13 @@
    "pos": "greeting",
    "meaning": "good morning",
    "refs": [
-    "3:p5s9"
+    "3:p5s9",
+    "4:p2s4",
+    "5:p2s3",
+    "6:p4s4",
+    "8:p2s12",
+    "16:p5s14",
+    "17:p1s14"
    ]
   },
   "per favore": {
@@ -226,7 +1026,13 @@
    "pos": "word",
    "meaning": "please",
    "refs": [
-    "3:p3s4"
+    "3:p3s4",
+    "4:p1s5",
+    "5:p2s5",
+    "8:p2s16",
+    "11:p6s3",
+    "23:p1s11",
+    "25:p1s7"
    ]
   },
   "acqua": {
@@ -234,7 +1040,11 @@
    "pos": "noun",
    "meaning": "water",
    "refs": [
-    "3:p1s10"
+    "3:p1s10",
+    "4:p5s3",
+    "5:p4s8",
+    "6:p4s1",
+    "12:p2s11"
    ]
   },
   "cornetto": {
@@ -242,7 +1052,13 @@
    "pos": "noun",
    "meaning": "Italian croissant",
    "refs": [
-    "3:p1s10"
+    "3:p1s10",
+    "4:p5s1",
+    "5:p2s6",
+    "7:p3s5",
+    "8:p3s1",
+    "9:p5s2",
+    "21:p2s5"
    ]
   },
   "zucchero": {
@@ -250,7 +1066,11 @@
    "pos": "noun",
    "meaning": "sugar",
    "refs": [
-    "3:p2s4"
+    "3:p2s4",
+    "4:p1s1",
+    "5:p2s9",
+    "9:p3s11",
+    "21:p1s6"
    ]
   },
   "sale": {
@@ -258,7 +1078,15 @@
    "pos": "noun",
    "meaning": "salt",
    "refs": [
-    "3:p2s4"
+    "3:p2s4",
+    "4:p1s5",
+    "5:p2s11",
+    "9:p3s12",
+    "10:p3s8",
+    "12:p3s4",
+    "17:p2s8",
+    "18:p2s4",
+    "30:p4s11"
    ]
   },
   "buono": {
@@ -266,7 +1094,17 @@
    "pos": "adjective",
    "meaning": "good",
    "refs": [
-    "3:p7s8"
+    "3:p7s8",
+    "5:p2s12",
+    "6:p4s7",
+    "7:p7s6",
+    "8:p2s14",
+    "9:p3s21",
+    "10:p3s7",
+    "13:p2s5",
+    "18:p2s3",
+    "27:p2s9",
+    "28:p1s10"
    ]
   },
   "molto": {
@@ -274,7 +1112,4065 @@
    "pos": "word",
    "meaning": "very, a lot",
    "refs": [
-    "3:p4s6"
+    "3:p4s6",
+    "4:p3s17",
+    "5:p8s4",
+    "6:p3s5",
+    "7:p1s4",
+    "8:p6s4",
+    "9:p1s2",
+    "10:p2s2",
+    "11:p1s5",
+    "12:p4s10",
+    "13:p3s3",
+    "14:p1s16",
+    "15:p5s14",
+    "17:p1s1",
+    "18:p1s5",
+    "19:p1s11",
+    "20:p3s17",
+    "21:p4s7",
+    "22:p1s19",
+    "26:p4s3",
+    "27:p1s1",
+    "28:p2s6",
+    "30:p3s14"
+   ]
+  },
+  "avere": {
+   "ep": 4,
+   "pos": "verb",
+   "meaning": "to have",
+   "refs": [
+    "4:p4s2",
+    "5:p5s19",
+    "6:p6s16",
+    "7:p1s4",
+    "8:p4s6",
+    "9:p1s10",
+    "10:p2s15",
+    "11:p4s10",
+    "12:p4s12",
+    "13:p3s14",
+    "14:p4s12",
+    "15:p5s9",
+    "16:p2s6",
+    "17:p3s1",
+    "18:p4s10",
+    "19:p4s21",
+    "20:p4s5",
+    "21:p3s6",
+    "22:p2s19",
+    "23:p2s8",
+    "24:p4s4",
+    "25:p3s5",
+    "26:p5s6",
+    "27:p2s10",
+    "28:p2s5",
+    "29:p2s13",
+    "30:p2s10"
+   ]
+  },
+  "anno": {
+   "ep": 4,
+   "pos": "noun",
+   "meaning": "year",
+   "refs": [
+    "4:p8s4",
+    "6:p5s6",
+    "7:p3s10",
+    "10:p2s15",
+    "11:p1s10",
+    "21:p3s9",
+    "28:p2s15"
+   ]
+  },
+  "fratello": {
+   "ep": 4,
+   "pos": "noun",
+   "meaning": "brother",
+   "refs": [
+    "4:p7s13",
+    "6:p4s2",
+    "8:p4s10",
+    "10:p4s21",
+    "12:p1s8",
+    "22:p2s4"
+   ]
+  },
+  "sorella": {
+   "ep": 4,
+   "pos": "noun",
+   "meaning": "sister",
+   "refs": [
+    "4:p7s14",
+    "5:p4s12",
+    "6:p4s7",
+    "7:p3s3",
+    "10:p4s13"
+   ]
+  },
+  "amico": {
+   "ep": 4,
+   "pos": "noun",
+   "meaning": "friend",
+   "refs": [
+    "4:p2s21",
+    "5:p4s11",
+    "6:p4s8",
+    "7:p7s6",
+    "10:p6s5",
+    "12:p4s11",
+    "14:p3s6",
+    "16:p2s6",
+    "17:p1s3",
+    "20:p4s9",
+    "25:p1s7"
+   ]
+  },
+  "casa": {
+   "ep": 4,
+   "pos": "noun",
+   "meaning": "house, home",
+   "refs": [
+    "4:p4s2",
+    "5:p4s10",
+    "7:p2s1",
+    "10:p2s2",
+    "12:p4s10",
+    "13:p3s9",
+    "15:p3s16",
+    "17:p1s6",
+    "19:p1s10",
+    "23:p5s1"
+   ]
+  },
+  "di": {
+   "ep": 4,
+   "pos": "word",
+   "meaning": "of, from",
+   "refs": [
+    "4:p7s14",
+    "6:p8s6",
+    "7:p3s2",
+    "8:p5s16",
+    "9:p3s6",
+    "10:p3s4",
+    "11:p4s7",
+    "12:p4s12",
+    "13:p3s9",
+    "14:p4s3",
+    "15:p3s4",
+    "17:p1s1",
+    "18:p2s1",
+    "19:p4s14",
+    "20:p4s16",
+    "21:p1s2",
+    "22:p2s14",
+    "23:p4s14",
+    "24:p4s12",
+    "25:p3s5",
+    "26:p1s6",
+    "27:p4s3",
+    "28:p2s5",
+    "29:p3s10",
+    "30:p3s7"
+   ]
+  },
+  "bene": {
+   "ep": 4,
+   "pos": "word",
+   "meaning": "well",
+   "refs": [
+    "4:p8s11",
+    "5:p8s4",
+    "6:p4s5",
+    "8:p3s6",
+    "10:p1s11",
+    "14:p5s5",
+    "18:p3s1",
+    "20:p4s11",
+    "21:p3s31",
+    "29:p1s6"
+   ]
+  },
+  "come": {
+   "ep": 4,
+   "pos": "word",
+   "meaning": "how, like",
+   "refs": [
+    "4:p7s2",
+    "6:p5s5",
+    "7:p1s12",
+    "8:p6s9",
+    "9:p1s5",
+    "10:p2s5",
+    "11:p1s6",
+    "12:p6s13",
+    "14:p2s4",
+    "15:p3s21",
+    "17:p3s10",
+    "18:p2s17",
+    "21:p3s5",
+    "23:p4s16",
+    "26:p3s13",
+    "30:p5s21"
+   ]
+  },
+  "stare": {
+   "ep": 4,
+   "pos": "verb",
+   "meaning": "to be, to stay",
+   "refs": [
+    "4:p7s2",
+    "6:p7s19",
+    "8:p3s6",
+    "10:p2s5",
+    "18:p3s1",
+    "19:p1s7",
+    "22:p2s1"
+   ]
+  },
+  "non": {
+   "ep": 5,
+   "pos": "word",
+   "meaning": "not",
+   "refs": [
+    "5:p3s7",
+    "6:p6s16",
+    "7:p7s4",
+    "8:p6s21",
+    "9:p4s3",
+    "10:p4s21",
+    "11:p4s7",
+    "12:p4s12",
+    "13:p3s14",
+    "14:p1s2",
+    "15:p5s11",
+    "16:p3s16",
+    "17:p2s8",
+    "18:p4s15",
+    "19:p4s6",
+    "20:p2s4",
+    "21:p2s12",
+    "22:p2s19",
+    "23:p4s13",
+    "24:p6s2",
+    "25:p2s21",
+    "26:p2s19",
+    "27:p4s3",
+    "28:p2s5",
+    "29:p2s18",
+    "30:p5s11"
+   ]
+  },
+  "capire": {
+   "ep": 5,
+   "pos": "verb",
+   "meaning": "to understand",
+   "refs": [
+    "5:p5s2",
+    "6:p5s7",
+    "9:p2s13",
+    "11:p4s8",
+    "12:p4s19",
+    "14:p2s9",
+    "20:p5s8",
+    "21:p3s17",
+    "23:p1s13",
+    "24:p4s12"
+   ]
+  },
+  "io": {
+   "ep": 5,
+   "pos": "word",
+   "meaning": "I",
+   "refs": [
+    "5:p3s7",
+    "6:p3s13",
+    "10:p2s13",
+    "11:p3s16",
+    "12:p4s19",
+    "13:p2s7",
+    "14:p4s6",
+    "17:p3s6",
+    "18:p4s23",
+    "19:p3s5",
+    "20:p5s16",
+    "21:p3s13",
+    "22:p2s6",
+    "23:p2s13",
+    "24:p5s17",
+    "25:p4s1",
+    "26:p2s4",
+    "27:p2s32",
+    "28:p4s14",
+    "29:p2s7",
+    "30:p4s6"
+   ]
+  },
+  "tu": {
+   "ep": 5,
+   "pos": "word",
+   "meaning": "you",
+   "refs": [
+    "5:p3s8",
+    "6:p3s11",
+    "7:p7s4",
+    "9:p4s3",
+    "12:p5s6",
+    "13:p1s5",
+    "14:p5s7",
+    "16:p2s5",
+    "17:p5s4",
+    "19:p1s7",
+    "20:p3s8",
+    "21:p3s5",
+    "22:p1s10",
+    "23:p2s8",
+    "26:p2s5",
+    "27:p2s25",
+    "28:p4s23",
+    "29:p2s16",
+    "30:p2s7"
+   ]
+  },
+  "parlare": {
+   "ep": 5,
+   "pos": "verb",
+   "meaning": "to speak",
+   "refs": [
+    "5:p3s7",
+    "6:p3s13",
+    "9:p4s3",
+    "10:p4s21",
+    "11:p4s7",
+    "14:p3s26",
+    "16:p1s1",
+    "18:p1s12",
+    "19:p2s12",
+    "20:p3s21",
+    "21:p4s8",
+    "22:p1s7",
+    "23:p2s4",
+    "24:p5s14",
+    "25:p5s2",
+    "26:p4s5",
+    "27:p1s9",
+    "28:p3s3",
+    "29:p4s15"
+   ]
+  },
+  "italiano": {
+   "ep": 5,
+   "pos": "noun",
+   "meaning": "Italian",
+   "refs": [
+    "5:p3s7",
+    "6:p3s14",
+    "9:p1s3",
+    "10:p4s8",
+    "12:p2s14",
+    "14:p3s26",
+    "16:p3s4",
+    "17:p4s17"
+   ]
+  },
+  "inglese": {
+   "ep": 5,
+   "pos": "noun",
+   "meaning": "English",
+   "refs": [
+    "5:p8s16",
+    "9:p6s13",
+    "10:p4s21",
+    "11:p2s5",
+    "16:p2s6",
+    "20:p4s12",
+    "24:p6s7",
+    "25:p2s6"
+   ]
+  },
+  "parola": {
+   "ep": 5,
+   "pos": "noun",
+   "meaning": "word",
+   "refs": [
+    "5:p4s2",
+    "6:p6s10",
+    "7:p7s9",
+    "9:p6s14",
+    "12:p1s8",
+    "15:p5s11",
+    "16:p5s3",
+    "17:p4s17",
+    "20:p5s3",
+    "21:p1s2",
+    "22:p3s26",
+    "24:p3s1",
+    "25:p2s2",
+    "26:p5s6",
+    "27:p1s10",
+    "28:p4s16",
+    "29:p3s2",
+    "30:p2s2"
+   ]
+  },
+  "piano": {
+   "ep": 5,
+   "pos": "word",
+   "meaning": "slowly, softly",
+   "refs": [
+    "5:p7s4",
+    "6:p7s2",
+    "7:p3s10",
+    "11:p2s5",
+    "13:p2s15",
+    "20:p2s2",
+    "22:p3s16",
+    "24:p1s3",
+    "26:p1s2",
+    "30:p5s26"
+   ]
+  },
+  "qui": {
+   "ep": 5,
+   "pos": "word",
+   "meaning": "here",
+   "refs": [
+    "5:p6s8",
+    "6:p6s15",
+    "8:p1s8",
+    "10:p5s4",
+    "11:p6s2",
+    "12:p5s3",
+    "13:p3s2",
+    "14:p1s8",
+    "16:p5s1",
+    "18:p4s24",
+    "21:p4s4",
+    "23:p3s6",
+    "24:p4s2",
+    "27:p3s4",
+    "29:p2s3",
+    "30:p3s3"
+   ]
+  },
+  "lavorare": {
+   "ep": 6,
+   "pos": "verb",
+   "meaning": "to work",
+   "refs": [
+    "6:p3s13",
+    "8:p4s11",
+    "10:p2s11",
+    "11:p5s16",
+    "13:p1s5",
+    "16:p3s1",
+    "19:p3s19",
+    "20:p4s11",
+    "21:p1s3",
+    "23:p3s11",
+    "25:p2s7",
+    "26:p4s21",
+    "27:p2s13"
+   ]
+  },
+  "guardare": {
+   "ep": 6,
+   "pos": "verb",
+   "meaning": "to look at",
+   "refs": [
+    "6:p2s12",
+    "7:p6s6",
+    "8:p1s7",
+    "10:p6s15",
+    "11:p4s1",
+    "12:p5s10",
+    "13:p5s19",
+    "14:p2s6",
+    "15:p4s10",
+    "16:p3s18",
+    "17:p3s13",
+    "18:p3s12",
+    "19:p1s7",
+    "20:p2s4",
+    "21:p4s6",
+    "22:p1s33",
+    "23:p3s3",
+    "24:p4s18",
+    "25:p2s12",
+    "26:p3s2",
+    "27:p3s5",
+    "29:p4s1",
+    "30:p3s14"
+   ]
+  },
+  "trovare": {
+   "ep": 6,
+   "pos": "verb",
+   "meaning": "to find",
+   "refs": [
+    "6:p2s8",
+    "7:p2s7",
+    "9:p1s5",
+    "12:p2s7",
+    "18:p1s13",
+    "21:p3s6",
+    "22:p3s13",
+    "24:p6s11"
+   ]
+  },
+  "giorno": {
+   "ep": 6,
+   "pos": "noun",
+   "meaning": "day",
+   "refs": [
+    "6:p2s1",
+    "7:p5s5",
+    "8:p3s2",
+    "9:p5s1",
+    "16:p5s1",
+    "19:p4s1",
+    "23:p2s6",
+    "25:p2s7",
+    "26:p2s9",
+    "27:p2s11",
+    "28:p1s1",
+    "30:p2s7"
+   ]
+  },
+  "mano": {
+   "ep": 6,
+   "pos": "noun",
+   "meaning": "hand",
+   "refs": [
+    "6:p2s8",
+    "7:p7s3",
+    "8:p5s16",
+    "9:p1s10",
+    "10:p6s3",
+    "11:p4s1",
+    "13:p2s15",
+    "14:p3s9",
+    "15:p4s5",
+    "17:p2s17",
+    "18:p4s26",
+    "20:p3s12",
+    "22:p3s15",
+    "23:p4s14",
+    "26:p4s14",
+    "27:p1s3",
+    "28:p2s7",
+    "29:p4s9",
+    "30:p5s2"
+   ]
+  },
+  "vecchio": {
+   "ep": 6,
+   "pos": "adjective",
+   "meaning": "old",
+   "refs": [
+    "6:p3s5",
+    "7:p5s2",
+    "8:p4s4",
+    "10:p2s2",
+    "11:p2s2",
+    "12:p4s11",
+    "13:p2s13",
+    "17:p3s1",
+    "18:p1s7",
+    "19:p4s6",
+    "22:p3s24",
+    "23:p1s10",
+    "27:p1s10",
+    "28:p1s9"
+   ]
+  },
+  "nome": {
+   "ep": 6,
+   "pos": "noun",
+   "meaning": "name",
+   "refs": [
+    "6:p6s16",
+    "7:p1s4",
+    "9:p3s6",
+    "10:p4s11",
+    "11:p4s17",
+    "19:p4s17",
+    "22:p3s17",
+    "23:p1s6",
+    "25:p3s5",
+    "28:p2s7"
+   ]
+  },
+  "nonna": {
+   "ep": 6,
+   "pos": "noun",
+   "meaning": "grandmother",
+   "refs": [
+    "6:p8s6",
+    "7:p7s4",
+    "9:p3s6",
+    "10:p2s14",
+    "11:p1s7",
+    "12:p3s5",
+    "17:p5s11",
+    "18:p1s5",
+    "24:p5s14",
+    "25:p3s5",
+    "27:p2s33",
+    "28:p2s4",
+    "29:p2s15",
+    "30:p2s4"
+   ]
+  },
+  "con": {
+   "ep": 6,
+   "pos": "word",
+   "meaning": "with",
+   "refs": [
+    "6:p2s8",
+    "7:p3s5",
+    "8:p6s20",
+    "9:p6s5",
+    "10:p2s2",
+    "12:p6s12",
+    "13:p2s15",
+    "16:p1s11",
+    "17:p3s9",
+    "18:p3s14",
+    "19:p2s2",
+    "20:p4s12",
+    "21:p3s6",
+    "22:p1s7",
+    "23:p4s4",
+    "25:p2s14",
+    "26:p4s2",
+    "27:p2s13",
+    "28:p1s5",
+    "30:p2s9"
+   ]
+  },
+  "questo": {
+   "ep": 6,
+   "pos": "word",
+   "meaning": "this",
+   "refs": [
+    "6:p3s5",
+    "7:p5s3",
+    "8:p2s8",
+    "9:p1s5",
+    "10:p2s6",
+    "11:p4s7",
+    "12:p3s7",
+    "13:p2s22",
+    "14:p2s7",
+    "16:p3s14",
+    "17:p4s3",
+    "18:p3s3",
+    "19:p1s1",
+    "20:p2s6",
+    "22:p1s23",
+    "25:p2s6",
+    "26:p5s6",
+    "27:p3s14",
+    "28:p2s8",
+    "29:p2s14",
+    "30:p2s6"
+   ]
+  },
+  "piccolo": {
+   "ep": 7,
+   "pos": "adjective",
+   "meaning": "small",
+   "refs": [
+    "7:p4s1",
+    "8:p4s4",
+    "9:p4s16",
+    "10:p5s4",
+    "12:p1s9",
+    "13:p2s1",
+    "14:p5s2",
+    "17:p2s2",
+    "18:p4s1",
+    "19:p2s2",
+    "20:p1s18",
+    "21:p2s2",
+    "23:p5s5",
+    "25:p2s5",
+    "29:p4s18"
+   ]
+  },
+  "grande": {
+   "ep": 7,
+   "pos": "adjective",
+   "meaning": "big",
+   "refs": [
+    "7:p3s2",
+    "8:p2s14",
+    "9:p5s12",
+    "10:p6s2",
+    "13:p3s3",
+    "14:p5s1",
+    "15:p1s6",
+    "16:p2s2",
+    "18:p1s1",
+    "20:p1s12",
+    "28:p4s4",
+    "30:p3s34"
+   ]
+  },
+  "nuovo": {
+   "ep": 7,
+   "pos": "adjective",
+   "meaning": "new",
+   "refs": [
+    "7:p5s3",
+    "11:p4s14",
+    "12:p1s3",
+    "13:p2s2",
+    "19:p4s7"
+   ]
+  },
+  "giovane": {
+   "ep": 7,
+   "pos": "adjective",
+   "meaning": "young",
+   "refs": [
+    "7:p4s6",
+    "9:p5s12",
+    "10:p6s14",
+    "11:p5s14",
+    "18:p1s3"
+   ]
+  },
+  "bianco": {
+   "ep": 7,
+   "pos": "adjective",
+   "meaning": "white",
+   "refs": [
+    "7:p4s1",
+    "8:p6s3",
+    "9:p6s1",
+    "13:p3s7",
+    "15:p3s6",
+    "18:p1s1",
+    "19:p4s7",
+    "20:p4s2",
+    "22:p1s33"
+   ]
+  },
+  "foto": {
+   "ep": 7,
+   "pos": "noun",
+   "meaning": "photo",
+   "refs": [
+    "7:p5s3",
+    "8:p3s1",
+    "9:p5s8",
+    "10:p5s5",
+    "11:p5s8"
+   ]
+  },
+  "donna": {
+   "ep": 7,
+   "pos": "noun",
+   "meaning": "woman",
+   "refs": [
+    "7:p4s6",
+    "8:p6s20",
+    "9:p1s4",
+    "12:p4s16",
+    "18:p1s3",
+    "21:p4s15",
+    "25:p4s9"
+   ]
+  },
+  "uomo": {
+   "ep": 7,
+   "pos": "noun",
+   "meaning": "man",
+   "refs": [
+    "7:p3s4",
+    "8:p5s16",
+    "10:p6s2",
+    "13:p2s13",
+    "15:p4s2",
+    "19:p1s3",
+    "20:p4s2",
+    "21:p3s6",
+    "28:p2s11"
+   ]
+  },
+  "in": {
+   "ep": 7,
+   "pos": "word",
+   "meaning": "in",
+   "refs": [
+    "7:p5s3",
+    "9:p1s10",
+    "10:p6s3",
+    "11:p5s8",
+    "12:p1s3",
+    "14:p5s9",
+    "15:p5s5",
+    "16:p4s4",
+    "17:p2s8",
+    "18:p4s15",
+    "19:p1s3",
+    "20:p3s12",
+    "21:p1s3",
+    "22:p1s20",
+    "24:p5s14",
+    "25:p2s7",
+    "26:p2s17",
+    "27:p2s5",
+    "28:p1s8",
+    "29:p2s10",
+    "30:p3s29"
+   ]
+  },
+  "forse": {
+   "ep": 7,
+   "pos": "word",
+   "meaning": "maybe",
+   "refs": [
+    "7:p6s2",
+    "9:p2s14",
+    "11:p6s15",
+    "13:p2s21",
+    "16:p4s8",
+    "27:p1s8"
+   ]
+  },
+  "mercato": {
+   "ep": 8,
+   "pos": "noun",
+   "meaning": "market",
+   "refs": [
+    "8:p1s2",
+    "9:p1s12",
+    "13:p2s20",
+    "14:p2s2"
+   ]
+  },
+  "limone": {
+   "ep": 8,
+   "pos": "noun",
+   "meaning": "lemon",
+   "refs": [
+    "8:p6s14",
+    "9:p4s4",
+    "12:p3s2",
+    "13:p4s1",
+    "17:p2s5",
+    "22:p3s24",
+    "27:p1s3"
+   ]
+  },
+  "fiore": {
+   "ep": 8,
+   "pos": "noun",
+   "meaning": "flower",
+   "refs": [
+    "8:p6s15",
+    "10:p2s2",
+    "11:p3s5",
+    "12:p3s3",
+    "15:p3s6"
+   ]
+  },
+  "occhio": {
+   "ep": 8,
+   "pos": "noun",
+   "meaning": "eye",
+   "refs": [
+    "6:p2s7",
+    "8:p6s20",
+    "9:p5s7",
+    "10:p6s9",
+    "11:p1s6",
+    "22:p1s26",
+    "23:p1s10",
+    "24:p5s3"
+   ]
+  },
+  "verde": {
+   "ep": 8,
+   "pos": "adjective",
+   "meaning": "green",
+   "refs": [
+    "8:p6s20",
+    "10:p1s3",
+    "12:p1s2",
+    "13:p3s2",
+    "16:p3s1",
+    "23:p5s5",
+    "24:p4s18"
+   ]
+  },
+  "sorriso": {
+   "ep": 8,
+   "pos": "noun",
+   "meaning": "smile",
+   "refs": [
+    "8:p6s4",
+    "9:p4s16",
+    "10:p6s9",
+    "11:p3s14",
+    "15:p2s2",
+    "21:p5s9",
+    "22:p1s39"
+   ]
+  },
+  "comprare": {
+   "ep": 8,
+   "pos": "verb",
+   "meaning": "to buy",
+   "refs": [
+    "8:p5s15",
+    "11:p3s5",
+    "12:p1s1",
+    "14:p2s2",
+    "20:p4s5",
+    "21:p3s9",
+    "22:p1s36",
+    "23:p2s6",
+    "25:p2s18"
+   ]
+  },
+  "due": {
+   "ep": 8,
+   "pos": "word",
+   "meaning": "two",
+   "refs": [
+    "4:p5s3",
+    "8:p6s14",
+    "11:p3s4",
+    "12:p5s3",
+    "13:p2s15",
+    "14:p1s16",
+    "15:p5s14",
+    "16:p3s9",
+    "17:p2s18",
+    "18:p3s12",
+    "19:p2s13",
+    "21:p4s15",
+    "22:p3s26",
+    "23:p2s11",
+    "25:p4s10",
+    "26:p1s5",
+    "29:p4s20",
+    "30:p5s25"
+   ]
+  },
+  "tutto": {
+   "ep": 8,
+   "pos": "word",
+   "meaning": "all, everything",
+   "refs": [
+    "6:p2s8",
+    "8:p1s8",
+    "9:p4s3",
+    "11:p3s10",
+    "12:p1s3",
+    "13:p3s14",
+    "14:p1s10",
+    "15:p1s1",
+    "17:p2s6",
+    "18:p4s9",
+    "19:p1s1",
+    "20:p5s16",
+    "21:p2s2",
+    "22:p3s13",
+    "23:p2s2",
+    "24:p1s1",
+    "25:p5s3",
+    "26:p1s4",
+    "27:p2s1",
+    "28:p3s2",
+    "30:p3s31"
+   ]
+  },
+  "a": {
+   "ep": 8,
+   "pos": "word",
+   "meaning": "to, at",
+   "refs": [
+    "8:p3s3",
+    "9:p2s15",
+    "10:p2s12",
+    "12:p3s3",
+    "13:p5s10",
+    "14:p3s5",
+    "15:p3s5",
+    "16:p3s14",
+    "17:p1s6",
+    "18:p2s6",
+    "19:p1s10",
+    "20:p4s9",
+    "21:p1s3",
+    "22:p1s14",
+    "23:p5s1",
+    "24:p6s7",
+    "25:p2s6",
+    "26:p2s19",
+    "27:p2s13",
+    "28:p2s5",
+    "29:p4s15",
+    "30:p3s38"
+   ]
+  },
+  "ci": {
+   "ep": 8,
+   "pos": "word",
+   "meaning": "there",
+   "refs": [
+    "8:p6s14",
+    "10:p4s2",
+    "11:p3s5",
+    "12:p3s3",
+    "13:p1s10",
+    "14:p1s2",
+    "15:p3s6",
+    "16:p2s9",
+    "17:p1s1",
+    "18:p4s9",
+    "19:p4s17",
+    "20:p2s1",
+    "22:p3s26",
+    "24:p5s2",
+    "25:p5s4",
+    "26:p4s3",
+    "27:p4s12",
+    "28:p4s28",
+    "29:p2s8",
+    "30:p5s2"
+   ]
+  },
+  "chi": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "who",
+   "refs": [
+    "9:p3s2",
+    "10:p1s8",
+    "12:p6s1",
+    "14:p1s8",
+    "16:p1s11",
+    "19:p4s16",
+    "21:p2s1"
+   ]
+  },
+  "cosa": {
+   "ep": 9,
+   "pos": "noun",
+   "meaning": "what, thing",
+   "refs": [
+    "9:p1s10",
+    "11:p6s19",
+    "12:p2s7",
+    "13:p1s1",
+    "14:p4s3",
+    "15:p4s5",
+    "17:p5s1",
+    "18:p3s8",
+    "19:p2s5",
+    "20:p1s5",
+    "21:p3s17",
+    "22:p1s28",
+    "24:p6s3",
+    "25:p3s6",
+    "26:p2s5",
+    "27:p2s30",
+    "28:p4s23",
+    "29:p2s3",
+    "30:p2s11"
+   ]
+  },
+  "dove": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "where",
+   "refs": [
+    "9:p3s10",
+    "10:p1s4",
+    "13:p1s12",
+    "14:p1s7",
+    "18:p4s22",
+    "22:p3s17",
+    "25:p4s7",
+    "29:p2s8",
+    "30:p3s17"
+   ]
+  },
+  "perché": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "why, because",
+   "refs": [
+    "9:p3s6",
+    "12:p2s14",
+    "13:p1s8",
+    "14:p3s4",
+    "17:p2s13",
+    "19:p4s15",
+    "20:p2s3",
+    "22:p1s5"
+   ]
+  },
+  "quando": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "when",
+   "refs": [
+    "9:p3s5",
+    "12:p6s7",
+    "13:p4s4",
+    "14:p4s15",
+    "15:p1s6",
+    "21:p1s9",
+    "22:p1s27",
+    "23:p5s1",
+    "24:p2s1",
+    "25:p5s1",
+    "26:p1s11",
+    "27:p2s16",
+    "30:p4s11"
+   ]
+  },
+  "domanda": {
+   "ep": 9,
+   "pos": "noun",
+   "meaning": "question",
+   "refs": [
+    "9:p1s2",
+    "13:p3s16",
+    "14:p3s2",
+    "15:p3s14",
+    "16:p4s10",
+    "21:p4s7",
+    "28:p4s9",
+    "30:p4s13"
+   ]
+  },
+  "sapere": {
+   "ep": 9,
+   "pos": "verb",
+   "meaning": "to know",
+   "refs": [
+    "9:p3s10",
+    "10:p1s8",
+    "11:p3s16",
+    "12:p6s14",
+    "14:p1s8",
+    "15:p1s1",
+    "17:p5s1",
+    "20:p3s21",
+    "21:p2s2",
+    "22:p1s18",
+    "23:p3s10",
+    "24:p3s9",
+    "25:p3s12",
+    "26:p4s20",
+    "28:p4s11",
+    "30:p3s31"
+   ]
+  },
+  "lui": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "he, him",
+   "refs": [
+    "9:p5s16",
+    "10:p6s15",
+    "11:p6s19",
+    "12:p4s10",
+    "15:p1s8",
+    "16:p5s13",
+    "17:p3s14",
+    "18:p2s6",
+    "20:p3s21",
+    "21:p3s18",
+    "22:p2s5",
+    "23:p3s3",
+    "24:p3s9",
+    "26:p4s19",
+    "27:p2s19",
+    "28:p4s31",
+    "29:p4s15",
+    "30:p5s11"
+   ]
+  },
+  "ma": {
+   "ep": 9,
+   "pos": "word",
+   "meaning": "but",
+   "refs": [
+    "9:p4s16",
+    "10:p6s7",
+    "11:p4s7",
+    "12:p4s12",
+    "13:p2s22",
+    "14:p2s5",
+    "15:p1s6",
+    "16:p4s9",
+    "17:p2s2",
+    "18:p1s7",
+    "19:p4s6",
+    "20:p3s11",
+    "21:p2s12",
+    "22:p1s4",
+    "23:p2s14",
+    "24:p5s10",
+    "25:p2s5",
+    "26:p1s3",
+    "27:p2s10",
+    "28:p4s28",
+    "29:p3s3",
+    "30:p2s13"
+   ]
+  },
+  "vero": {
+   "ep": 9,
+   "pos": "adjective",
+   "meaning": "true, right?",
+   "refs": [
+    "9:p4s16",
+    "10:p4s18",
+    "11:p5s16",
+    "13:p2s17",
+    "14:p3s3",
+    "16:p2s14",
+    "18:p4s7",
+    "30:p5s23"
+   ]
+  },
+  "mio": {
+   "ep": 10,
+   "pos": "word",
+   "meaning": "my",
+   "refs": [
+    "10:p3s7",
+    "11:p1s7",
+    "12:p4s14",
+    "14:p4s14",
+    "15:p3s9",
+    "16:p2s5",
+    "18:p4s9",
+    "19:p4s31",
+    "20:p4s5",
+    "21:p3s21",
+    "22:p1s7",
+    "23:p1s10",
+    "24:p5s10",
+    "25:p3s5",
+    "26:p2s15",
+    "27:p2s4",
+    "28:p1s5",
+    "30:p2s4"
+   ]
+  },
+  "tuo": {
+   "ep": 10,
+   "pos": "word",
+   "meaning": "your",
+   "refs": [
+    "10:p3s4",
+    "12:p1s8",
+    "13:p3s9",
+    "14:p5s9",
+    "17:p2s17",
+    "18:p2s3",
+    "21:p2s12",
+    "22:p1s24",
+    "23:p2s11",
+    "24:p5s14",
+    "26:p3s18",
+    "27:p2s33",
+    "29:p2s17",
+    "30:p5s4"
+   ]
+  },
+  "suo": {
+   "ep": 10,
+   "pos": "word",
+   "meaning": "his, her",
+   "refs": [
+    "10:p2s14",
+    "11:p1s6",
+    "14:p4s1",
+    "15:p5s9",
+    "18:p4s26",
+    "19:p1s12",
+    "20:p3s12",
+    "21:p5s9",
+    "22:p1s39",
+    "24:p3s3",
+    "25:p2s5",
+    "26:p5s7",
+    "27:p1s5",
+    "28:p4s21",
+    "29:p1s2",
+    "30:p5s11"
+   ]
+  },
+  "famiglia": {
+   "ep": 10,
+   "pos": "noun",
+   "meaning": "family",
+   "refs": [
+    "10:p2s6",
+    "11:p4s3",
+    "14:p2s4",
+    "15:p3s7",
+    "16:p1s8",
+    "18:p4s10",
+    "20:p4s5",
+    "25:p3s8"
+   ]
+  },
+  "domenica": {
+   "ep": 10,
+   "pos": "noun",
+   "meaning": "Sunday",
+   "refs": [
+    "10:p2s12",
+    "14:p2s4",
+    "15:p1s2",
+    "16:p1s8",
+    "25:p1s1"
+   ]
+  },
+  "mangiare": {
+   "ep": 10,
+   "pos": "verb",
+   "meaning": "to eat",
+   "refs": [
+    "10:p2s12",
+    "14:p2s3",
+    "15:p3s2",
+    "16:p1s11",
+    "17:p2s5",
+    "21:p2s5"
+   ]
+  },
+  "pane": {
+   "ep": 10,
+   "pos": "noun",
+   "meaning": "bread",
+   "refs": [
+    "10:p6s3",
+    "11:p3s5",
+    "13:p4s1",
+    "14:p2s5",
+    "17:p2s3",
+    "18:p3s3",
+    "19:p4s2",
+    "21:p3s2",
+    "23:p2s6",
+    "29:p1s2",
+    "30:p3s29"
+   ]
+  },
+  "vino": {
+   "ep": 10,
+   "pos": "noun",
+   "meaning": "wine",
+   "refs": [
+    "10:p3s4",
+    "11:p3s7",
+    "14:p2s5",
+    "15:p3s19"
+   ]
+  },
+  "madre": {
+   "ep": 10,
+   "pos": "noun",
+   "meaning": "mother",
+   "refs": [
+    "10:p2s11",
+    "11:p3s17",
+    "14:p3s5",
+    "15:p3s9",
+    "16:p2s6",
+    "18:p1s4",
+    "21:p4s4",
+    "27:p1s5"
+   ]
+  },
+  "lei": {
+   "ep": 10,
+   "pos": "word",
+   "meaning": "she, her",
+   "refs": [
+    "10:p6s15",
+    "11:p4s14",
+    "12:p6s14",
+    "13:p2s22",
+    "14:p1s10",
+    "15:p1s9",
+    "16:p5s13",
+    "17:p3s14",
+    "18:p4s15",
+    "19:p4s3",
+    "20:p3s21",
+    "21:p4s8",
+    "23:p4s6",
+    "24:p6s3",
+    "25:p3s3",
+    "28:p4s18",
+    "29:p2s18",
+    "30:p5s10"
+   ]
+  },
+  "poi": {
+   "ep": 10,
+   "pos": "word",
+   "meaning": "then",
+   "refs": [
+    "10:p3s8",
+    "11:p3s5",
+    "12:p6s12",
+    "13:p2s19",
+    "14:p2s6",
+    "15:p4s14",
+    "16:p5s3",
+    "17:p3s3",
+    "18:p2s5",
+    "19:p4s4",
+    "21:p3s6",
+    "22:p1s18",
+    "23:p4s14",
+    "24:p3s4",
+    "25:p2s3",
+    "26:p2s19",
+    "27:p1s9",
+    "28:p2s7",
+    "29:p1s12",
+    "30:p5s13"
+   ]
+  },
+  "noi": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "we, us",
+   "refs": [
+    "11:p3s10",
+    "15:p3s7",
+    "16:p5s2",
+    "17:p3s12",
+    "19:p1s6",
+    "25:p2s18",
+    "26:p4s9"
+   ]
+  },
+  "voi": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "you (more than one person)",
+   "refs": [
+    "11:p5s16",
+    "12:p5s3",
+    "15:p3s12",
+    "16:p5s14",
+    "23:p4s22"
+   ]
+  },
+  "loro": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "they",
+   "refs": [
+    "11:p5s8",
+    "14:p5s2",
+    "15:p3s20",
+    "17:p3s17",
+    "18:p3s12",
+    "25:p2s7",
+    "26:p1s5"
+   ]
+  },
+  "insieme": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "together",
+   "refs": [
+    "11:p3s10",
+    "14:p2s3",
+    "15:p3s2",
+    "16:p5s13",
+    "17:p2s9",
+    "23:p4s9",
+    "25:p2s19",
+    "30:p5s18"
+   ]
+  },
+  "storia": {
+   "ep": 11,
+   "pos": "noun",
+   "meaning": "story",
+   "refs": [
+    "11:p6s2",
+    "14:p3s29",
+    "15:p1s1",
+    "17:p3s3",
+    "30:p5s16"
+   ]
+  },
+  "estate": {
+   "ep": 11,
+   "pos": "noun",
+   "meaning": "summer",
+   "refs": [
+    "11:p3s10",
+    "13:p1s10",
+    "14:p3s8",
+    "17:p1s1",
+    "21:p3s4",
+    "24:p4s3",
+    "28:p1s1",
+    "29:p3s10",
+    "30:p5s14"
+   ]
+  },
+  "amore": {
+   "ep": 11,
+   "pos": "noun",
+   "meaning": "love",
+   "refs": [
+    "11:p3s16",
+    "12:p4s17",
+    "15:p5s6",
+    "17:p3s3",
+    "18:p4s9",
+    "27:p1s12",
+    "28:p2s9"
+   ]
+  },
+  "raccontare": {
+   "ep": 11,
+   "pos": "verb",
+   "meaning": "to tell (a story)",
+   "refs": [
+    "11:p2s3",
+    "14:p2s6",
+    "15:p1s2",
+    "17:p2s14",
+    "18:p2s5",
+    "20:p1s5",
+    "21:p3s3",
+    "27:p2s1"
+   ]
+  },
+  "ricordare": {
+   "ep": 11,
+   "pos": "verb",
+   "meaning": "to remember",
+   "refs": [
+    "11:p3s19",
+    "14:p3s8",
+    "15:p1s3",
+    "16:p4s2",
+    "17:p2s17",
+    "19:p5s9",
+    "20:p1s18",
+    "23:p2s13"
+   ]
+  },
+  "per": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "for",
+   "refs": [
+    "11:p3s10",
+    "13:p2s22",
+    "14:p1s16",
+    "15:p2s2",
+    "16:p2s8",
+    "17:p5s9",
+    "18:p3s5",
+    "19:p1s11",
+    "20:p3s2",
+    "21:p3s4",
+    "22:p1s24",
+    "23:p2s13",
+    "24:p6s2",
+    "25:p3s13",
+    "26:p4s1",
+    "27:p3s6",
+    "28:p4s31",
+    "29:p3s1",
+    "30:p3s14"
+   ]
+  },
+  "che": {
+   "ep": 11,
+   "pos": "word",
+   "meaning": "that, who, which",
+   "refs": [
+    "11:p3s16",
+    "12:p4s16",
+    "13:p3s15",
+    "14:p1s8",
+    "15:p3s2",
+    "16:p4s2",
+    "18:p4s18",
+    "22:p2s19",
+    "25:p3s8",
+    "26:p4s18",
+    "28:p3s3",
+    "29:p4s1",
+    "30:p3s32"
+   ]
+  },
+  "leggere": {
+   "ep": 12,
+   "pos": "verb",
+   "meaning": "to read",
+   "refs": [
+    "12:p2s3",
+    "15:p3s15",
+    "16:p3s2",
+    "18:p4s15",
+    "19:p4s8",
+    "23:p1s11",
+    "24:p1s3",
+    "26:p4s17",
+    "27:p4s11"
+   ]
+  },
+  "scrivere": {
+   "ep": 12,
+   "pos": "verb",
+   "meaning": "to write",
+   "refs": [
+    "12:p1s8",
+    "15:p5s12",
+    "16:p3s2",
+    "18:p4s7",
+    "22:p2s6",
+    "23:p2s5",
+    "24:p6s7",
+    "25:p2s6",
+    "26:p4s18",
+    "27:p3s4",
+    "29:p3s1",
+    "30:p2s4"
+   ]
+  },
+  "vedere": {
+   "ep": 12,
+   "pos": "verb",
+   "meaning": "to see",
+   "refs": [
+    "12:p3s7",
+    "13:p3s7",
+    "14:p4s10",
+    "15:p4s1",
+    "16:p5s13",
+    "17:p1s11",
+    "18:p2s19",
+    "19:p4s4",
+    "22:p1s10",
+    "24:p5s3",
+    "25:p5s3",
+    "27:p3s13"
+   ]
+  },
+  "prendere": {
+   "ep": 12,
+   "pos": "verb",
+   "meaning": "to take",
+   "refs": [
+    "12:p2s2",
+    "13:p2s10",
+    "15:p4s11",
+    "16:p2s13",
+    "18:p2s2",
+    "20:p3s12",
+    "22:p3s23",
+    "23:p4s14",
+    "30:p4s11"
+   ]
+  },
+  "lettera": {
+   "ep": 12,
+   "pos": "noun",
+   "meaning": "letter",
+   "refs": [
+    "12:p4s12",
+    "15:p5s11",
+    "16:p3s11",
+    "18:p4s22",
+    "19:p4s4",
+    "22:p3s17",
+    "23:p1s5",
+    "24:p6s1",
+    "26:p5s7",
+    "28:p3s6",
+    "29:p4s17",
+    "30:p2s6"
+   ]
+  },
+  "quaderno": {
+   "ep": 12,
+   "pos": "noun",
+   "meaning": "notebook",
+   "refs": [
+    "12:p2s3",
+    "15:p5s15",
+    "16:p4s4",
+    "18:p4s21",
+    "23:p5s7",
+    "24:p6s4",
+    "26:p4s17"
+   ]
+  },
+  "sera": {
+   "ep": 12,
+   "pos": "noun",
+   "meaning": "evening",
+   "refs": [
+    "12:p2s2",
+    "13:p4s5",
+    "15:p3s1",
+    "16:p3s1",
+    "17:p4s4",
+    "19:p2s1",
+    "20:p2s1",
+    "25:p1s1",
+    "26:p2s21",
+    "27:p1s4",
+    "30:p3s17"
+   ]
+  },
+  "sempre": {
+   "ep": 12,
+   "pos": "word",
+   "meaning": "always",
+   "refs": [
+    "10:p3s4",
+    "11:p3s10",
+    "12:p4s16",
+    "13:p5s4",
+    "14:p3s29",
+    "15:p1s6",
+    "18:p1s2",
+    "19:p3s4",
+    "20:p3s7",
+    "23:p2s17",
+    "29:p4s18",
+    "30:p3s31"
+   ]
+  },
+  "ancora": {
+   "ep": 12,
+   "pos": "word",
+   "meaning": "still, again",
+   "refs": [
+    "11:p5s8",
+    "12:p5s3",
+    "13:p3s4",
+    "14:p4s9",
+    "15:p5s5",
+    "16:p3s11",
+    "18:p4s26",
+    "19:p4s9",
+    "20:p2s3",
+    "21:p3s20",
+    "22:p2s16",
+    "24:p3s2",
+    "25:p5s1",
+    "26:p4s3",
+    "28:p4s27",
+    "29:p2s10",
+    "30:p1s2"
+   ]
+  },
+  "vicino": {
+   "ep": 12,
+   "pos": "word",
+   "meaning": "near",
+   "refs": [
+    "12:p3s3",
+    "13:p3s8",
+    "14:p1s16",
+    "15:p3s5",
+    "20:p3s17",
+    "21:p3s2",
+    "23:p1s4",
+    "25:p5s4",
+    "26:p1s2",
+    "28:p4s1",
+    "30:p4s1"
+   ]
+  },
+  "anche": {
+   "ep": 12,
+   "pos": "word",
+   "meaning": "also",
+   "refs": [
+    "12:p2s2",
+    "13:p2s1",
+    "17:p5s4",
+    "18:p2s4",
+    "19:p2s9",
+    "20:p5s10",
+    "22:p2s6",
+    "23:p4s6",
+    "25:p2s15",
+    "26:p4s7",
+    "27:p4s1",
+    "28:p4s19",
+    "30:p3s38"
+   ]
+  },
+  "andare": {
+   "ep": 13,
+   "pos": "verb",
+   "meaning": "to go",
+   "refs": [
+    "11:p4s4",
+    "13:p2s2",
+    "15:p4s16",
+    "17:p1s6",
+    "18:p1s11",
+    "19:p4s3",
+    "20:p5s23",
+    "21:p1s3",
+    "22:p3s16",
+    "24:p3s3",
+    "25:p5s9",
+    "26:p1s2",
+    "27:p4s17",
+    "29:p4s1",
+    "30:p3s13"
+   ]
+  },
+  "fare": {
+   "ep": 13,
+   "pos": "verb",
+   "meaning": "to do, to make",
+   "refs": [
+    "13:p3s16",
+    "14:p3s2",
+    "15:p3s14",
+    "16:p4s10",
+    "18:p1s13",
+    "19:p2s5",
+    "21:p4s7",
+    "24:p6s3",
+    "26:p2s5",
+    "28:p2s9",
+    "29:p2s3",
+    "30:p5s21"
+   ]
+  },
+  "oggi": {
+   "ep": 13,
+   "pos": "word",
+   "meaning": "today",
+   "refs": [
+    "10:p1s4",
+    "13:p1s1",
+    "14:p4s12",
+    "15:p2s4",
+    "16:p1s2",
+    "17:p1s3",
+    "18:p3s1",
+    "20:p1s11",
+    "21:p1s15",
+    "26:p1s6",
+    "27:p4s2",
+    "30:p4s2"
+   ]
+  },
+  "sole": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "sun",
+   "refs": [
+    "13:p5s19",
+    "14:p4s12",
+    "18:p2s19",
+    "19:p5s11"
+   ]
+  },
+  "vento": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "wind",
+   "refs": [
+    "13:p2s21",
+    "14:p1s2",
+    "17:p3s18",
+    "19:p4s1",
+    "25:p5s1",
+    "26:p4s7",
+    "28:p4s19"
+   ]
+  },
+  "onda": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "wave",
+   "refs": [
+    "13:p5s19",
+    "14:p1s2",
+    "15:p1s6",
+    "19:p4s11"
+   ]
+  },
+  "paura": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "fear",
+   "refs": [
+    "11:p4s10",
+    "13:p3s14",
+    "14:p4s12",
+    "18:p4s10",
+    "19:p4s21",
+    "23:p4s17",
+    "24:p4s23",
+    "27:p2s30",
+    "30:p2s5"
+   ]
+  },
+  "lontano": {
+   "ep": 13,
+   "pos": "word",
+   "meaning": "far",
+   "refs": [
+    "13:p3s5",
+    "14:p3s6",
+    "15:p4s16",
+    "18:p1s11",
+    "26:p3s2"
+   ]
+  },
+  "cielo": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "sky",
+   "refs": [
+    "13:p5s19",
+    "14:p4s9",
+    "17:p1s2",
+    "19:p4s1",
+    "24:p4s21"
+   ]
+  },
+  "adesso": {
+   "ep": 13,
+   "pos": "word",
+   "meaning": "now",
+   "refs": [
+    "12:p2s2",
+    "13:p3s5",
+    "14:p3s2",
+    "17:p2s15",
+    "18:p4s22",
+    "20:p3s21",
+    "24:p4s23",
+    "25:p3s1",
+    "26:p2s5",
+    "27:p3s8"
+   ]
+  },
+  "volta": {
+   "ep": 13,
+   "pos": "noun",
+   "meaning": "time (one time, two times)",
+   "refs": [
+    "13:p2s22",
+    "14:p3s24",
+    "17:p5s9",
+    "19:p4s9",
+    "21:p4s4",
+    "22:p3s15",
+    "23:p4s4",
+    "24:p3s2",
+    "25:p4s10"
+   ]
+  },
+  "sentire": {
+   "ep": 14,
+   "pos": "verb",
+   "meaning": "to hear, to feel",
+   "refs": [
+    "14:p4s6",
+    "16:p3s9",
+    "17:p3s18",
+    "19:p5s11",
+    "20:p2s6",
+    "22:p3s6",
+    "23:p5s3",
+    "25:p5s1",
+    "29:p4s6"
+   ]
+  },
+  "dormire": {
+   "ep": 14,
+   "pos": "verb",
+   "meaning": "to sleep",
+   "refs": [
+    "14:p5s7",
+    "16:p3s12",
+    "18:p2s18",
+    "20:p1s1",
+    "23:p2s2",
+    "24:p1s1",
+    "27:p1s2"
+   ]
+  },
+  "aprire": {
+   "ep": 14,
+   "pos": "verb",
+   "meaning": "to open",
+   "refs": [
+    "14:p3s9",
+    "15:p3s4",
+    "17:p5s6",
+    "18:p4s21",
+    "19:p4s8",
+    "21:p5s6",
+    "22:p3s2",
+    "23:p5s7",
+    "25:p5s2",
+    "27:p4s8",
+    "28:p4s4",
+    "29:p3s6",
+    "30:p1s1"
+   ]
+  },
+  "finire": {
+   "ep": 14,
+   "pos": "verb",
+   "meaning": "to finish",
+   "refs": [
+    "11:p6s2",
+    "14:p3s29",
+    "17:p3s17",
+    "18:p4s13",
+    "20:p5s23",
+    "23:p3s14",
+    "26:p5s10",
+    "30:p3s35"
+   ]
+  },
+  "notte": {
+   "ep": 14,
+   "pos": "noun",
+   "meaning": "night",
+   "refs": [
+    "14:p5s1",
+    "15:p1s1",
+    "18:p1s2",
+    "19:p2s13",
+    "20:p3s11",
+    "21:p1s2",
+    "22:p3s1",
+    "24:p3s6",
+    "26:p5s7"
+   ]
+  },
+  "stella": {
+   "ep": 14,
+   "pos": "noun",
+   "meaning": "star",
+   "refs": [
+    "14:p2s6",
+    "15:p5s14",
+    "17:p4s7",
+    "20:p3s2"
+   ]
+  },
+  "cuore": {
+   "ep": 14,
+   "pos": "noun",
+   "meaning": "heart",
+   "refs": [
+    "14:p4s14",
+    "18:p1s6",
+    "19:p3s14",
+    "20:p3s18",
+    "24:p3s3"
+   ]
+  },
+  "voce": {
+   "ep": 14,
+   "pos": "noun",
+   "meaning": "voice",
+   "refs": [
+    "14:p5s9",
+    "15:p3s3",
+    "16:p3s9",
+    "17:p4s13",
+    "24:p5s2",
+    "25:p2s5",
+    "27:p1s10",
+    "28:p4s21",
+    "29:p4s6"
+   ]
+  },
+  "niente": {
+   "ep": 14,
+   "pos": "word",
+   "meaning": "nothing",
+   "refs": [
+    "14:p4s6",
+    "15:p5s17",
+    "16:p3s4",
+    "17:p1s11",
+    "22:p1s21",
+    "25:p5s3",
+    "27:p2s22",
+    "28:p4s12",
+    "29:p3s2"
+   ]
+  },
+  "silenzio": {
+   "ep": 14,
+   "pos": "noun",
+   "meaning": "silence",
+   "refs": [
+    "14:p5s9",
+    "18:p4s19",
+    "19:p4s10",
+    "20:p4s8",
+    "21:p4s15",
+    "25:p4s3",
+    "26:p2s1",
+    "30:p3s18"
+   ]
+  },
+  "così": {
+   "ep": 14,
+   "pos": "word",
+   "meaning": "so, like this",
+   "refs": [
+    "14:p4s15",
+    "18:p2s14",
+    "19:p3s10",
+    "20:p5s23",
+    "23:p2s5",
+    "24:p5s5",
+    "26:p4s12",
+    "27:p2s33",
+    "30:p3s35"
+   ]
+  },
+  "da": {
+   "ep": 15,
+   "pos": "word",
+   "meaning": "from, by",
+   "refs": [
+    "15:p4s16",
+    "18:p2s19",
+    "19:p1s10",
+    "20:p1s5",
+    "21:p5s5",
+    "23:p1s9",
+    "24:p4s11",
+    "25:p3s4",
+    "27:p2s4",
+    "29:p1s12"
+   ]
+  },
+  "su": {
+   "ep": 15,
+   "pos": "word",
+   "meaning": "on",
+   "refs": [
+    "15:p3s6",
+    "16:p5s10",
+    "17:p3s18",
+    "19:p4s4",
+    "20:p2s2",
+    "21:p3s15",
+    "22:p3s26",
+    "23:p1s5",
+    "24:p3s6",
+    "25:p5s1",
+    "26:p5s7",
+    "27:p4s12",
+    "28:p2s7",
+    "29:p2s4",
+    "30:p5s2"
+   ]
+  },
+  "piazza": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "square",
+   "refs": [
+    "15:p3s1",
+    "17:p4s4",
+    "19:p1s3",
+    "20:p3s12",
+    "29:p2s10"
+   ]
+  },
+  "strada": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "street, road",
+   "refs": [
+    "15:p4s2",
+    "17:p1s7",
+    "19:p1s1",
+    "21:p3s15",
+    "26:p4s1",
+    "27:p1s2",
+    "29:p4s18"
+   ]
+  },
+  "cena": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "dinner",
+   "refs": [
+    "15:p2s3",
+    "16:p1s10",
+    "19:p1s4",
+    "20:p4s7",
+    "21:p3s1",
+    "30:p3s26"
+   ]
+  },
+  "tavolo": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "table",
+   "refs": [
+    "15:p3s6",
+    "16:p5s10",
+    "19:p1s3",
+    "21:p3s2",
+    "22:p2s11",
+    "23:p1s5",
+    "25:p4s9",
+    "27:p4s12"
+   ]
+  },
+  "porta": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "door",
+   "refs": [
+    "14:p4s15",
+    "15:p5s2",
+    "16:p5s15",
+    "17:p5s6",
+    "18:p1s11",
+    "19:p4s4",
+    "21:p1s5",
+    "22:p1s4",
+    "23:p1s1",
+    "25:p5s4",
+    "27:p4s8"
+   ]
+  },
+  "finestra": {
+   "ep": 15,
+   "pos": "noun",
+   "meaning": "window",
+   "refs": [
+    "15:p3s5",
+    "17:p3s18",
+    "18:p2s19",
+    "21:p3s2",
+    "23:p5s4",
+    "29:p1s12"
+   ]
+  },
+  "dopo": {
+   "ep": 15,
+   "pos": "word",
+   "meaning": "after, later",
+   "refs": [
+    "15:p1s1",
+    "16:p3s9",
+    "18:p2s18",
+    "20:p1s10",
+    "21:p3s9",
+    "28:p2s15"
+   ]
+  },
+  "invitare": {
+   "ep": 15,
+   "pos": "verb",
+   "meaning": "to invite",
+   "refs": [
+    "15:p2s3",
+    "19:p3s5",
+    "20:p4s7",
+    "21:p3s1"
+   ]
+  },
+  "quello": {
+   "ep": 15,
+   "pos": "word",
+   "meaning": "that",
+   "refs": [
+    "14:p2s7",
+    "15:p1s1",
+    "16:p3s11",
+    "17:p4s4",
+    "18:p4s1",
+    "19:p2s13",
+    "20:p1s18",
+    "23:p3s14",
+    "24:p3s6",
+    "25:p3s8",
+    "26:p5s7",
+    "27:p1s6",
+    "28:p1s4"
+   ]
+  },
+  "potere": {
+   "ep": 16,
+   "pos": "verb",
+   "meaning": "to be able to, can",
+   "refs": [
+    "16:p1s11",
+    "17:p1s6",
+    "18:p1s8",
+    "20:p3s21",
+    "22:p1s6",
+    "24:p6s3",
+    "25:p3s8",
+    "29:p2s18",
+    "30:p4s12"
+   ]
+  },
+  "volere": {
+   "ep": 16,
+   "pos": "verb",
+   "meaning": "to want",
+   "refs": [
+    "16:p1s11",
+    "17:p2s5",
+    "18:p3s14",
+    "20:p1s11",
+    "21:p3s29",
+    "22:p1s28",
+    "23:p2s14",
+    "24:p4s12",
+    "25:p2s11",
+    "26:p5s9",
+    "27:p1s6",
+    "28:p1s8",
+    "29:p1s11",
+    "30:p4s6"
+   ]
+  },
+  "dovere": {
+   "ep": 16,
+   "pos": "verb",
+   "meaning": "to have to, must",
+   "refs": [
+    "16:p2s13",
+    "17:p3s13",
+    "20:p1s3",
+    "22:p2s16",
+    "25:p2s15",
+    "30:p5s10"
+   ]
+  },
+  "aiutare": {
+   "ep": 16,
+   "pos": "verb",
+   "meaning": "to help",
+   "refs": [
+    "16:p2s5",
+    "19:p1s8",
+    "20:p4s12",
+    "22:p2s19"
+   ]
+  },
+  "lavoro": {
+   "ep": 16,
+   "pos": "noun",
+   "meaning": "work, job",
+   "refs": [
+    "16:p3s14",
+    "17:p1s14",
+    "19:p2s9",
+    "21:p3s33",
+    "24:p4s4",
+    "26:p4s3",
+    "27:p2s11"
+   ]
+  },
+  "soldi": {
+   "ep": 16,
+   "pos": "noun",
+   "meaning": "money",
+   "refs": [
+    "16:p5s10",
+    "19:p4s18",
+    "20:p1s7",
+    "22:p1s38",
+    "23:p2s10",
+    "24:p6s11",
+    "25:p3s11",
+    "27:p2s10"
+   ]
+  },
+  "problema": {
+   "ep": 16,
+   "pos": "noun",
+   "meaning": "problem",
+   "refs": [
+    "16:p2s13",
+    "17:p1s6",
+    "20:p1s12",
+    "22:p1s27"
+   ]
+  },
+  "facile": {
+   "ep": 16,
+   "pos": "adjective",
+   "meaning": "easy",
+   "refs": [
+    "16:p4s9",
+    "19:p2s12",
+    "21:p3s33",
+    "22:p1s21",
+    "26:p1s13"
+   ]
+  },
+  "domani": {
+   "ep": 16,
+   "pos": "word",
+   "meaning": "tomorrow",
+   "refs": [
+    "14:p4s12",
+    "16:p1s5",
+    "18:p1s8",
+    "20:p1s3",
+    "21:p1s10",
+    "22:p3s9",
+    "23:p2s4",
+    "26:p5s10",
+    "28:p4s5",
+    "30:p5s18"
+   ]
+  },
+  "cantiere": {
+   "ep": 16,
+   "pos": "noun",
+   "meaning": "boatyard",
+   "refs": [
+    "16:p4s8",
+    "17:p1s6",
+    "18:p2s7",
+    "19:p5s6",
+    "20:p4s5",
+    "22:p2s14",
+    "24:p5s4",
+    "25:p4s13",
+    "26:p4s1",
+    "28:p1s3"
+   ]
+  },
+  "o": {
+   "ep": 16,
+   "pos": "word",
+   "meaning": "or",
+   "refs": [
+    "16:p2s13",
+    "17:p2s5",
+    "19:p1s8",
+    "21:p1s11",
+    "24:p6s1",
+    "26:p5s9",
+    "27:p1s8"
+   ]
+  },
+  "piacere": {
+   "ep": 17,
+   "pos": "verb",
+   "meaning": "to be pleasing (mi piace)",
+   "refs": [
+    "14:p5s9",
+    "16:p3s14",
+    "17:p2s8",
+    "19:p2s14",
+    "21:p3s21",
+    "22:p1s35",
+    "26:p3s18"
+   ]
+  },
+  "mi": {
+   "ep": 17,
+   "pos": "word",
+   "meaning": "me, to me",
+   "refs": [
+    "14:p5s9",
+    "16:p3s14",
+    "17:p2s8",
+    "18:p2s6",
+    "19:p2s14",
+    "20:p5s14",
+    "21:p3s21",
+    "22:p1s9",
+    "23:p2s7",
+    "24:p5s1",
+    "26:p2s17",
+    "27:p2s20",
+    "28:p1s5",
+    "29:p2s9",
+    "30:p2s13"
+   ]
+  },
+  "ti": {
+   "ep": 17,
+   "pos": "word",
+   "meaning": "you, to you",
+   "refs": [
+    "15:p2s3",
+    "17:p2s3",
+    "19:p3s7",
+    "21:p3s1",
+    "22:p2s19",
+    "23:p2s13",
+    "26:p2s9",
+    "28:p4s14",
+    "29:p2s10",
+    "30:p2s13"
+   ]
+  },
+  "pioggia": {
+   "ep": 17,
+   "pos": "noun",
+   "meaning": "rain",
+   "refs": [
+    "17:p3s18",
+    "21:p2s8",
+    "22:p3s6",
+    "23:p5s3"
+   ]
+  },
+  "cucina": {
+   "ep": 17,
+   "pos": "noun",
+   "meaning": "kitchen",
+   "refs": [
+    "15:p5s5",
+    "16:p3s1",
+    "17:p3s9",
+    "18:p2s16",
+    "19:p2s13",
+    "21:p2s7",
+    "26:p2s10"
+   ]
+  },
+  "musica": {
+   "ep": 17,
+   "pos": "noun",
+   "meaning": "music",
+   "refs": [
+    "17:p3s17",
+    "20:p2s6",
+    "21:p2s8",
+    "22:p1s35",
+    "28:p1s8"
+   ]
+  },
+  "ballare": {
+   "ep": 17,
+   "pos": "verb",
+   "meaning": "to dance",
+   "refs": [
+    "17:p3s9",
+    "19:p3s14",
+    "20:p2s3",
+    "21:p5s5",
+    "28:p2s5"
+   ]
+  },
+  "ridere": {
+   "ep": 17,
+   "pos": "verb",
+   "meaning": "to laugh",
+   "refs": [
+    "15:p3s20",
+    "17:p5s9",
+    "18:p4s18",
+    "20:p3s3",
+    "23:p2s9",
+    "24:p3s4",
+    "25:p2s20",
+    "26:p2s23",
+    "30:p3s38"
+   ]
+  },
+  "luce": {
+   "ep": 17,
+   "pos": "noun",
+   "meaning": "light",
+   "refs": [
+    "17:p2s2",
+    "18:p1s2",
+    "19:p2s2",
+    "20:p2s1",
+    "22:p3s4"
+   ]
+  },
+  "quasi": {
+   "ep": 17,
+   "pos": "word",
+   "meaning": "almost",
+   "refs": [
+    "17:p1s2",
+    "19:p3s18",
+    "21:p5s5",
+    "22:p3s9",
+    "25:p4s14",
+    "26:p2s23"
+   ]
+  },
+  "primo": {
+   "ep": 17,
+   "pos": "adjective",
+   "meaning": "first",
+   "refs": [
+    "14:p3s24",
+    "17:p5s9",
+    "18:p2s19",
+    "19:p4s1",
+    "20:p3s20",
+    "21:p5s9",
+    "23:p2s6",
+    "27:p3s6",
+    "28:p2s9",
+    "29:p1s1",
+    "30:p4s11"
+   ]
+  },
+  "lo": {
+   "ep": 18,
+   "pos": "word",
+   "meaning": "him, it",
+   "refs": [
+    "18:p4s15",
+    "19:p5s11",
+    "20:p5s22",
+    "21:p1s12",
+    "22:p1s35",
+    "23:p3s6",
+    "24:p3s9",
+    "25:p3s12",
+    "26:p2s11",
+    "27:p2s35",
+    "28:p4s31",
+    "30:p4s19"
+   ]
+  },
+  "ospedale": {
+   "ep": 18,
+   "pos": "noun",
+   "meaning": "hospital",
+   "refs": [
+    "18:p1s1",
+    "21:p4s9",
+    "22:p2s15",
+    "24:p5s14",
+    "30:p3s35"
+   ]
+  },
+  "medico": {
+   "ep": 18,
+   "pos": "noun",
+   "meaning": "doctor",
+   "refs": [
+    "18:p1s3",
+    "19:p1s11",
+    "20:p2s4",
+    "21:p4s10",
+    "25:p1s4",
+    "28:p2s5"
+   ]
+  },
+  "chiamare": {
+   "ep": 18,
+   "pos": "verb",
+   "meaning": "to call",
+   "refs": [
+    "18:p1s12",
+    "19:p1s12",
+    "21:p1s4",
+    "24:p6s1",
+    "26:p2s9"
+   ]
+  },
+  "malato": {
+   "ep": 18,
+   "pos": "adjective",
+   "meaning": "ill",
+   "refs": [
+    "18:p1s5",
+    "19:p1s11",
+    "20:p2s3",
+    "21:p4s9"
+   ]
+  },
+  "forte": {
+   "ep": 18,
+   "pos": "adjective",
+   "meaning": "strong",
+   "refs": [
+    "17:p1s1",
+    "18:p4s26",
+    "20:p2s2",
+    "23:p2s11",
+    "24:p3s3",
+    "27:p2s30",
+    "28:p3s2"
+   ]
+  },
+  "portare": {
+   "ep": 18,
+   "pos": "verb",
+   "meaning": "to carry, to bring",
+   "refs": [
+    "18:p4s24",
+    "19:p1s3",
+    "21:p3s2",
+    "23:p3s6"
+   ]
+  },
+  "vita": {
+   "ep": 18,
+   "pos": "noun",
+   "meaning": "life",
+   "refs": [
+    "18:p4s15",
+    "19:p4s31",
+    "20:p1s18",
+    "21:p3s21",
+    "23:p2s13",
+    "24:p4s4",
+    "27:p2s14",
+    "30:p3s22"
+   ]
+  },
+  "cercare": {
+   "ep": 18,
+   "pos": "verb",
+   "meaning": "to look for",
+   "refs": [
+    "17:p3s2",
+    "18:p4s24",
+    "19:p2s2",
+    "20:p1s7",
+    "22:p3s6",
+    "25:p1s6",
+    "28:p4s16"
+   ]
+  },
+  "dentro": {
+   "ep": 18,
+   "pos": "word",
+   "meaning": "inside",
+   "refs": [
+    "18:p4s9",
+    "19:p2s2",
+    "22:p3s5",
+    "23:p1s6",
+    "28:p2s3",
+    "29:p2s15"
+   ]
+  },
+  "altro": {
+   "ep": 18,
+   "pos": "adjective",
+   "meaning": "other",
+   "refs": [
+    "18:p3s15",
+    "21:p1s3",
+    "22:p3s15",
+    "23:p4s24",
+    "24:p3s1",
+    "25:p2s14",
+    "28:p4s20",
+    "30:p3s35"
+   ]
+  },
+  "festa": {
+   "ep": 19,
+   "pos": "noun",
+   "meaning": "festival, party",
+   "refs": [
+    "19:p1s2",
+    "20:p5s23",
+    "24:p5s5",
+    "25:p2s1"
+   ]
+  },
+  "paese": {
+   "ep": 19,
+   "pos": "noun",
+   "meaning": "town",
+   "refs": [
+    "19:p4s14",
+    "20:p2s9",
+    "21:p2s2",
+    "23:p2s2",
+    "24:p1s1",
+    "25:p2s18",
+    "28:p2s1"
+   ]
+  },
+  "preparare": {
+   "ep": 19,
+   "pos": "verb",
+   "meaning": "to prepare",
+   "refs": [
+    "19:p4s2",
+    "22:p2s1",
+    "24:p5s17",
+    "25:p1s3"
+   ]
+  },
+  "vendere": {
+   "ep": 19,
+   "pos": "verb",
+   "meaning": "to sell",
+   "refs": [
+    "19:p4s14",
+    "22:p1s36",
+    "24:p5s8",
+    "25:p2s18"
+   ]
+  },
+  "nessuno": {
+   "ep": 19,
+   "pos": "word",
+   "meaning": "no one",
+   "refs": [
+    "19:p2s4",
+    "20:p4s13",
+    "21:p2s4",
+    "23:p4s19",
+    "24:p4s2",
+    "25:p5s3",
+    "26:p2s19",
+    "27:p3s12"
+   ]
+  },
+  "pronto": {
+   "ep": 19,
+   "pos": "adjective",
+   "meaning": "ready",
+   "refs": [
+    "19:p3s13",
+    "23:p1s9",
+    "24:p4s4",
+    "25:p3s10"
+   ]
+  },
+  "settimana": {
+   "ep": 19,
+   "pos": "noun",
+   "meaning": "week",
+   "refs": [
+    "19:p1s1",
+    "21:p3s13",
+    "24:p6s4",
+    "25:p2s6",
+    "26:p2s13"
+   ]
+  },
+  "contento": {
+   "ep": 19,
+   "pos": "adjective",
+   "meaning": "happy, pleased",
+   "refs": [
+    "19:p1s11",
+    "20:p2s4",
+    "22:p1s19",
+    "25:p2s13"
+   ]
+  },
+  "mentre": {
+   "ep": 19,
+   "pos": "word",
+   "meaning": "while",
+   "refs": [
+    "19:p4s3",
+    "20:p3s3",
+    "22:p3s6",
+    "23:p3s3",
+    "24:p3s4",
+    "25:p5s2"
+   ]
+  },
+  "più": {
+   "ep": 19,
+   "pos": "word",
+   "meaning": "more",
+   "refs": [
+    "13:p3s11",
+    "19:p2s12",
+    "21:p3s10",
+    "22:p1s23",
+    "25:p3s6",
+    "26:p2s19",
+    "27:p2s10",
+    "28:p3s2",
+    "29:p3s10",
+    "30:p2s11"
+   ]
+  },
+  "ieri": {
+   "ep": 20,
+   "pos": "word",
+   "meaning": "yesterday",
+   "refs": [
+    "20:p1s1",
+    "22:p2s6",
+    "25:p2s8",
+    "26:p1s6",
+    "28:p1s3",
+    "30:p4s2"
+   ]
+  },
+  "pensare": {
+   "ep": 20,
+   "pos": "verb",
+   "meaning": "to think",
+   "refs": [
+    "19:p2s8",
+    "20:p1s11",
+    "21:p3s32",
+    "23:p2s7",
+    "25:p4s1",
+    "27:p4s14",
+    "28:p4s3",
+    "29:p4s2"
+   ]
+  },
+  "desiderio": {
+   "ep": 20,
+   "pos": "noun",
+   "meaning": "wish",
+   "refs": [
+    "20:p3s2",
+    "21:p1s8",
+    "23:p2s8",
+    "24:p6s18"
+   ]
+  },
+  "bacio": {
+   "ep": 20,
+   "pos": "noun",
+   "meaning": "kiss",
+   "refs": [
+    "20:p3s19",
+    "21:p3s9",
+    "23:p2s18",
+    "24:p6s17",
+    "30:p4s17"
+   ]
+  },
+  "già": {
+   "ep": 20,
+   "pos": "word",
+   "meaning": "already",
+   "refs": [
+    "20:p3s6",
+    "23:p1s1",
+    "24:p3s9",
+    "25:p2s8",
+    "27:p1s4",
+    "28:p2s3",
+    "29:p2s8",
+    "30:p2s13"
+   ]
+  },
+  "mai": {
+   "ep": 20,
+   "pos": "word",
+   "meaning": "never, ever",
+   "refs": [
+    "20:p2s6",
+    "21:p2s15",
+    "23:p3s14",
+    "25:p2s11",
+    "28:p3s3",
+    "29:p2s15"
+   ]
+  },
+  "sbagliare": {
+   "ep": 20,
+   "pos": "verb",
+   "meaning": "to make a mistake",
+   "refs": [
+    "20:p5s3",
+    "24:p6s7",
+    "25:p2s1",
+    "26:p2s14",
+    "30:p2s11"
+   ]
+  },
+  "credere": {
+   "ep": 20,
+   "pos": "verb",
+   "meaning": "to believe",
+   "refs": [
+    "20:p5s16",
+    "21:p1s16",
+    "22:p1s14",
+    "23:p4s13",
+    "24:p4s17",
+    "26:p2s19"
+   ]
+  },
+  "davvero": {
+   "ep": 20,
+   "pos": "word",
+   "meaning": "really",
+   "refs": [
+    "20:p2s8",
+    "21:p3s11",
+    "22:p1s34",
+    "23:p4s11",
+    "24:p4s7",
+    "27:p2s3"
+   ]
+  },
+  "verità": {
+   "ep": 20,
+   "pos": "noun",
+   "meaning": "truth",
+   "refs": [
+    "20:p3s20",
+    "22:p1s12",
+    "24:p6s9",
+    "26:p2s16",
+    "28:p4s6"
+   ]
+  },
+  "venire": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to come",
+   "refs": [
+    "15:p3s3",
+    "21:p3s4",
+    "22:p1s5",
+    "23:p4s11",
+    "24:p4s2",
+    "25:p1s1"
+   ]
+  },
+  "tornare": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to return",
+   "refs": [
+    "21:p4s4",
+    "23:p5s1",
+    "26:p3s10",
+    "27:p4s15",
+    "30:p3s17"
+   ]
+  },
+  "arrivare": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to arrive",
+   "refs": [
+    "21:p3s5",
+    "24:p2s1",
+    "25:p5s6",
+    "26:p5s7",
+    "29:p2s2",
+    "30:p2s6"
+   ]
+  },
+  "uscire": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to go out",
+   "refs": [
+    "21:p5s5",
+    "22:p1s39",
+    "25:p2s13",
+    "27:p4s21"
+   ]
+  },
+  "partire": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to leave",
+   "refs": [
+    "21:p1s2",
+    "22:p1s24",
+    "23:p2s4",
+    "26:p1s11",
+    "28:p4s5",
+    "29:p3s11",
+    "30:p5s10"
+   ]
+  },
+  "triste": {
+   "ep": 21,
+   "pos": "adjective",
+   "meaning": "sad",
+   "refs": [
+    "21:p4s15",
+    "22:p1s34",
+    "23:p4s12",
+    "24:p4s5",
+    "28:p4s21"
+   ]
+  },
+  "piangere": {
+   "ep": 21,
+   "pos": "verb",
+   "meaning": "to cry",
+   "refs": [
+    "21:p3s13",
+    "23:p4s5",
+    "24:p3s4",
+    "26:p2s10",
+    "28:p3s2"
+   ]
+  },
+  "senza": {
+   "ep": 21,
+   "pos": "word",
+   "meaning": "without",
+   "refs": [
+    "14:p2s5",
+    "17:p4s13",
+    "21:p1s2",
+    "22:p1s39",
+    "23:p3s5",
+    "24:p1s3",
+    "25:p3s9",
+    "26:p2s3",
+    "29:p4s3"
+   ]
+  },
+  "colpa": {
+   "ep": 21,
+   "pos": "noun",
+   "meaning": "fault",
+   "refs": [
+    "21:p2s12",
+    "22:p1s24",
+    "25:p2s4",
+    "26:p2s15"
+   ]
+  },
+  "solo": {
+   "ep": 21,
+   "pos": "word",
+   "meaning": "alone, only",
+   "refs": [
+    "20:p3s21",
+    "21:p2s12",
+    "22:p3s26",
+    "23:p2s8",
+    "24:p6s3",
+    "26:p1s5",
+    "27:p1s8",
+    "29:p4s20",
+    "30:p2s2"
+   ]
+  },
+  "dire": {
+   "ep": 22,
+   "pos": "verb",
+   "meaning": "to say",
+   "refs": [
+    "17:p5s1",
+    "20:p1s3",
+    "21:p4s10",
+    "22:p2s19",
+    "24:p6s9",
+    "25:p2s3",
+    "27:p4s3",
+    "28:p4s12",
+    "30:p4s20"
+   ]
+  },
+  "mettere": {
+   "ep": 22,
+   "pos": "verb",
+   "meaning": "to put",
+   "refs": [
+    "15:p4s14",
+    "16:p5s10",
+    "22:p2s11",
+    "23:p1s5",
+    "25:p3s8",
+    "28:p2s7",
+    "29:p2s8"
+   ]
+  },
+  "chiave": {
+   "ep": 22,
+   "pos": "noun",
+   "meaning": "key",
+   "refs": [
+    "22:p2s11",
+    "23:p1s5",
+    "24:p6s4",
+    "25:p4s13"
+   ]
+  },
+  "chiudere": {
+   "ep": 22,
+   "pos": "verb",
+   "meaning": "to close",
+   "refs": [
+    "14:p3s9",
+    "16:p5s15",
+    "21:p1s5",
+    "22:p1s4",
+    "24:p4s17",
+    "25:p5s10",
+    "27:p1s2"
+   ]
+  },
+  "rispondere": {
+   "ep": 22,
+   "pos": "verb",
+   "meaning": "to answer",
+   "refs": [
+    "22:p2s5",
+    "25:p2s8",
+    "26:p2s12",
+    "27:p1s5",
+    "28:p4s14",
+    "30:p4s6"
+   ]
+  },
+  "padre": {
+   "ep": 22,
+   "pos": "noun",
+   "meaning": "father",
+   "refs": [
+    "16:p2s6",
+    "20:p4s3",
+    "22:p1s7",
+    "25:p2s14",
+    "26:p2s3",
+    "28:p1s5"
+   ]
+  },
+  "arrabbiato": {
+   "ep": 22,
+   "pos": "adjective",
+   "meaning": "angry",
+   "refs": [
+    "22:p2s18",
+    "26:p1s11",
+    "27:p2s23",
+    "28:p3s4"
+   ]
+  },
+  "sotto": {
+   "ep": 22,
+   "pos": "word",
+   "meaning": "under",
+   "refs": [
+    "22:p3s22",
+    "23:p1s6",
+    "24:p4s10",
+    "25:p1s2",
+    "27:p2s30"
+   ]
+  },
+  "carta": {
+   "ep": 22,
+   "pos": "noun",
+   "meaning": "paper",
+   "refs": [
+    "22:p3s26",
+    "24:p5s3",
+    "27:p3s8",
+    "28:p1s4",
+    "29:p4s9",
+    "30:p1s2"
+   ]
+  },
+  "momento": {
+   "ep": 22,
+   "pos": "noun",
+   "meaning": "moment",
+   "refs": [
+    "22:p1s20",
+    "26:p4s19",
+    "27:p2s36",
+    "28:p4s31"
+   ]
+  },
+  "si": {
+   "ep": 23,
+   "pos": "word",
+   "meaning": "himself, herself",
+   "refs": [
+    "23:p4s5",
+    "25:p5s10",
+    "26:p5s1",
+    "27:p1s3",
+    "28:p3s1",
+    "29:p1s12",
+    "30:p5s21"
+   ]
+  },
+  "sedersi": {
+   "ep": 23,
+   "pos": "verb",
+   "meaning": "to sit down",
+   "refs": [
+    "23:p1s4",
+    "25:p5s10",
+    "26:p4s4",
+    "27:p1s3",
+    "28:p2s3",
+    "29:p1s12",
+    "30:p4s1"
+   ]
+  },
+  "fermarsi": {
+   "ep": 23,
+   "pos": "verb",
+   "meaning": "to stop",
+   "refs": [
+    "23:p2s9",
+    "26:p5s1",
+    "27:p4s16",
+    "28:p4s19"
+   ]
+  },
+  "innamorarsi": {
+   "ep": 23,
+   "pos": "verb",
+   "meaning": "to fall in love",
+   "refs": [
+    "23:p4s17",
+    "24:p4s24",
+    "27:p2s18",
+    "29:p2s13"
+   ]
+  },
+  "svegliarsi": {
+   "ep": 23,
+   "pos": "verb",
+   "meaning": "to wake up",
+   "refs": [
+    "23:p2s7",
+    "24:p5s1",
+    "26:p2s12",
+    "27:p4s2",
+    "30:p2s9"
+   ]
+  },
+  "se": {
+   "ep": 23,
+   "pos": "word",
+   "meaning": "if",
+   "refs": [
+    "23:p2s14",
+    "25:p3s11",
+    "27:p2s25",
+    "28:p4s28",
+    "29:p2s18"
+   ]
+  },
+  "restare": {
+   "ep": 23,
+   "pos": "verb",
+   "meaning": "to stay",
+   "refs": [
+    "21:p1s5",
+    "23:p2s14",
+    "27:p3s4",
+    "28:p4s24",
+    "29:p2s18",
+    "30:p4s6"
+   ]
+  },
+  "coraggio": {
+   "ep": 23,
+   "pos": "noun",
+   "meaning": "courage",
+   "refs": [
+    "23:p4s24",
+    "24:p5s12",
+    "25:p1s6",
+    "26:p2s12",
+    "28:p4s15",
+    "29:p2s13"
+   ]
+  },
+  "caro": {
+   "ep": 23,
+   "pos": "adjective",
+   "meaning": "dear",
+   "refs": [
+    "23:p1s3",
+    "24:p5s12",
+    "25:p1s7",
+    "27:p2s24",
+    "30:p2s1"
+   ]
+  },
+  "tardi": {
+   "ep": 23,
+   "pos": "word",
+   "meaning": "late",
+   "refs": [
+    "23:p2s2",
+    "24:p1s1",
+    "25:p5s6",
+    "27:p4s20"
+   ]
+  },
+  "prima": {
+   "ep": 24,
+   "pos": "word",
+   "meaning": "before",
+   "refs": [
+    "13:p3s15",
+    "24:p3s6",
+    "25:p2s1",
+    "26:p2s22",
+    "28:p4s9",
+    "30:p2s7"
+   ]
+  },
+  "bambino": {
+   "ep": 24,
+   "pos": "noun",
+   "meaning": "child",
+   "refs": [
+    "24:p4s11",
+    "25:p1s2",
+    "26:p2s4",
+    "27:p2s4",
+    "28:p2s2"
+   ]
+  },
+  "sogno": {
+   "ep": 24,
+   "pos": "noun",
+   "meaning": "dream",
+   "refs": [
+    "24:p4s11",
+    "25:p2s21",
+    "27:p2s4",
+    "28:p1s9"
+   ]
+  },
+  "felice": {
+   "ep": 24,
+   "pos": "adjective",
+   "meaning": "happy",
+   "refs": [
+    "24:p4s23",
+    "27:p2s10",
+    "28:p3s1",
+    "30:p4s2"
+   ]
+  },
+  "diverso": {
+   "ep": 24,
+   "pos": "adjective",
+   "meaning": "different",
+   "refs": [
+    "24:p4s3",
+    "26:p4s6",
+    "29:p4s3",
+    "30:p2s8"
+   ]
+  },
+  "stesso": {
+   "ep": 24,
+   "pos": "adjective",
+   "meaning": "same",
+   "refs": [
+    "24:p3s1",
+    "26:p2s5",
+    "28:p3s7",
+    "30:p2s7"
+   ]
+  },
+  "mondo": {
+   "ep": 24,
+   "pos": "noun",
+   "meaning": "world",
+   "refs": [
+    "24:p3s1",
+    "25:p3s6",
+    "26:p4s6",
+    "30:p2s9"
+   ]
+  },
+  "scegliere": {
+   "ep": 24,
+   "pos": "verb",
+   "meaning": "to choose",
+   "refs": [
+    "24:p5s8",
+    "27:p2s25",
+    "28:p4s16",
+    "29:p3s2"
+   ]
+  },
+  "allora": {
+   "ep": 24,
+   "pos": "word",
+   "meaning": "then, so",
+   "refs": [
+    "24:p3s9",
+    "25:p2s15",
+    "26:p4s20",
+    "27:p1s12"
+   ]
+  },
+  "idea": {
+   "ep": 25,
+   "pos": "noun",
+   "meaning": "idea",
+   "refs": [
+    "25:p2s21",
+    "26:p1s7",
+    "27:p2s9",
+    "28:p1s10"
+   ]
+  },
+  "ascoltare": {
+   "ep": 25,
+   "pos": "verb",
+   "meaning": "to listen",
+   "refs": [
+    "25:p5s3",
+    "26:p1s4",
+    "27:p2s6",
+    "28:p4s25",
+    "29:p2s14"
+   ]
+  },
+  "provare": {
+   "ep": 25,
+   "pos": "verb",
+   "meaning": "to try",
+   "refs": [
+    "25:p3s13",
+    "27:p4s2",
+    "28:p4s16",
+    "29:p3s2"
+   ]
+  },
+  "firmare": {
+   "ep": 25,
+   "pos": "verb",
+   "meaning": "to sign",
+   "refs": [
+    "25:p4s9",
+    "27:p3s2",
+    "28:p1s3",
+    "30:p2s14"
+   ]
+  },
+  "qualcuno": {
+   "ep": 25,
+   "pos": "word",
+   "meaning": "someone",
+   "refs": [
+    "24:p4s16",
+    "25:p5s4",
+    "27:p2s35",
+    "29:p4s7",
+    "30:p4s20"
+   ]
+  },
+  "ogni": {
+   "ep": 25,
+   "pos": "word",
+   "meaning": "every",
+   "refs": [
+    "25:p3s8",
+    "26:p2s9",
+    "28:p2s2",
+    "30:p2s7"
+   ]
+  },
+  "abbastanza": {
+   "ep": 25,
+   "pos": "word",
+   "meaning": "enough",
+   "refs": [
+    "25:p3s11",
+    "26:p4s20",
+    "29:p3s3",
+    "30:p5s25"
+   ]
+  },
+  "importante": {
+   "ep": 25,
+   "pos": "adjective",
+   "meaning": "important",
+   "refs": [
+    "25:p2s2",
+    "27:p2s20",
+    "29:p2s14",
+    "30:p2s11"
+   ]
+  },
+  "gente": {
+   "ep": 25,
+   "pos": "noun",
+   "meaning": "people",
+   "refs": [
+    "25:p3s1",
+    "28:p2s1",
+    "29:p3s6",
+    "30:p4s16"
+   ]
+  },
+  "continuare": {
+   "ep": 25,
+   "pos": "verb",
+   "meaning": "to continue",
+   "refs": [
+    "25:p2s5",
+    "26:p4s21",
+    "29:p4s15",
+    "30:p4s20"
+   ]
+  },
+  "meno": {
+   "ep": 26,
+   "pos": "word",
+   "meaning": "less",
+   "refs": [
+    "26:p4s15",
+    "27:p2s10",
+    "29:p3s9",
+    "30:p4s13"
+   ]
+  },
+  "meglio": {
+   "ep": 26,
+   "pos": "word",
+   "meaning": "better",
+   "refs": [
+    "26:p4s12",
+    "27:p2s25",
+    "28:p1s13",
+    "30:p4s17"
+   ]
+  },
+  "difficile": {
+   "ep": 26,
+   "pos": "adjective",
+   "meaning": "difficult",
+   "refs": [
+    "26:p1s6",
+    "27:p2s37",
+    "28:p1s11",
+    "30:p4s13"
+   ]
+  },
+  "lungo": {
+   "ep": 26,
+   "pos": "adjective",
+   "meaning": "long",
+   "refs": [
+    "26:p4s1",
+    "28:p4s31",
+    "29:p3s10",
+    "30:p4s18"
+   ]
+  },
+  "dolce": {
+   "ep": 26,
+   "pos": "adjective",
+   "meaning": "sweet, gentle",
+   "refs": [
+    "26:p2s21",
+    "27:p1s10",
+    "28:p4s21",
+    "30:p4s18"
+   ]
+  },
+  "giusto": {
+   "ep": 26,
+   "pos": "adjective",
+   "meaning": "right, fair",
+   "refs": [
+    "26:p5s6",
+    "27:p2s38",
+    "28:p4s16",
+    "30:p4s18"
+   ]
+  },
+  "perdonare": {
+   "ep": 26,
+   "pos": "verb",
+   "meaning": "to forgive",
+   "refs": [
+    "26:p3s8",
+    "27:p2s22",
+    "29:p2s15",
+    "30:p3s36"
+   ]
+  },
+  "fiducia": {
+   "ep": 26,
+   "pos": "noun",
+   "meaning": "trust",
+   "refs": [
+    "26:p2s17",
+    "27:p2s24",
+    "28:p2s8",
+    "30:p2s6"
+   ]
+  },
+  "tempo": {
+   "ep": 26,
+   "pos": "noun",
+   "meaning": "time, weather",
+   "refs": [
+    "11:p1s5",
+    "26:p1s1",
+    "27:p1s8",
+    "28:p4s22",
+    "30:p3s14"
+   ]
+  },
+  "decidere": {
+   "ep": 27,
+   "pos": "verb",
+   "meaning": "to decide",
+   "refs": [
+    "27:p3s4",
+    "28:p1s3",
+    "29:p2s6",
+    "30:p3s24"
+   ]
+  },
+  "cambiare": {
+   "ep": 27,
+   "pos": "verb",
+   "meaning": "to change",
+   "refs": [
+    "27:p2s16",
+    "28:p4s22",
+    "29:p3s2",
+    "30:p3s22"
+   ]
+  },
+  "sperare": {
+   "ep": 27,
+   "pos": "verb",
+   "meaning": "to hope",
+   "refs": [
+    "27:p2s33",
+    "28:p4s25",
+    "29:p1s10",
+    "30:p3s11"
+   ]
+  },
+  "settembre": {
+   "ep": 27,
+   "pos": "noun",
+   "meaning": "September",
+   "refs": [
+    "27:p3s6",
+    "28:p1s2",
+    "29:p1s1",
+    "30:p3s23"
+   ]
+  },
+  "biglietto": {
+   "ep": 27,
+   "pos": "noun",
+   "meaning": "ticket",
+   "refs": [
+    "27:p3s6",
+    "28:p4s3",
+    "29:p1s4",
+    "30:p3s28"
+   ]
+  },
+  "presto": {
+   "ep": 27,
+   "pos": "word",
+   "meaning": "soon, early",
+   "refs": [
+    "27:p3s13",
+    "28:p4s5",
+    "29:p1s1",
+    "30:p3s25"
+   ]
+  },
+  "telefono": {
+   "ep": 27,
+   "pos": "noun",
+   "meaning": "telephone",
+   "refs": [
+    "26:p5s7",
+    "27:p1s8",
+    "28:p2s2",
+    "29:p1s5",
+    "30:p4s16"
+   ]
+  },
+  "città": {
+   "ep": 27,
+   "pos": "noun",
+   "meaning": "city",
+   "refs": [
+    "27:p3s11",
+    "28:p1s8",
+    "29:p1s1",
+    "30:p3s15"
+   ]
+  },
+  "studiare": {
+   "ep": 27,
+   "pos": "verb",
+   "meaning": "to study",
+   "refs": [
+    "27:p2s11",
+    "28:p1s8",
+    "29:p1s6",
+    "30:p3s23"
+   ]
+  },
+  "lasciare": {
+   "ep": 28,
+   "pos": "verb",
+   "meaning": "to leave, to let go",
+   "refs": [
+    "28:p2s11",
+    "29:p4s17",
+    "30:p5s11"
+   ]
+  },
+  "valigia": {
+   "ep": 28,
+   "pos": "noun",
+   "meaning": "suitcase",
+   "refs": [
+    "28:p4s4",
+    "29:p1s2",
+    "30:p3s29"
+   ]
+  },
+  "libero": {
+   "ep": 28,
+   "pos": "adjective",
+   "meaning": "free",
+   "refs": [
+    "28:p4s23",
+    "29:p2s7",
+    "30:p2s12"
+   ]
+  },
+  "ultimo": {
+   "ep": 28,
+   "pos": "adjective",
+   "meaning": "last",
+   "refs": [
+    "28:p1s1",
+    "29:p1s12",
+    "30:p5s13"
+   ]
+  },
+  "abbracciare": {
+   "ep": 28,
+   "pos": "verb",
+   "meaning": "to hug",
+   "refs": [
+    "28:p4s31",
+    "29:p1s2",
+    "30:p4s1"
+   ]
+  },
+  "finalmente": {
+   "ep": 28,
+   "pos": "word",
+   "meaning": "finally, at last",
+   "refs": [
+    "28:p2s15",
+    "29:p2s25",
+    "30:p4s1"
+   ]
+  },
+  "promettere": {
+   "ep": 28,
+   "pos": "verb",
+   "meaning": "to promise",
+   "refs": [
+    "28:p2s5",
+    "29:p2s7",
+    "30:p2s10"
+   ]
+  },
+  "chiedere": {
+   "ep": 28,
+   "pos": "verb",
+   "meaning": "to ask",
+   "refs": [
+    "28:p4s14",
+    "29:p2s18",
+    "30:p2s10"
+   ]
+  },
+  "autobus": {
+   "ep": 29,
+   "pos": "noun",
+   "meaning": "bus",
+   "refs": [
+    "29:p2s10",
+    "30:p5s10"
+   ]
+  },
+  "correre": {
+   "ep": 29,
+   "pos": "verb",
+   "meaning": "to run",
+   "refs": [
+    "29:p4s15",
+    "30:p3s7"
+   ]
+  },
+  "salire": {
+   "ep": 29,
+   "pos": "verb",
+   "meaning": "to get on, to go up",
+   "refs": [
+    "29:p1s12",
+    "30:p5s10"
+   ]
+  },
+  "minuto": {
+   "ep": 29,
+   "pos": "noun",
+   "meaning": "minute",
+   "refs": [
+    "29:p3s10",
+    "30:p2s2"
+   ]
+  },
+  "ora": {
+   "ep": 29,
+   "pos": "noun",
+   "meaning": "hour, now",
+   "refs": [
+    "16:p3s9",
+    "18:p2s18",
+    "22:p3s7",
+    "29:p2s20",
+    "30:p2s8"
+   ]
+  },
+  "mancare": {
+   "ep": 29,
+   "pos": "verb",
+   "meaning": "to be missing",
+   "refs": [
+    "29:p2s10",
+    "30:p2s13"
+   ]
+  },
+  "subito": {
+   "ep": 29,
+   "pos": "word",
+   "meaning": "right away",
+   "refs": [
+    "27:p1s5",
+    "29:p4s12",
+    "30:p3s5"
+   ]
+  },
+  "verso": {
+   "ep": 29,
+   "pos": "word",
+   "meaning": "towards",
+   "refs": [
+    "29:p4s7",
+    "30:p3s7"
+   ]
+  },
+  "scendere": {
+   "ep": 30,
+   "pos": "verb",
+   "meaning": "to get off, to go down",
+   "refs": [
+    "30:p3s7"
+   ]
+  },
+  "amare": {
+   "ep": 30,
+   "pos": "verb",
+   "meaning": "to love",
+   "refs": [
+    "30:p2s13"
+   ]
+  },
+  "baciare": {
+   "ep": 30,
+   "pos": "verb",
+   "meaning": "to kiss",
+   "refs": [
+    "30:p4s19"
+   ]
+  },
+  "vestito": {
+   "ep": 30,
+   "pos": "noun",
+   "meaning": "dress",
+   "refs": [
+    "30:p5s2"
+   ]
+  },
+  "cominciare": {
+   "ep": 30,
+   "pos": "verb",
+   "meaning": "to begin",
+   "refs": [
+    "30:p2s9"
+   ]
+  },
+  "fine": {
+   "ep": 30,
+   "pos": "noun",
+   "meaning": "end",
+   "refs": [
+    "30:p5s14"
+   ]
+  },
+  "sorpresa": {
+   "ep": 30,
+   "pos": "noun",
+   "meaning": "surprise",
+   "refs": [
+    "30:p3s35"
+   ]
+  },
+  "perfetto": {
+   "ep": 30,
+   "pos": "adjective",
+   "meaning": "perfect",
+   "refs": [
+    "29:p3s3",
+    "30:p4s17"
    ]
   }
  }

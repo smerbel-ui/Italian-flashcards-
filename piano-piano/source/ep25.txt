@@ -1,0 +1,44 @@
+it: Davanti a tutti
+en: In Front of Everyone
+new: idea; ascoltare; provare; firmare; qualcuno; ogni; abbastanza; importante; gente; continuare
+grammar: Two pasts together
+body: The two past tenses work as a team. The soft one says what was going on (*parlava*, *ascoltavano*). The other says what suddenly happened (*ha aperto*).
+hook: Someone is standing by the door, still in his work clothes. He has heard everything.
+teaser: Tomorrow: a long walk, and the hardest conversation of the summer.
+---
+[Domenica sera sono venuti tutti]<On Sunday evening everyone has come>. [C'è gente a ogni tavolo, e ci sono bambini sotto i tavoli]<There are people at every table, and there are children under the tables>. [Zia Rosa ha preparato il caffè per tutto il paese]<Aunt Rosa has made coffee for the whole town>. [Piero è seduto vicino al medico]<Piero is sitting next to the doctor>, who has a hand on his wrist.
+Tess climbs onto a chair. [Cerca il coraggio]<She looks for her courage>.
+"[Cari amici, ascoltate, per_favore]<Dear friends, listen, please>," she says.
+[Nessuno ascolta]<Nobody listens>.
+"[ASCOLTATE]<LISTEN>!" says [zia Rosa]<Aunt Rosa>. [E tutto il paese ascolta]<And the whole town listens>.
+
+"[Prima della festa ho sbagliato una parola]<Before the festival I got one word wrong>," says Tess. "[Una parola piccola, ma importante]<A small word, but an important one>. [Poi ho visto che era importante, e non ho detto niente]<Then I saw that it was important, and I said nothing>. [È colpa mia]<It's my fault>."
+[La sua voce è piccola, ma continua]<Her voice is small, but she continues>.
+"[Questa settimana ho scritto agli inglesi]<This week I wrote to the English people>. [Loro non sapevano che ogni giorno qualcuno lavora in quel cantiere]<They didn't know that someone works in that boatyard every day>. [Hanno già risposto, ieri]<They've already answered, yesterday>." She holds up the letter. "[Non firmano. Non hanno mai voluto questo]<They aren't signing. They never wanted this>."
+[La gente guarda Davide]<People look at Davide>, by the coffee machine. [Non è contento, ma non esce]<He isn't happy, but he doesn't go out>.
+"[Ma il padre di Davide può provare con un altro]<But Davide's father can try with someone else>. [Allora dobbiamo provare anche noi]<So we have to try too>. [Ho un'idea]<I have an idea>."
+"[Che idea]<What idea>?" asks the woman with the tomatoes.
+"[Il paese vende, e noi compriamo. Tutti insieme]<The town is selling, and we buy. All together>."
+[Qualcuno ride]<Someone laughs>. "[Non è un'idea, è un sogno]<That's not an idea, it's a dream>!"
+
+[Adesso tutta la gente parla]<Now all the people are talking>. Tess gets a verb wrong, and three people correct it, and then they start correcting each other. [Lei continua]<She continues>.
+"[Ogni barca di questo paese è uscita da quella porta]<Every boat in this town came out of that door>," she says. "[Una ha il nome di mia nonna]<One has my grandmother's name>. [Per Luca quel cantiere è la cosa più importante del mondo]<For Luca that boatyard is the most important thing in the world>. [E ogni famiglia è importante]<And every family is important>. [Ogni famiglia mette quello che può]<Every family puts in what it can>."
+"[È una bella idea, per gente senza soldi]<It's a lovely idea, for people without money>," says the priest. "[Siamo pronti]<Are we ready>? [E se i soldi non sono abbastanza]<And if the money isn't enough>?"
+"[Non lo{lo:it} so se sono abbastanza]<I don't know if it's enough>," says Tess. "[Ma abbiamo una settimana per provare]<But we have a week to try>."
+
+"[Io ho pensato abbastanza]<I've thought enough>," says Piero from his chair. "[Proviamo]<Let's try>!"
+[Silenzio]. Then the man with the hat gets up. For two weeks he has eaten his croissant without a word. Slowly he takes off his hat, which nobody has ever seen him do.
+"[Dove firmo]<Where do I sign>?" he says.
+[E firma. Poi firma una donna, poi un'altra famiglia, poi tutto un tavolo]<And he signs. Then a woman signs, then another family, then a whole table>. [Sofia firma due volte]<Sofia signs twice>, and the doctor has to explain to her why she can't.
+"[Non è ancora abbastanza]<It still isn't enough>," says Rosa. She puts the key on top of the paper, so that nothing blows away. [È la chiave del cantiere]<It's the key to the boatyard>. "[Ma quasi]<But almost>. [Continuate]<Keep going>!"
+
+[Tess è ancora sulla sedia quando sente il vento]<Tess is still on the chair when she feels the wind>.
+§[Mentre Tess parlava, qualcuno ha aperto la porta]<While Tess was speaking, someone opened the door>. §[Tutti ascoltavano, e nessuno ha visto niente]<Everyone was listening, and nobody saw anything>.
+[C'è qualcuno vicino alla porta]<There's someone near the door>. He is still in his work clothes, and he looks as if he has driven all night.
+[È arrivato tardi, ma è arrivato]<He has arrived late, but he has arrived>.
+[Luca ha sentito ogni parola]<Luca has heard every word>. He doesn't smile. [Ma non va via. Chiude la porta e si siede]<But he doesn't leave. He closes the door and sits down>.
+"[Continua]<Go on>," he says.
+---
+QI: Cosa hanno risposto gli inglesi? | *Che non firmano | Che comprano tutto | Che arrivano domani || What did the English people answer? | That they aren't signing | That they're buying everything | That they're arriving tomorrow
+QI: Qual è l'idea di Tess? | Vendere il bar | *Comprare il cantiere tutti insieme | Tornare a Perth || What is Tess's idea? | To sell the café | To buy the boatyard all together | To go back to Perth
+QI: Chi firma per primo? | Sofia | Piero | *L'uomo che non parlava più con Tess || Who signs first? | Sofia | Piero | The man who had stopped talking to Tess

@@ -1,0 +1,1089 @@
+{
+ "schemaVersion": 1,
+ "episode": 11,
+ "title": {
+  "it": "Un'estate",
+  "en": "One Summer"
+ },
+ "newWords": [
+  {
+   "lemma": "noi",
+   "pos": "word",
+   "meaning": "we, us"
+  },
+  {
+   "lemma": "voi",
+   "pos": "word",
+   "meaning": "you (more than one person)"
+  },
+  {
+   "lemma": "loro",
+   "pos": "word",
+   "meaning": "they"
+  },
+  {
+   "lemma": "insieme",
+   "pos": "word",
+   "meaning": "together"
+  },
+  {
+   "lemma": "storia",
+   "pos": "noun",
+   "meaning": "story"
+  },
+  {
+   "lemma": "estate",
+   "pos": "noun",
+   "meaning": "summer"
+  },
+  {
+   "lemma": "amore",
+   "pos": "noun",
+   "meaning": "love"
+  },
+  {
+   "lemma": "raccontare",
+   "pos": "verb",
+   "meaning": "to tell (a story)"
+  },
+  {
+   "lemma": "ricordare",
+   "pos": "verb",
+   "meaning": "to remember"
+  },
+  {
+   "lemma": "per",
+   "pos": "word",
+   "meaning": "for"
+  },
+  {
+   "lemma": "che",
+   "pos": "word",
+   "meaning": "that, who, which"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "“No, Grandpa,” says Luca gently. “She isn’t Elena. She’s Tess.”\nThe old man sits down. He looks at Tess for a long time. His eyes are blue, like the boat.\n“Elena is my grandmother,” says Tess. She has to stop. “She died two years ago.”\n“Two years,” says Luca. Now he is looking at his grandfather. “Two years ago you came to me and said, please, fix the boat.”\nPiero doesn’t speak. He doesn’t need to.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "“No, Grandpa,” says Luca gently.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"gently","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "“She isn’t Elena.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "She’s Tess.”",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "The old man sits down.",
+     "tokens": [
+        {"text":"The old man sits down","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "He looks at Tess for a long time.",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":true,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"tempo","lang":"it","lemma":"tempo","meaning":"time","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "His eyes are blue, like the boat.",
+     "tokens": [
+        {"text":"I","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suoi","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":", "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“Elena is my grandmother,” says Tess.",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "She has to stop.",
+     "tokens": [
+        {"text":"She has to stop","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "“She died two years ago.”",
+     "tokens": [
+        {"text":"She died two","lang":"en","pre":"“","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":" "},
+        {"text":"ago","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "newLine": true,
+     "translation": "“Two years,” says Luca.",
+     "tokens": [
+        {"text":"Due","lang":"it","lemma":"due","meaning":"two","new":false,"pre":"“","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "Now he is looking at his grandfather.",
+     "tokens": [
+        {"text":"Now he is looking at","lang":"en","post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "translation": "“Two years ago you came to me and said, please, fix the boat.”",
+     "tokens": [
+        {"text":"Two","lang":"en","pre":"“","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":" "},
+        {"text":"ago you came to me and said, please, fix","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "newLine": true,
+     "translation": "Piero doesn’t speak.",
+     "tokens": [
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s14",
+     "translation": "He doesn’t need to.",
+     "tokens": [
+        {"text":"He doesn’t need to","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "“You kids don’t know this story,” he says in the end. “It’s an old story.”\n“Tell us, Grandpa,” says Sofia, and she fills his glass. “We… we have all afternoon.”\nSo little by little he tells it, and Sofia puts it into English, properly this time.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "“You kids don’t know this story,” he says in the end.",
+     "tokens": [
+        {"text":"Voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":true,"pre":"“","post":" "},
+        {"text":"ragazzi","lang":"it","lemma":"ragazzo","meaning":"boys","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sapete","lang":"it","lemma":"sapere","meaning":"you know","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":true,"post":",” "},
+        {"text":"he says in the end","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "“It’s an old story.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Tell us, Grandpa,” says Sofia, and she fills his glass.",
+     "tokens": [
+        {"text":"Racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":true,"pre":"“","post":", "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":", "},
+        {"text":"and she fills his glass","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "“We… we have all afternoon.”",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":true,"pre":"“","post":"… "},
+        {"text":"we have all afternoon","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "So little by little he tells it, and Sofia puts it into English, properly this time.",
+     "tokens": [
+        {"text":"So","lang":"en","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"he tells it, and","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"puts it into","lang":"en","post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":", "},
+        {"text":"properly this time","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "“It’s the summer of 1965. I’m young. I have no money. I have two hands. And then there’s a girl who’s buying bread and a flower. It’s Elena.” He looks into his wine. “She looks at the sea. I look at her. All summer long we’re always together. We talk and talk.”\n“About what?” asks Tess.\n“I don’t remember. I remember her smile.” He laughs a little. “I know that it’s love. My mother doesn’t know. She thinks that it’s only the weather.”\n“They remember everything,” Sofia whispers to Tess. “Old people. But not where they put their glasses.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "“It’s the summer of 1965.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"l’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":true,"post":" "},
+        {"text":"of 1965","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "I’m young.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "I have no money.",
+     "tokens": [
+        {"text":"I have no money","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "I have two hands.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "And then there’s a girl who’s buying bread and a flower.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ragazza","lang":"it","lemma":"ragazzo","meaning":"girl","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":true,"post":" "},
+        {"text":"compra","lang":"it","lemma":"comprare","meaning":"buys","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "It’s Elena.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "He looks into his wine.",
+     "tokens": [
+        {"text":"He looks into his","lang":"en","post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "“She looks at the sea.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"pre":"“","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "I look at her.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"guardo","lang":"it","lemma":"guardare","meaning":"I look at","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "All summer long we’re always together.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"l’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":" "},
+        {"text":"noi","lang":"it","lemma":"noi","meaning":"we","new":false,"post":" "},
+        {"text":"siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"extra":true,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "We talk and talk.”",
+     "tokens": [
+        {"text":"Parliamo","lang":"it","lemma":"parlare","meaning":"we speak","new":false,"post":", "},
+        {"text":"parliamo","lang":"it","lemma":"parlare","meaning":"we speak","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "newLine": true,
+     "translation": "“About what?” asks Tess.",
+     "tokens": [
+        {"text":"About what?” asks","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "newLine": true,
+     "translation": "“I don’t remember.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "I remember her smile.”",
+     "tokens": [
+        {"text":"Ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "He laughs a little.",
+     "tokens": [
+        {"text":"He laughs a little","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "“I know that it’s love.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "translation": "My mother doesn’t know.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "translation": "She thinks that it’s only the weather.”",
+     "tokens": [
+        {"text":"She thinks that it’s only the weather","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s19",
+     "newLine": true,
+     "translation": "“They remember everything,” Sofia whispers to Tess.",
+     "tokens": [
+        {"text":"Loro","lang":"it","lemma":"loro","meaning":"they","new":true,"pre":"“","post":" "},
+        {"text":"ricordano","lang":"it","lemma":"ricordare","meaning":"remember","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":",” "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"whispers to","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s20",
+     "translation": "“Old people.",
+     "tokens": [
+        {"text":"Old people","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s21",
+     "translation": "But not where they put their glasses.”",
+     "tokens": [
+        {"text":"But not where they put their glasses","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Tess looks at Piero’s hands. They, at least, are not old.\n“But Elena’s family has tickets for a ship. In September they are going to Australia, all of them. Elena knows. I know. But we don’t talk about this.”\n“I understand,” says Tess.\nHe turns his glass round. “Love is afraid. So I don’t speak. I make her something. I can’t buy a ring, so I make a boat. A new, beautiful boat, for her. I work for love. I paint it blue. And here, at the front, her name.”\nHis finger writes it on the tablecloth.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Tess looks at Piero’s hands.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Piero","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "They, at least, are not old.",
+     "tokens": [
+        {"text":"Loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":", "},
+        {"text":"at least, are not old","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "“But Elena’s family has tickets for a ship.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":" "},
+        {"text":"has tickets for a ship","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "In September they are going to Australia, all of them.",
+     "tokens": [
+        {"text":"In September","lang":"en","post":" "},
+        {"text":"loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"vanno","lang":"it","lemma":"andare","meaning":"go","new":false,"extra":true,"post":" "},
+        {"text":"to","lang":"en","post":" "},
+        {"text":"Australia","lang":"name","post":", "},
+        {"text":"all of them","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "Elena knows.",
+     "tokens": [
+        {"text":"Elena","lang":"name","post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "I know.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "But we don’t talk about this.”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"noi","lang":"it","lemma":"noi","meaning":"we","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parliamo","lang":"it","lemma":"parlare","meaning":"we speak","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "“I understand,” says Tess.",
+     "tokens": [
+        {"text":"Capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "He turns his glass round.",
+     "tokens": [
+        {"text":"He turns his glass round","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "“Love is afraid.",
+     "tokens": [
+        {"text":"L’","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“"},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"phrase":"ha paura: is afraid (he or she “has fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"extra":true,"phrase":"ha paura: is afraid (he or she “has fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "So I don’t speak.",
+     "tokens": [
+        {"text":"So I don’t speak","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "I make her something.",
+     "tokens": [
+        {"text":"I make her something","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "I can’t buy a ring, so I make a boat.",
+     "tokens": [
+        {"text":"I can’t buy a ring, so I make","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "A new, beautiful boat, for her.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"nuova","lang":"it","lemma":"nuovo","meaning":"new","new":false,"post":", "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":", "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "I work for love.",
+     "tokens": [
+        {"text":"Lavoro","lang":"it","lemma":"lavorare","meaning":"work","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "I paint it blue.",
+     "tokens": [
+        {"text":"I paint it","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "And here, at the front, her name.”",
+     "tokens": [
+        {"text":"And here, at the front","lang":"en","post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "newLine": true,
+     "translation": "His finger writes it on the tablecloth.",
+     "tokens": [
+        {"text":"His finger writes it on the tablecloth","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "“There was a photograph,” says Piero. “I remember the photo.”\nTess looks at Luca. For a long moment Luca looks at his grandfather. Then he nods.\nShe puts it on the table, next to the bread.\nPiero doesn’t touch it. In the photo they’re still together.\n“It’s us,” he says. “The two of us, together. How young.”\nNobody tells any more stories for a while. Then the old man lifts his head, and looks at Tess, and at Luca, and at the very small space between their chairs.\n“You are young,” he says. “And you two? You work together, right?”\n“We work together,” says Tess. “Only for the paint.”\n“For the paint,” says Piero politely.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "“There was a photograph,” says Piero.",
+     "tokens": [
+        {"text":"There was a photograph,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Piero","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "“I remember the photo.”",
+     "tokens": [
+        {"text":"Ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "Tess looks at Luca.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"looks at","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "For a long moment Luca looks at his grandfather.",
+     "tokens": [
+        {"text":"For a long moment","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"looks at","lang":"en","post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "Then he nods.",
+     "tokens": [
+        {"text":"Then he nods","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "She puts it on the table, next to the bread.",
+     "tokens": [
+        {"text":"She puts it on the table, next to","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "Piero doesn’t touch it.",
+     "tokens": [
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"doesn’t touch it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "In the photo they’re still together.",
+     "tokens": [
+        {"text":"Nella","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"extra":true,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "“It’s us,” he says.",
+     "tokens": [
+        {"text":"Siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"pre":"“","post":" "},
+        {"text":"noi","lang":"it","lemma":"noi","meaning":"we","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "“The two of us, together.",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":false,"pre":"“","post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":", "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "How young.”",
+     "tokens": [
+        {"text":"Che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"giovani","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "newLine": true,
+     "translation": "Nobody tells any more stories for a while.",
+     "tokens": [
+        {"text":"Nobody","lang":"en","post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":" "},
+        {"text":"any more stories for a while","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "Then the old man lifts his head, and looks at Tess, and at Luca, and at the very small space between their chairs.",
+     "tokens": [
+        {"text":"Then the old man lifts his head, and looks at","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"and at","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"and at the very small space between their chairs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "newLine": true,
+     "translation": "“You are young,” he says.",
+     "tokens": [
+        {"text":"Voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"pre":"“","post":" "},
+        {"text":"siete","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"giovani","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "“And you two?",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "You work together, right?”",
+     "tokens": [
+        {"text":"Voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":" "},
+        {"text":"lavorate","lang":"it","lemma":"lavorare","meaning":"you work","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":", "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "newLine": true,
+     "translation": "“We work together,” says Tess.",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":false,"pre":"“","post":" "},
+        {"text":"lavoriamo","lang":"it","lemma":"lavorare","meaning":"we work","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s18",
+     "translation": "“Only for the paint.”",
+     "tokens": [
+        {"text":"Only","lang":"en","pre":"“","post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"the paint","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s19",
+     "newLine": true,
+     "translation": "“For the paint,” says Piero politely.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"pre":"“","post":" "},
+        {"text":"the paint,” says","lang":"en","post":" "},
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"politely","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Sofia makes the coffee, with sugar that everybody has checked.\n“But the story doesn’t finish here,” says Tess. “Tell me, please. The summer ended. All summers end. Did you ask her to stay?”\nThe old man takes the photo. He holds it close to his eyes, and then he puts it down again, with Elena against the tablecloth.\n“I wrote to her,” he says. “I put it all on paper. All my love. I asked her to stay.”\n“And her?”\n“She never answered. Maybe…” He stops.\nHe says it to the bread. He doesn’t say it to Tess. And Tess, who is good with words, and with the holes between them, thinks: in this story there is one thing that he isn’t telling.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Sofia makes the coffee, with sugar that everybody has checked.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"makes","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"with sugar that everybody has checked","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "newLine": true,
+     "translation": "“But the story doesn’t finish here,” says Tess.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finish","new":false,"extra":true,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "“Tell me, please.",
+     "tokens": [
+        {"text":"Racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"pre":"“","post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "The summer ended.",
+     "tokens": [
+        {"text":"L’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":" "},
+        {"text":"ended","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "All summers end.",
+     "tokens": [
+        {"text":"Tutte","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"estati","lang":"it","lemma":"estate","meaning":"summers","new":false,"post":" "},
+        {"text":"finiscono","lang":"it","lemma":"finire","meaning":"finish","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "Did you ask her to stay?”",
+     "tokens": [
+        {"text":"Did you ask her to stay","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "newLine": true,
+     "translation": "The old man takes the photo.",
+     "tokens": [
+        {"text":"The old man takes","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "He holds it close to his eyes, and then he puts it down again, with Elena against the tablecloth.",
+     "tokens": [
+        {"text":"He holds it close to his eyes","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"he puts it down again, with","lang":"en","post":" "},
+        {"text":"Elena","lang":"name","post":" "},
+        {"text":"against the tablecloth","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "newLine": true,
+     "translation": "“I wrote to her,” he says.",
+     "tokens": [
+        {"text":"I wrote to her,” he says","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "“I put it all on paper.",
+     "tokens": [
+        {"text":"I put it all on paper","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "translation": "All my love.",
+     "tokens": [
+        {"text":"Tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "I asked her to stay.”",
+     "tokens": [
+        {"text":"I asked her to stay","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“And her?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "newLine": true,
+     "translation": "“She never answered.",
+     "tokens": [
+        {"text":"She never answered","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "translation": "Maybe…”",
+     "tokens": [
+        {"text":"Forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "translation": "He stops.",
+     "tokens": [
+        {"text":"He stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "newLine": true,
+     "translation": "He says it to the bread.",
+     "tokens": [
+        {"text":"He says it to the","lang":"en","post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s18",
+     "translation": "He doesn’t say it to Tess.",
+     "tokens": [
+        {"text":"He doesn’t say it to","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s19",
+     "translation": "And Tess, who is good with words, and with the holes between them, thinks: in this story there is one thing that he isn’t telling.",
+     "tokens": [
+        {"text":"And","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"who is good with words, and with the holes between them, thinks","lang":"en","post":": "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "We, you and they",
+  "body": "With *noi*, *-are* verbs end in *-iamo*: *lavoriamo*. With *voi*, which is “you” for more than one person, they end in *-ate*: *lavorate*. With *loro* they end in *-ano*: *lavorano*. Listen for the ending and you’ll know who it is.",
+  "examples": [
+   {
+    "sentence": "p3s19",
+    "translation": "“They remember everything,” Sofia whispers to Tess."
+   },
+   {
+    "sentence": "p5s17",
+    "translation": "“We work together,” says Tess."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What did Piero make for Elena?",
+   "options": [
+    "A ring",
+    "A boat",
+    "A table"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Why did Elena leave?",
+   "options": [
+    "Her family was moving to Australia",
+    "She was angry",
+    "She found a job in Bari"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess suspect at the end?",
+   "options": [
+    "That Piero has forgotten",
+    "That Elena is alive",
+    "That Piero is leaving something out"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "“I asked her to stay. She never answered.”",
+ "teaser": "Tomorrow: a green notebook, and a sentence that Tess isn’t allowed to read."
+}

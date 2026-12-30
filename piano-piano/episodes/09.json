@@ -1,0 +1,1126 @@
+{
+ "schemaVersion": 1,
+ "episode": 9,
+ "title": {
+  "it": "Domande",
+  "en": "Questions"
+ },
+ "newWords": [
+  {
+   "lemma": "chi",
+   "pos": "word",
+   "meaning": "who"
+  },
+  {
+   "lemma": "cosa",
+   "pos": "noun",
+   "meaning": "what, thing"
+  },
+  {
+   "lemma": "dove",
+   "pos": "word",
+   "meaning": "where"
+  },
+  {
+   "lemma": "perché",
+   "pos": "word",
+   "meaning": "why, because"
+  },
+  {
+   "lemma": "quando",
+   "pos": "word",
+   "meaning": "when"
+  },
+  {
+   "lemma": "domanda",
+   "pos": "noun",
+   "meaning": "question"
+  },
+  {
+   "lemma": "sapere",
+   "pos": "verb",
+   "meaning": "to know"
+  },
+  {
+   "lemma": "lui",
+   "pos": "word",
+   "meaning": "he, him"
+  },
+  {
+   "lemma": "ma",
+   "pos": "word",
+   "meaning": "but"
+  },
+  {
+   "lemma": "vero",
+   "pos": "adjective",
+   "meaning": "true, right?"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "Tess has a question. In fact Tess has a lot of questions. She writes them on the back of an old menu, in Italian, with help from a dictionary that is older than she is.\nWho is this woman?\nWhere do you find a boat like this?\nWhose boat is it?\nWhen? Where? Why?\n“What have you got in your hand?” says Aunt Rosa.\n“A list. For the market.”\n“But it’s Monday,” says Rosa.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "Tess has a question.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "In fact Tess has a lot of questions.",
+     "tokens": [
+        {"text":"In fact","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"domande","lang":"it","lemma":"domanda","meaning":"questions","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "She writes them on the back of an old menu, in Italian, with help from a dictionary that is older than she is.",
+     "tokens": [
+        {"text":"She writes them on the back of an old menu","lang":"en","post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":", "},
+        {"text":"with help from a dictionary that is older than she is","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "Who is this woman?",
+     "tokens": [
+        {"text":"Chi","lang":"it","lemma":"chi","meaning":"who","new":true,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "Where do you find a boat like this?",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":true,"post":" "},
+        {"text":"trovi","lang":"it","lemma":"trovare","meaning":"you find","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "Whose boat is it?",
+     "tokens": [
+        {"text":"Di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "When?",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":true,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "Where?",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "Why?",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":true,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "newLine": true,
+     "translation": "“What have you got in your hand?” says Aunt Rosa.",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":true,"pre":"“","post":" "},
+        {"text":"hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "newLine": true,
+     "translation": "“A list.",
+     "tokens": [
+        {"text":"A list","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "translation": "For the market.”",
+     "tokens": [
+        {"text":"For","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "newLine": true,
+     "translation": "“But it’s Monday,” says Rosa.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":true,"pre":"“","post":" "},
+        {"text":"it’s Monday,” says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "At the boatyard Luca is working. Tess stands next to him and coughs.\n“What?” says Luca.\n“I have a question,” she says.\n“A question?”\n“I have a lot of questions.”\n“What is it?” He holds out his hand, and he reads the menu from top to bottom. Then he takes the pencil from behind his ear, and he corrects it.\n“But… I want the answers!” says Tess. “Not the spelling! Do you understand?”\n“Maybe,” says Luca.\nLuca adds an accent to “perché”. He gives her seven out of ten.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "At the boatyard Luca is working.",
+     "tokens": [
+        {"text":"At the boatyard","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"is working","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Tess stands next to him and coughs.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"stands next to him and coughs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“What?” says Luca.",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"pre":"“","post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“I have a question,” she says.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "“A question?”",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "“I have a lot of questions.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"domande","lang":"it","lemma":"domanda","meaning":"questions","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "newLine": true,
+     "translation": "“What is it?”",
+     "tokens": [
+        {"text":"Cos’","lang":"it","lemma":"cosa","meaning":"what","new":false,"pre":"“"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "He holds out his hand, and he reads the menu from top to bottom.",
+     "tokens": [
+        {"text":"He holds out his","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":", "},
+        {"text":"and he reads the menu from top to bottom","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "Then he takes the pencil from behind his ear, and he corrects it.",
+     "tokens": [
+        {"text":"Then he takes the pencil from behind his ear, and he corrects it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "“But…",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":"…"}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "I want the answers!” says Tess.",
+     "tokens": [
+        {"text":"I want the answers!” says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "“Not the spelling!",
+     "tokens": [
+        {"text":"Not the spelling","lang":"en","pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "Do you understand?”",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"capisci","lang":"it","lemma":"capire","meaning":"you understand","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "newLine": true,
+     "translation": "“Maybe,” says Luca.",
+     "tokens": [
+        {"text":"Forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "Luca adds an accent to “perché”.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"adds an accent","lang":"en","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"perché","lang":"it","lemma":"perché","meaning":"why","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "He gives her seven out of ten.",
+     "tokens": [
+        {"text":"He gives her seven out of ten","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "She takes back the menu.\n“Whose boat is it?” she reads aloud.\n“I don’t know.”\nWhen? 1965?”\n“I don’t know when.”\n“Why does it have my grandmother’s name?”\n“I don’t know.”\n“What do you know, Luca?”\nHe thinks about it, and goes on sanding. “I know where the coffee is,” he says. “I know where the sugar is. And I know where the salt is.”\nTess’s mouth falls open. It has been almost three weeks.\n“You know about the salt!” she says. “Why don’t you speak? You drank it! All of it! Why?”\n“That’s true,” says Luca. “It’s a good question.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "She takes back the menu.",
+     "tokens": [
+        {"text":"She takes back the menu","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "“Whose boat is it?” she reads aloud.",
+     "tokens": [
+        {"text":"Di","lang":"it","lemma":"di","meaning":"of","new":false,"pre":"“","post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"?” "},
+        {"text":"she reads aloud","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“I don’t know.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "When? 1965?”",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":"? "},
+        {"text":"1965","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "newLine": true,
+     "translation": "“I don’t know when.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":" "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“Why does it have my grandmother’s name?”",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“I don’t know.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "“What do you know, Luca?”",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"pre":"“","post":" "},
+        {"text":"sai","lang":"it","lemma":"sapere","meaning":"you know","new":false,"post":", "},
+        {"text":"Luca","lang":"name","post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "He thinks about it, and goes on sanding.",
+     "tokens": [
+        {"text":"He thinks about it, and goes on sanding","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "“I know where the coffee is,” he says.",
+     "tokens": [
+        {"text":"So","lang":"it","lemma":"sapere","meaning":"I know","new":false,"pre":"“","post":" "},
+        {"text":"dov’","lang":"it","lemma":"dove","meaning":"where","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "“I know where the sugar is.",
+     "tokens": [
+        {"text":"So","lang":"it","lemma":"sapere","meaning":"I know","new":false,"pre":"“","post":" "},
+        {"text":"dov’","lang":"it","lemma":"dove","meaning":"where","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "And I know where the salt is.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":" "},
+        {"text":"dov’","lang":"it","lemma":"dove","meaning":"where","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "newLine": true,
+     "translation": "Tess’s mouth falls open.",
+     "tokens": [
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"mouth falls open","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "It has been almost three weeks.",
+     "tokens": [
+        {"text":"It has been almost three weeks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "newLine": true,
+     "translation": "“You know about the salt!” she says.",
+     "check": "Clear, but would you say \"Lo sai del sale\"?",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"sai","lang":"it","lemma":"sapere","meaning":"you know","new":false,"post":" "},
+        {"text":"del","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":"!” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "“Why don’t you speak?",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "translation": "You drank it!",
+     "tokens": [
+        {"text":"You drank it","lang":"en","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "translation": "All of it!",
+     "tokens": [
+        {"text":"All of it","lang":"en","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s19",
+     "translation": "Why?”",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s20",
+     "newLine": true,
+     "translation": "“That’s true,” says Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":true,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s21",
+     "translation": "“It’s a good question.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"buona","lang":"it","lemma":"buono","meaning":"good","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "That is too much.\n“Why don’t you speak?” she says again, louder. “You know everything and you don’t speak! You’re like a lemon! You’re beautiful, but…”\nShe stops. She plays the sentence back in her head. All of it was correct. That is the problem.\nLuca has stopped sanding.\n“A lemon,” he says.\n“Yes.”\n“Beautiful.”\n“But a lemon,” says Tess, with her face on fire.\nHe bends over the wood again, a little too late to hide it. It’s a small smile, but it’s a real smile.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "That is too much.",
+     "tokens": [
+        {"text":"That is too much","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“Why don’t you speak?” she says again, louder.",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":"?” "},
+        {"text":"she says again, louder","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "“You know everything and you don’t speak!",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"sai","lang":"it","lemma":"sapere","meaning":"you know","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "You’re like a lemon!",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"limone","lang":"it","lemma":"limone","meaning":"lemon","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "You’re beautiful, but…”",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "She stops.",
+     "tokens": [
+        {"text":"She stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "She plays the sentence back in her head.",
+     "tokens": [
+        {"text":"She plays the sentence back in her head","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "All of it was correct.",
+     "tokens": [
+        {"text":"All of it was correct","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "That is the problem.",
+     "tokens": [
+        {"text":"That is the problem","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "Luca has stopped sanding.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"has stopped sanding","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "“A lemon,” he says.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"limone","lang":"it","lemma":"limone","meaning":"lemon","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "newLine": true,
+     "translation": "“Yes.”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "newLine": true,
+     "translation": "“Beautiful.”",
+     "tokens": [
+        {"text":"Bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“But a lemon,” says Tess, with her face on fire.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"limone","lang":"it","lemma":"limone","meaning":"lemon","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"with her face on fire","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "newLine": true,
+     "translation": "He bends over the wood again, a little too late to hide it.",
+     "tokens": [
+        {"text":"He bends over the wood again, a little too late to hide it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "It’s a small smile, but it’s a real smile.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "So she does the thing she has been afraid to do for five days. She opens the Italian croissant packet and puts the photo on his bench.\nLuca wipes his hands on his shirt, both sides, before he touches it.\n“It’s Elena, right?” he asks.\n“Yes. It’s Grandma.”\n“She has Tess’s eyes,” he says. He seems to be telling the photo, not her.\n“And him? Who is he?”\nLuca doesn’t speak. He looks at the young man in the photo, at the paint on his arms and the big hands. But Tess is looking at the hands that are holding the photo. They’re big. There is paint on them too.\n“You know who he is, right?” she says quietly.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "So she does the thing she has been afraid to do for five days.",
+     "tokens": [
+        {"text":"So she does the thing she has been afraid to do for five","lang":"en","post":" "},
+        {"text":"giorni","lang":"it","lemma":"giorno","meaning":"days","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "She opens the Italian croissant packet and puts the photo on his bench.",
+     "tokens": [
+        {"text":"She opens the","lang":"en","post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":" "},
+        {"text":"packet and puts","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"on his bench","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "Luca wipes his hands on his shirt, both sides, before he touches it.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"wipes his","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"on his shirt, both sides, before he touches it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“It’s Elena, right?” he asks.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"Elena","lang":"name","post":", "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"?” "},
+        {"text":"he asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "It’s Grandma.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "“She has Tess’s eyes,” he says.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"pre":"“","post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "He seems to be telling the photo, not her.",
+     "tokens": [
+        {"text":"He seems to be telling the","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":", "},
+        {"text":"not her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "“And him?",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":true,"post":"?"}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "Who is he?”",
+     "tokens": [
+        {"text":"Chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "newLine": true,
+     "translation": "Luca doesn’t speak.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "He looks at the young man in the photo, at the paint on his arms and the big hands.",
+     "tokens": [
+        {"text":"He looks at the","lang":"en","post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":" "},
+        {"text":"in the photo, at the paint on his arms and","lang":"en","post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "But Tess is looking at the hands that are holding the photo.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is looking at the","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"that are holding the photo","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "They’re big.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "There is paint on them too.",
+     "tokens": [
+        {"text":"There is paint on them too","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "newLine": true,
+     "translation": "“You know who he is, right?” she says quietly.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"sai","lang":"it","lemma":"sapere","meaning":"you know","new":false,"post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":", "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"?” "},
+        {"text":"she says quietly","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "He gives her back the photo, very carefully, by its white edge.\n“I have a grandfather,” he says at last. “He knows.”\n“Where is he? When… when do I talk to him?”\n“Sunday,” says Luca. “Lunch. You come.”\nThere is a short silence. The waves go in and out.\n“That was English,” says Tess.\n“I don’t speak English.”\n“You just said four words of English!”\n“I know four words,” says Luca, and he picks up his sandpaper.\nShe is already at the door when he speaks again. He isn’t smiling now.\n“Tess. The photo. Don’t show him.”\n“Why?”\nBut he doesn’t speak. It is, after all, only a question.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "He gives her back the photo, very carefully, by its white edge.",
+     "tokens": [
+        {"text":"He gives her back the","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":", "},
+        {"text":"very carefully, by its","lang":"en","post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"edge","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "newLine": true,
+     "translation": "“I have a grandfather,” he says at last.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":",” "},
+        {"text":"he says at last","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "“He knows.”",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"pre":"“","post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "newLine": true,
+     "translation": "“Where is he?",
+     "tokens": [
+        {"text":"Dov’","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "When… when do I talk to him?”",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":"… "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“Sunday,” says Luca.",
+     "tokens": [
+        {"text":"Sunday,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "“Lunch.",
+     "tokens": [
+        {"text":"Lunch","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "You come.”",
+     "tokens": [
+        {"text":"You come","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "newLine": true,
+     "translation": "There is a short silence.",
+     "tokens": [
+        {"text":"There is a short silence","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "The waves go in and out.",
+     "tokens": [
+        {"text":"The waves go in and out","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "“That was English,” says Tess.",
+     "tokens": [
+        {"text":"That was English,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "newLine": true,
+     "translation": "“I don’t speak English.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“You just said four words of English!”",
+     "tokens": [
+        {"text":"You just said four words of","lang":"en","pre":"“","post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "newLine": true,
+     "translation": "“I know four words,” says Luca, and he picks up his sandpaper.",
+     "tokens": [
+        {"text":"So","lang":"it","lemma":"sapere","meaning":"I know","new":false,"pre":"“","post":" "},
+        {"text":"four","lang":"en","post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"and he picks up his sandpaper","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "newLine": true,
+     "translation": "She is already at the door when he speaks again.",
+     "tokens": [
+        {"text":"She is already at the door when he speaks again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "translation": "He isn’t smiling now.",
+     "tokens": [
+        {"text":"He isn’t smiling now","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "newLine": true,
+     "translation": "“Tess.",
+     "tokens": [
+        {"text":"Tess","lang":"name","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s18",
+     "translation": "The photo.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s19",
+     "translation": "Don’t show him.”",
+     "tokens": [
+        {"text":"Don’t show him","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s20",
+     "newLine": true,
+     "translation": "“Why?”",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s21",
+     "newLine": true,
+     "translation": "But he doesn’t speak.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s22",
+     "translation": "It is, after all, only a question.",
+     "tokens": [
+        {"text":"It is, after all, only","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Asking questions",
+  "body": "To ask a yes-or-no question, just raise your voice at the end: *Parli inglese?* For the rest, put *chi*, *cosa*, *dove*, *quando* or *perché* first. Add *vero?* to the end of a sentence to mean “right?”.",
+  "examples": [
+   {
+    "sentence": "p4s2",
+    "translation": "“Why don’t you speak?” she says again, louder."
+   },
+   {
+    "sentence": "p5s9",
+    "translation": "“And him?"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does Luca do with Tess’s list of questions?",
+   "options": [
+    "He answers them all",
+    "He corrects the spelling",
+    "He throws it away"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Luca finally admit?",
+   "options": [
+    "That he knew about the salt",
+    "That he hates coffee",
+    "That he painted the name"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess notice about the boy in the photo?",
+   "options": [
+    "He looks sad",
+    "He has the same hands as Luca",
+    "He is holding a letter"
+   ],
+   "answer": 1
+  }
+ ],
+ "hook": "“Sunday. Lunch. You come.” And then: “Don’t show him the photo.”",
+ "teaser": "Tomorrow: Sunday lunch, and an old man who has seen a ghost."
+}

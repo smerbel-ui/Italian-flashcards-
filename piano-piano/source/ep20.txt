@@ -1,0 +1,52 @@
+it: La notte delle stelle
+en: The Night of Stars
+new: ieri; pensare; desiderio; bacio; già; mai; sbagliare; credere; davvero; verità
+grammar: The past with avere
+body: To say what happened, use *ho*, *hai* or *ha* and a past form. Verbs in *-are* change to *-ato* (*ho pensato*), verbs in *-ere* to *-uto* (*ho creduto*), and verbs in *-ire* to *-ito* (*ho capito*).
+hook: "You helped them?"
+teaser: Tomorrow: an empty chair at seven o'clock, and a story that Rosa has never told.
+---
+[Ieri notte Tess non ha dormito]<Last night Tess didn't sleep>. [Ha pensato a una parola]<She thought about one word>. [Ha pensato: domani devo dire{to say} la verità a Luca]<She thought: tomorrow I have to tell Luca the truth>.
+So in the morning she goes to find him.
+"[Luca, ho una cosa da raccontare]<Luca, I have something to tell you>. [È per il cantiere]<It's about the boatyard>."
+[Lui ha già parlato con tutti, ha già cercato soldi in tutto il paese]<He has already talked to everyone, he has already looked for money all over town>. His eyes are red.
+"[Dopo]," he says. "[Dopo la festa]<After the festival>. [Oggi non voglio pensare al cantiere]<Today I don't want to think about the boatyard>."
+"[Ma è un problema, un problema grande]<But it's a problem, a big problem>..."
+"Tess." He takes both of her hands. "[Per una notte]<For one night>. Please."
+And she says yes. [Tess ricorda quel piccolo sì per tutta la vita]<Tess will remember that small yes all her life>.
+
+[La sera ci sono luci in tutto il porto]<In the evening there are lights all over the harbour>. [Le barche vanno piano sul mare, e la musica è forte]<The boats go slowly over the sea, and the music is loud>. [Zia Rosa balla con Piero, piano, perché lui è ancora malato]<Aunt Rosa is dancing with Piero, slowly, because he's still ill>. [Il medico guarda e non è contento]<The doctor is watching, and is not pleased>. [Sofia ha già ballato con tutti gli uomini del paese]<Sofia has already danced with all the men in town>, and with the priest.
+"[Hai mai sentito questa musica]<Have you ever heard this music>?" asks Luca.
+"[Mai]<Never>."
+"[Davvero mai]<Really never>? [Hai sbagliato paese]<You picked the wrong country>," he says, and he is laughing.
+
+This is the night when the stars fall. [Per una stella, un desiderio]<For one star, one wish>.
+[Mentre Luca ride]<While Luca is laughing>, there's a line of light.
+"[Una stella]<A star>!" says Tess. "[Hai pensato a un desiderio%%The set phrase is "Hai espresso un desiderio?"%%]<Did you think of a wish>?"
+"[Ho già un desiderio]<I already have a wish>. [È sempre quello]<It's always the same one>."
+"[Tu credi ai desideri? Davvero]<You believe in wishes? Really>?"
+"[Mai]<Never>," says Luca. "[Ma questa notte credo a tutto]<But tonight I believe in everything>."
+[Prende la sua mano, in piazza]<He takes her hand, in the square>. He does it in front of the church, and the café, and the woman with the tomatoes, who drops her ice cream.
+"[Bacio]!" shouts Sofia from somewhere. "[Bacio, bacio]<Kiss, kiss>!" Now other people are shouting it too.
+[Luca è molto vicino]<Luca is very close>. [Tess sente il suo cuore]<Tess hears his heart>. [Vuole questo bacio]<She wants this kiss>. [Ma prima{primo:first} vuole la verità]<But first she wants the truth>. [Lui deve sapere la verità, e lei può parlare solo adesso]<He has to know the truth, and she can only speak now>.
+"Luca," she says. "[Ieri ho capito una cosa]<Yesterday I understood something>..."
+
+The loudspeaker screams, and everyone covers their ears. [Un uomo con una giacca bianca]<A man in a white jacket> is standing on the stage. [È il padre{father} di Davide]<It's Davide's father>.
+"[Amici]<Friends>! [La mia famiglia ha comprato il cantiere]<My family has bought the boatyard>! We will build a beautiful hotel! [E questa sera la mia famiglia invita tutti a cena]<And tonight my family is inviting everyone to dinner>!"
+[Silenzio].
+"[E grazie a Tess, la nostra{our} amica]<And thanks to Tess, our friend>! Where is she? [Ha lavorato bene! Ha aiutato la mia famiglia con gli inglesi]<She worked well! She helped my family with the English people>!"
+[Nessuno parla. Nessuno balla]<Nobody speaks. Nobody dances>. One by one, all the faces turn.
+[Luca guarda la sua mano nella mano di Tess]<Luca looks at his hand in Tess's hand>. Then he opens his fingers.
+
+"§[Hai aiutato Davide]<You helped Davide>?" he says.
+"§[Ho sbagliato]<I made a mistake>. [Ho sbagliato una parola, una parola]<I got one word wrong, one word>. I didn't know what it was. [E ieri ho capito, e]<And yesterday I understood, and>..."
+"[Ieri]." His voice is very quiet. "[Ieri hai capito]<Yesterday you understood>. [E non hai parlato]<And you didn't speak>."
+"[Ho sbagliato anche in questo]<I was wrong about that too>. I tried, this morning! You said [dopo]. [È la verità]<It's the truth>! [Credi a me%%"Credimi" is more common, but it hasn't been taught.%%]<Believe me>!"
+It is true, and it isn't enough.
+"[Io ho creduto a tutto]<I believed everything>," says Luca. "[Davvero]<Really>." He turns the word over, like a piece of wood. "[Davvero]."
+Above the harbour an enormous star falls, right across the sky. All the people say *ohhh*.
+[Luca non la{lo:it} guarda]<Luca doesn't look at it>. [Va via, e così finisce la festa]<He walks away, and that's how the festival ends>.
+---
+QI: Quando vuole dire la verità Tess? | *Prima della festa | Dopo la festa | Mai || When does Tess want to tell the truth? | Before the festival | After the festival | Never
+QI: Chi ha comprato il cantiere? | Luca | *La famiglia di Davide | Zia Rosa || Who has bought the boatyard? | Luca | Davide's family | Aunt Rosa
+QI: Perché Luca va via? | Non gli piace la musica | È malato | *Tess sapeva e non ha parlato || Why does Luca walk away? | He doesn't like the music | He's ill | Tess knew and didn't speak

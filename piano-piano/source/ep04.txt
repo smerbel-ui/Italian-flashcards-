@@ -1,0 +1,61 @@
+it: Sofia
+en: Sofia
+new: avere; anno; fratello; sorella; amico; casa; di; bene; come; stare
+grammar: Ho, hai, ha
+body: The verb "to have" is *avere*: *ho* is "I have", *hai* is "you have", *ha* is "he has" or "she has". The h is silent. Italians also "have" their age: *ho ventiquattro anni* means "I'm twenty-four".
+hook: "Nobody touches that boat. Not his friends. Not even his sister."
+teaser: Tomorrow: a peace offering, with sugar this time.
+---
+By Thursday Tess knows where [lo zucchero]<the sugar> is. She has written it on the jar, in red, in two languages. [Il sale]<The salt> now lives on a high shelf in the kitchen, behind the rice, like a prisoner.
+Luca still comes in at seven. He asks for [un caffè, per_favore]<a coffee, please>, and he says [grazie], and he has not mentioned [il sale]<the salt>. Not once. It is terrible.
+
+At eight the door flies open. [Una ragazza]<A girl> with very short hair and very large earrings walks in, already talking.
+"[Ciao]! [Buongiorno]! [Come stai]<How are you>? [Sei Tess]<You're Tess>? Of course you are. [Sono Sofia]<I'm Sofia>. I work here. I go away for one week, and everything happens. So. [Come stai]<How are you>?"
+"Good," says Tess. "I mean, [bene]."
+"[Bene]! But all of it, please." Sofia holds up one finger, like a teacher. "[Sto bene, grazie]<I'm well, thank you>."
+"[Sto bene, grazie]<I'm well, thank you>."
+"[Molto bene]<Very good>! Now we are [amiche]."
+
+This seems to be decided. Sofia ties on her apron, and the questions begin.
+"[Hai un fratello]<Do you have a brother>?"
+"[No]. [Ho una sorella]<I have a sister>."
+"[Una sorella]<A sister>! [È{is she} bella]<Is she beautiful>?"
+"She thinks so. She's thirty."
+"In Italian you don't say *she is* thirty. You say [ha]. She has thirty [anni]. You have all your [anni], like shoes in a cupboard."
+Tess likes that. It sounds as if you could try on a different one. "[Ho]... twenty-four [anni]."
+"[Bene, molto bene]<Good, very good>!"
+
+They carry the tables outside.
+"§[Hai una bella casa]<Do you have a beautiful house> in Australia?"
+"It's [la casa di]<the house of> my mother. It's [una casa come]<a house like>... a museum."
+"[E un ragazzo]<And a boyfriend>? [Hai un ragazzo{boyfriend}]<Do you have a boyfriend>?"
+A tray of cups nearly goes over.
+"[No]," says Tess.
+"Good," says Sofia. "I mean, sad. [Scusa]. But also good."
+
+The old man with the hat arrives for his [cornetto]. He is [un amico di casa%%Is this how you'd say "a friend of the family"?%%]<a friend of the family>, Sofia explains, which means that he never pays. At ten the café empties, and [le due{two} amiche]<the two friends> sit on the step in the sun with [un'acqua e un cornetto]<a water and a croissant>. The [porto] is white and gold.
+"Now," says Sofia. "Tell me everything you have done here. In order."
+
+So Tess tells her about the bus, and [la zia]<her aunt>, and [il caffè]<the coffee>. She tells it well. She is good at this, she realises, even in a language made mostly of elbows. When she gets to the white dress, Sofia laughs so much that she has to put down her [cornetto].
+"You sat on [una barca]<a boat>! Oh, I like you. Which [barca]?"
+"At the end of the [porto]. [È{it is} bella, è{it is} blu]<It's beautiful, it's blue>..."
+Sofia has stopped laughing.
+"[La barca di Luca]<Luca's boat>?"
+"[Sì]. He is made of stone, that man."
+
+For a moment Sofia looks out at the [mare].
+"[Come sta]<How is he>?" she asks, in a different voice. "You see him every morning. [Sta{is he} bene]<Is he well>?"
+"How would I know? He says four words a day. Why, do you know him?"
+"A little," says Sofia. "§[Ho un fratello]<I have a brother>. He has twenty-seven [anni]. He is very good with [una barca]<a boat>, and very bad with people."
+Tess puts down her glass. "[Un fratello]<A brother>," she says slowly.
+"[Sono la sorella di Luca]<I'm Luca's sister>," says Sofia.
+"[Scusa]," says Tess. "[Scusa, scusa, scusa]<Sorry, sorry, sorry>."
+
+But Sofia isn't angry. She is turning her glass round and round on the stone.
+"That [barca] was there before I was born. It has sixty [anni], maybe more. Two [anni] ago my [fratello] started to work on it. He doesn't say why. And nobody touches that [barca], Tess. Not his [amici]. Not even his [sorella]."
+She looks Tess up and down, like someone doing a sum.
+"And you sat on it," she says, "[e stai bene]<and you're fine>. You are still alive."
+---
+Q: What does Sofia decide in the first five minutes? | That Tess should go home | *That she and Tess are friends | That the coffee is terrible
+Q: Who is Sofia? | Luca's girlfriend | Rosa's daughter | *Luca's sister
+Q: What surprises Sofia at the end? | *That Tess touched the boat and is still alive | That Tess is twenty-four | That Luca drinks coffee

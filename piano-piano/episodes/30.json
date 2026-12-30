@@ -1,0 +1,1260 @@
+{
+ "schemaVersion": 1,
+ "episode": 30,
+ "title": {
+  "it": "Piano piano",
+  "en": "Little by Little"
+ },
+ "newWords": [
+  {
+   "lemma": "scendere",
+   "pos": "verb",
+   "meaning": "to get off, to go down"
+  },
+  {
+   "lemma": "amare",
+   "pos": "verb",
+   "meaning": "to love"
+  },
+  {
+   "lemma": "baciare",
+   "pos": "verb",
+   "meaning": "to kiss"
+  },
+  {
+   "lemma": "vestito",
+   "pos": "noun",
+   "meaning": "dress"
+  },
+  {
+   "lemma": "cominciare",
+   "pos": "verb",
+   "meaning": "to begin"
+  },
+  {
+   "lemma": "fine",
+   "pos": "noun",
+   "meaning": "end"
+  },
+  {
+   "lemma": "sorpresa",
+   "pos": "noun",
+   "meaning": "surprise"
+  },
+  {
+   "lemma": "perfetto",
+   "pos": "adjective",
+   "meaning": "perfect"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "Tess opens the letter. The blue is still on the paper.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "Tess opens the letter.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"apre","lang":"it","lemma":"aprire","meaning":"opens","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "The blue is still on the paper.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"carta","lang":"it","lemma":"carta","meaning":"paper","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "Dear Tess,\nI only have three minutes, and I’m not good with words. You are.\nMy grandfather wrote a letter like this one, and then he was afraid. I’m afraid too. But I trust you, and this letter is arriving.\nBefore you every day was the same. Now every day is different. I wake up, and the world begins with you.\nI promised you I wouldn’t ask. I was wrong, and now I’m asking the most important thing: do you want to stay?\nYou’re free. But I love you, and I miss you already.\nI’m signing with my blue hand.\nLuca",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "Dear Tess,",
+     "tokens": [
+        {"text":"Cara","lang":"it","lemma":"caro","meaning":"dear","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":","}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "newLine": true,
+     "translation": "I only have three minutes, and I’m not good with words.",
+     "tokens": [
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"tre","lang":"it","lemma":"tre","meaning":"three","new":false,"extra":true,"post":" "},
+        {"text":"minuti","lang":"it","lemma":"minuto","meaning":"minutes","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"bravo","lang":"it","lemma":"bravo","meaning":"good","new":false,"extra":true,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "You are.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "My grandfather wrote a letter like this one, and then he was afraid.",
+     "tokens": [
+        {"text":"Mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"scritto","lang":"it","lemma":"scrivere","meaning":"written","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"avuto","lang":"it","lemma":"avere","meaning":"had","new":false,"post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "I’m afraid too.",
+     "tokens": [
+        {"text":"Anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "But I trust you, and this letter is arriving.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"fiducia","lang":"it","lemma":"fiducia","meaning":"trust","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"arriva","lang":"it","lemma":"arrivare","meaning":"arrives","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "newLine": true,
+     "translation": "Before you every day was the same.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"phrase":"prima di: before","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"phrase":"prima di: before","post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stesso","lang":"it","lemma":"stesso","meaning":"same","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "Now every day is different.",
+     "tokens": [
+        {"text":"Ora","lang":"it","lemma":"ora","meaning":"hour","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"diverso","lang":"it","lemma":"diverso","meaning":"different","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "I wake up, and the world begins with you.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi sveglio: I wake up","post":" "},
+        {"text":"sveglio","lang":"it","lemma":"svegliarsi","meaning":"wake up","new":false,"phrase":"mi sveglio: I wake up","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":false,"post":" "},
+        {"text":"comincia","lang":"it","lemma":"cominciare","meaning":"begins","new":true,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "I promised you I wouldn’t ask.",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"promesso","lang":"it","lemma":"promettere","meaning":"promised","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"chiedere","lang":"it","lemma":"chiedere","meaning":"to ask","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "I was wrong, and now I’m asking the most important thing: do you want to stay?",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"sbagliato","lang":"it","lemma":"sbagliare","meaning":"made a mistake","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ora","lang":"it","lemma":"ora","meaning":"hour","new":false,"post":" "},
+        {"text":"chiedo","lang":"it","lemma":"chiedere","meaning":"I ask","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"più","lang":"it","lemma":"più","meaning":"more","new":false,"post":" "},
+        {"text":"importante","lang":"it","lemma":"importante","meaning":"important","new":false,"post":": "},
+        {"text":"vuoi","lang":"it","lemma":"volere","meaning":"you want","new":false,"post":" "},
+        {"text":"restare","lang":"it","lemma":"restare","meaning":"to stay","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "newLine": true,
+     "translation": "You’re free.",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"libera","lang":"it","lemma":"libero","meaning":"free","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "But I love you, and I miss you already.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti amo: I love you","post":" "},
+        {"text":"amo","lang":"it","lemma":"amare","meaning":"I love","new":true,"phrase":"ti amo: I love you","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi manchi: I miss you","post":" "},
+        {"text":"manchi","lang":"it","lemma":"mancare","meaning":"you are missing","new":false,"phrase":"mi manchi: I miss you","post":" "},
+        {"text":"già","lang":"it","lemma":"già","meaning":"already","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "newLine": true,
+     "translation": "I’m signing with my blue hand.",
+     "tokens": [
+        {"text":"Firmo","lang":"it","lemma":"firmare","meaning":"I sign","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "Luca",
+     "tokens": [
+        {"text":"Luca","lang":"name"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "“I have to get off! I want to get off!” shouts Tess.\n“Here?” says the driver.\n“Yes! Right away!”\nThe bus stops. Tess gets off, and runs towards him.\nLuca is still standing in the road, where she left him, trying to breathe. He has got the last word ready.\n“You got off,” he says. “I only hoped…”\n“Luca,” says Tess. “Where does this bus go?”\nLuca looks at the bus for a long time.\n“To the city,” he says. “To Bari.”\n“And where does it come back to this evening?”\nSilence.\n“Here,” says Luca.\nAnd Tess starts to laugh. She laughs until she has to hold on to his sleeve. “I’ve changed my life! In September I start studying! I decided for myself. I’ll be back soon, Luca. I’ll be back for dinner!”\n“But the suitcase… The ticket…”\n“There’s bread in the suitcase.”\n“Did Aunt Rosa know?”\n“Aunt Rosa always knows everything.”\n“What a surprise,” says Luca weakly, and he sits down in the road. “It’s a lovely surprise. It’s a big surprise. One more surprise like that, and I’ll end up in hospital.”\n“Do you forgive me?”\n“I forgive you.” And he starts to laugh too.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "“I have to get off!",
+     "tokens": [
+        {"text":"Devo","lang":"it","lemma":"dovere","meaning":"I have to","new":false,"pre":"“","post":" "},
+        {"text":"scendere","lang":"it","lemma":"scendere","meaning":"to get off","new":true,"post":"!"}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "I want to get off!” shouts Tess.",
+     "tokens": [
+        {"text":"Voglio","lang":"it","lemma":"volere","meaning":"I want","new":false,"post":" "},
+        {"text":"scendere","lang":"it","lemma":"scendere","meaning":"to get off","new":false,"post":"!” "},
+        {"text":"shouts","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“Here?” says the driver.",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"pre":"“","post":"?” "},
+        {"text":"says the driver","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“Yes!",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Right away!”",
+     "tokens": [
+        {"text":"Subito","lang":"it","lemma":"subito","meaning":"right away","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "The bus stops.",
+     "tokens": [
+        {"text":"The bus stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "Tess gets off, and runs towards him.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"scende","lang":"it","lemma":"scendere","meaning":"gets off","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"corre","lang":"it","lemma":"correre","meaning":"runs","new":false,"post":" "},
+        {"text":"verso","lang":"it","lemma":"verso","meaning":"towards","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "Luca is still standing in the road, where she left him, trying to breathe.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"is still standing in the road, where she left him, trying to breathe","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "He has got the last word ready.",
+     "tokens": [
+        {"text":"He has got the last word ready","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“You got off,” he says.",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"scesa","lang":"it","lemma":"scendere","meaning":"got off","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "“I only hoped…”",
+     "tokens": [
+        {"text":"Speravo","lang":"it","lemma":"sperare","meaning":"I was hoping","new":false,"pre":"“","post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "newLine": true,
+     "translation": "“Luca,” says Tess.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "“Where does this bus go?”",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“","post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"autobus","lang":"it","lemma":"autobus","meaning":"bus","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "newLine": true,
+     "translation": "Luca looks at the bus for a long time.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"l’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"autobus","lang":"it","lemma":"autobus","meaning":"bus","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"tempo","lang":"it","lemma":"tempo","meaning":"time","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "newLine": true,
+     "translation": "“To the city,” he says.",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"pre":"“","post":" "},
+        {"text":"città","lang":"it","lemma":"città","meaning":"city","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "“To Bari.”",
+     "tokens": [
+        {"text":"A","lang":"it","lemma":"a","meaning":"to","new":false,"pre":"“","post":" "},
+        {"text":"Bari","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "newLine": true,
+     "translation": "“And where does it come back to this evening?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"dove","lang":"it","lemma":"dove","meaning":"where","new":false,"post":" "},
+        {"text":"torna","lang":"it","lemma":"tornare","meaning":"comes back","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "newLine": true,
+     "translation": "Silence.",
+     "tokens": [
+        {"text":"Silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s19",
+     "newLine": true,
+     "translation": "“Here,” says Luca.",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s20",
+     "newLine": true,
+     "translation": "And Tess starts to laugh.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"comincia","lang":"it","lemma":"cominciare","meaning":"begins","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"ridere","lang":"it","lemma":"ridere","meaning":"to laugh","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s21",
+     "translation": "She laughs until she has to hold on to his sleeve.",
+     "tokens": [
+        {"text":"She laughs until she has to hold on to his sleeve","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s22",
+     "translation": "“I’ve changed my life!",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"cambiato","lang":"it","lemma":"cambiare","meaning":"changed","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p3s23",
+     "translation": "In September I start studying!",
+     "tokens": [
+        {"text":"A","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"settembre","lang":"it","lemma":"settembre","meaning":"September","new":false,"post":" "},
+        {"text":"comincio","lang":"it","lemma":"cominciare","meaning":"I begin","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"studiare","lang":"it","lemma":"studiare","meaning":"to study","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p3s24",
+     "translation": "I decided for myself.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"deciso","lang":"it","lemma":"decidere","meaning":"decided","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s25",
+     "translation": "I’ll be back soon, Luca.",
+     "tokens": [
+        {"text":"Torno","lang":"it","lemma":"tornare","meaning":"I'm coming back","new":false,"post":" "},
+        {"text":"presto","lang":"it","lemma":"presto","meaning":"soon","new":false,"post":", "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s26",
+     "translation": "I’ll be back for dinner!”",
+     "tokens": [
+        {"text":"Torno","lang":"it","lemma":"tornare","meaning":"I'm coming back","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s27",
+     "newLine": true,
+     "translation": "“But the suitcase…",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"valigia","lang":"it","lemma":"valigia","meaning":"suitcase","new":false,"post":"…"}
+       ]
+    },
+    {
+     "id": "p3s28",
+     "translation": "The ticket…”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"biglietto","lang":"it","lemma":"biglietto","meaning":"ticket","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p3s29",
+     "newLine": true,
+     "translation": "“There’s bread in the suitcase.”",
+     "tokens": [
+        {"text":"Nella","lang":"it","lemma":"in","meaning":"in the","new":false,"pre":"“","post":" "},
+        {"text":"valigia","lang":"it","lemma":"valigia","meaning":"suitcase","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s30",
+     "newLine": true,
+     "translation": "“Did Aunt Rosa know?”",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"pre":"“","post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"sapeva","lang":"it","lemma":"sapere","meaning":"knew","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s31",
+     "newLine": true,
+     "translation": "“Aunt Rosa always knows everything.”",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"pre":"“","post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s32",
+     "newLine": true,
+     "translation": "“What a surprise,” says Luca weakly, and he sits down in the road.",
+     "tokens": [
+        {"text":"Che","lang":"it","lemma":"che","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"sorpresa","lang":"it","lemma":"sorpresa","meaning":"surprise","new":true,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"weakly, and he sits down in the road","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s33",
+     "translation": "“It’s a lovely surprise.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"sorpresa","lang":"it","lemma":"sorpresa","meaning":"surprise","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s34",
+     "translation": "It’s a big surprise.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":" "},
+        {"text":"sorpresa","lang":"it","lemma":"sorpresa","meaning":"surprise","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s35",
+     "translation": "One more surprise like that, and I’ll end up in hospital.”",
+     "tokens": [
+        {"text":"Un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"altra","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"sorpresa","lang":"it","lemma":"sorpresa","meaning":"surprise","new":false,"post":" "},
+        {"text":"così","lang":"it","lemma":"così","meaning":"so","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"finisco","lang":"it","lemma":"finire","meaning":"I finish","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s36",
+     "newLine": true,
+     "translation": "“Do you forgive me?”",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"pre":"“","post":" "},
+        {"text":"perdoni","lang":"it","lemma":"perdonare","meaning":"you forgive","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s37",
+     "newLine": true,
+     "translation": "“I forgive you.”",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"perdono","lang":"it","lemma":"perdonare","meaning":"I forgive","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s38",
+     "translation": "And he starts to laugh too.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"comincia","lang":"it","lemma":"cominciare","meaning":"begins","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"ridere","lang":"it","lemma":"ridere","meaning":"to laugh","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "She sits down next to him, and at last she hugs him.\n“Yesterday I was afraid, today I’m happy,” he says into her hair.\n“Yes,” says Tess.\n“Yes what?”\n“You asked the question. And I’m answering: yes, I want to stay.” She has the grammar, this time. She has all of it. “I love you. I love you too.”\nHe looks at Tess the way he did on the first day, when he drank the coffee with the salt.\n“Can I kiss you?” he asks.\n“It’s the least difficult question of the summer,” says Tess.\nAnd they kiss. It isn’t a perfect kiss. She’s laughing, and everyone on the bus is watching, phone in hand. It’s better than a perfect kiss. It’s sweet, it’s long, it’s right. He kisses her again, and she kisses him.\n“Keep going!” says someone on the bus.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "She sits down next to him, and at last she hugs him.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"siede","lang":"it","lemma":"sedersi","meaning":"sits down","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"finalmente","lang":"it","lemma":"finalmente","meaning":"finally","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"him","new":false,"post":" "},
+        {"text":"abbraccia","lang":"it","lemma":"abbracciare","meaning":"hugs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“Yesterday I was afraid, today I’m happy,” he says into her hair.",
+     "tokens": [
+        {"text":"Ieri","lang":"it","lemma":"ieri","meaning":"yesterday","new":false,"pre":"“","post":" "},
+        {"text":"avevo","lang":"it","lemma":"avere","meaning":"I had","new":false,"post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"post":", "},
+        {"text":"oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"felice","lang":"it","lemma":"felice","meaning":"happy","new":false,"post":",” "},
+        {"text":"he says into her hair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "“Yes,” says Tess.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "“Yes what?”",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "newLine": true,
+     "translation": "“You asked the question.",
+     "tokens": [
+        {"text":"Hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"pre":"“","post":" "},
+        {"text":"fatto","lang":"it","lemma":"fare","meaning":"done","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "And I’m answering: yes, I want to stay.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"rispondo","lang":"it","lemma":"rispondere","meaning":"I answer","new":false,"post":": "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":", "},
+        {"text":"voglio","lang":"it","lemma":"volere","meaning":"I want","new":false,"post":" "},
+        {"text":"restare","lang":"it","lemma":"restare","meaning":"to stay","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "She has the grammar, this time.",
+     "tokens": [
+        {"text":"She has the grammar, this time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "She has all of it.",
+     "tokens": [
+        {"text":"She has all of it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "“I love you.",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti amo: I love you","pre":"“","post":" "},
+        {"text":"amo","lang":"it","lemma":"amare","meaning":"I love","new":false,"phrase":"ti amo: I love you","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "I love you too.”",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti amo: I love you","post":" "},
+        {"text":"amo","lang":"it","lemma":"amare","meaning":"I love","new":false,"phrase":"ti amo: I love you","post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "He looks at Tess the way he did on the first day, when he drank the coffee with the salt.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"primo","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":", "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"preso","lang":"it","lemma":"prendere","meaning":"taken","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "newLine": true,
+     "translation": "“Can I kiss you?” he asks.",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"posso","lang":"it","lemma":"potere","meaning":"I can","new":false,"post":" "},
+        {"text":"baciare","lang":"it","lemma":"baciare","meaning":"to kiss","new":true,"post":"?” "},
+        {"text":"he asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "newLine": true,
+     "translation": "“It’s the least difficult question of the summer,” says Tess.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":" "},
+        {"text":"meno","lang":"it","lemma":"meno","meaning":"less","new":false,"post":" "},
+        {"text":"difficile","lang":"it","lemma":"difficile","meaning":"difficult","new":false,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "And they kiss.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si baciano: kiss","post":" "},
+        {"text":"baciano","lang":"it","lemma":"baciare","meaning":"kiss","new":false,"phrase":"si baciano: kiss","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "It isn’t a perfect kiss.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":" "},
+        {"text":"perfetto","lang":"it","lemma":"perfetto","meaning":"perfect","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "She’s laughing, and everyone on the bus is watching, phone in hand.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"gente","lang":"it","lemma":"gente","meaning":"people","new":false,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"autobus","lang":"it","lemma":"autobus","meaning":"bus","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"telefono","lang":"it","lemma":"telefono","meaning":"telephone","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "It’s better than a perfect kiss.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"meglio","lang":"it","lemma":"meglio","meaning":"better","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":" "},
+        {"text":"perfetto","lang":"it","lemma":"perfetto","meaning":"perfect","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "translation": "It’s sweet, it’s long, it’s right.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"dolce","lang":"it","lemma":"dolce","meaning":"sweet","new":false,"post":", "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lungo","lang":"it","lemma":"lungo","meaning":"long","new":false,"post":", "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"giusto","lang":"it","lemma":"giusto","meaning":"right","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "translation": "He kisses her again, and she kisses him.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"lo","meaning":"her","new":false,"post":" "},
+        {"text":"bacia","lang":"it","lemma":"baciare","meaning":"kisses","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"bacia","lang":"it","lemma":"baciare","meaning":"kisses","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s20",
+     "newLine": true,
+     "translation": "“Keep going!” says someone on the bus.",
+     "tokens": [
+        {"text":"Continuate","lang":"it","lemma":"continuare","meaning":"keep going","new":false,"pre":"“","post":"!” "},
+        {"text":"dice","lang":"it","lemma":"dire","meaning":"says","new":false,"post":" "},
+        {"text":"qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":false,"post":" "},
+        {"text":"sull’","lang":"it","lemma":"su","meaning":"on the","new":false},
+        {"text":"autobus","lang":"it","lemma":"autobus","meaning":"bus","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Then Tess looks at her dress, Elena’s dress. On the dress there’s a blue hand.\n“Sorry,” says Luca. “Your dress…”\n“No,” says Tess. “Before, it was beautiful. Now it’s perfect.”\n“Perfect?”\n“Elena loved blue.”\nThe bus is leaving, and she has to get on. But he doesn’t let go of her hand. One last kiss. Then another last kiss.\n“It’s the end of the summer,” he says.\n“It’s the end of a page. It isn’t the end of the story. This one doesn’t have an end. Tomorrow we’ll begin together.”\n“Begin what?”\n“Everything.”\n“And how do you do that?” says Luca. He isn’t afraid. It’s a real question.\nTess has a lot of words now. But two are enough.\n“Little by little,” she says.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Then Tess looks at her dress, Elena’s dress.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"vestito","lang":"it","lemma":"vestito","meaning":"dress","new":true,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vestito","lang":"it","lemma":"vestito","meaning":"dress","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "On the dress there’s a blue hand.",
+     "tokens": [
+        {"text":"Sul","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"vestito","lang":"it","lemma":"vestito","meaning":"dress","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "“Sorry,” says Luca.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "“Your dress…”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"tuo","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"vestito","lang":"it","lemma":"vestito","meaning":"dress","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“No,” says Tess.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "“Before, it was beautiful.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"pre":"“","post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "Now it’s perfect.”",
+     "tokens": [
+        {"text":"Ora","lang":"it","lemma":"ora","meaning":"hour","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"perfetto","lang":"it","lemma":"perfetto","meaning":"perfect","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "newLine": true,
+     "translation": "“Perfect?”",
+     "tokens": [
+        {"text":"Perfetto","lang":"it","lemma":"perfetto","meaning":"perfect","new":false,"pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "“Elena loved blue.”",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":" "},
+        {"text":"amava","lang":"it","lemma":"amare","meaning":"loved","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "newLine": true,
+     "translation": "The bus is leaving, and she has to get on.",
+     "tokens": [
+        {"text":"L’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"autobus","lang":"it","lemma":"autobus","meaning":"bus","new":false,"post":" "},
+        {"text":"parte","lang":"it","lemma":"partire","meaning":"leaves","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"deve","lang":"it","lemma":"dovere","meaning":"has to","new":false,"post":" "},
+        {"text":"salire","lang":"it","lemma":"salire","meaning":"to get on","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "But he doesn’t let go of her hand.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"lascia","lang":"it","lemma":"lasciare","meaning":"leaves","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "One last kiss.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ultimo","lang":"it","lemma":"ultimo","meaning":"last","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "Then another last kiss.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"ultimo","lang":"it","lemma":"ultimo","meaning":"last","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "newLine": true,
+     "translation": "“It’s the end of the summer,” he says.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"fine","lang":"it","lemma":"fine","meaning":"end","new":true,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "newLine": true,
+     "translation": "“It’s the end of a page.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"fine","lang":"it","lemma":"fine","meaning":"end","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"pagina","lang":"it","lemma":"pagina","meaning":"page","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "It isn’t the end of the story.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"fine","lang":"it","lemma":"fine","meaning":"end","new":false,"post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "translation": "This one doesn’t have an end.",
+     "check": "The word order is meant to sound spoken.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fine","lang":"it","lemma":"fine","meaning":"end","new":false,"post":", "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s18",
+     "translation": "Tomorrow we’ll begin together.”",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"post":" "},
+        {"text":"cominceremo","lang":"it","lemma":"cominciare","meaning":"we will begin","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s19",
+     "newLine": true,
+     "translation": "“Begin what?”",
+     "tokens": [
+        {"text":"Cominciare","lang":"it","lemma":"cominciare","meaning":"to begin","new":false,"pre":"“","post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s20",
+     "newLine": true,
+     "translation": "“Everything.”",
+     "tokens": [
+        {"text":"Tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s21",
+     "newLine": true,
+     "translation": "“And how do you do that?” says Luca.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"post":" "},
+        {"text":"fa","lang":"it","lemma":"fare","meaning":"does","new":false,"post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s22",
+     "translation": "He isn’t afraid.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"phrase":"ha paura: is afraid (he or she “has fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"ha paura: is afraid (he or she “has fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p5s23",
+     "translation": "It’s a real question.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":" "},
+        {"text":"vera","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s24",
+     "newLine": true,
+     "translation": "Tess has a lot of words now.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has a lot of words now","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s25",
+     "translation": "But two are enough.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"abbastanza","lang":"it","lemma":"abbastanza","meaning":"enough","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s26",
+     "newLine": true,
+     "translation": "“Little by little,” she says.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","pre":"“","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Yesterday, today, tomorrow",
+  "body": "You can now say when things happen: how they were (*avevo paura*), what happened (*ho letto*), how they are (*sono felice*) and what will come (*cominceremo*). Thirty evenings ago you knew the word *no*.",
+  "examples": [
+   {
+    "sentence": "p4s2",
+    "translation": "“Yesterday I was afraid, today I’m happy,” he says into her hair."
+   },
+   {
+    "sentence": "p5s18",
+    "translation": "Tomorrow we’ll begin together.”"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "it",
+   "prompt": "Cosa chiede Luca nella lettera?",
+   "options": [
+    "Se Tess vuole restare",
+    "Se Tess ha il biglietto",
+    "Dove va l’autobus"
+   ],
+   "answer": 0,
+   "promptEn": "What does Luca ask in the letter?",
+   "optionsEn": [
+    "If Tess wants to stay",
+    "If Tess has the ticket",
+    "Where the bus is going"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Perché ride Tess?",
+   "options": [
+    "La lettera è sbagliata",
+    "L’autobus va solo a Bari, e torna la sera",
+    "Luca non può correre"
+   ],
+   "answer": 1,
+   "promptEn": "Why is Tess laughing?",
+   "optionsEn": [
+    "The letter is wrong",
+    "The bus only goes to Bari, and comes back in the evening",
+    "Luca can’t run"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Cosa c’è sul vestito di Tess?",
+   "options": [
+    "Il caffè",
+    "Un fiore",
+    "Una mano blu"
+   ],
+   "answer": 2,
+   "promptEn": "What is on Tess’s dress?",
+   "optionsEn": [
+    "Coffee",
+    "A flower",
+    "A blue hand"
+   ]
+  }
+ ],
+ "hook": "The end. And the beginning.",
+ "teaser": "The story is finished, and it’s yours to read again whenever you like."
+}

@@ -1,0 +1,979 @@
+{
+ "schemaVersion": 1,
+ "episode": 17,
+ "title": {
+  "it": "La pioggia",
+  "en": "Rain"
+ },
+ "newWords": [
+  {
+   "lemma": "piacere",
+   "pos": "verb",
+   "meaning": "to be pleasing (mi piace)"
+  },
+  {
+   "lemma": "mi",
+   "pos": "word",
+   "meaning": "me, to me"
+  },
+  {
+   "lemma": "ti",
+   "pos": "word",
+   "meaning": "you, to you"
+  },
+  {
+   "lemma": "pioggia",
+   "pos": "noun",
+   "meaning": "rain"
+  },
+  {
+   "lemma": "cucina",
+   "pos": "noun",
+   "meaning": "kitchen"
+  },
+  {
+   "lemma": "musica",
+   "pos": "noun",
+   "meaning": "music"
+  },
+  {
+   "lemma": "ballare",
+   "pos": "verb",
+   "meaning": "to dance"
+  },
+  {
+   "lemma": "ridere",
+   "pos": "verb",
+   "meaning": "to laugh"
+  },
+  {
+   "lemma": "luce",
+   "pos": "noun",
+   "meaning": "light"
+  },
+  {
+   "lemma": "quasi",
+   "pos": "word",
+   "meaning": "almost"
+  },
+  {
+   "lemma": "primo",
+   "pos": "adjective",
+   "meaning": "first"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "It’s the first rain of the summer, and there’s a very strong wind. The sky is almost black. Today Aunt Rosa is at a friend’s house, and Tess is closing the café when the door flies open.\nIt’s Luca. He looks like something the sea has sent back.\n“I have a problem at the yard, and I can’t get home,” he says. “The street is a sea.”\nThere is a bang like the end of the world, and the light goes out.\n“The light,” says Tess in the dark.\n“I see,” says Luca. But he can see almost nothing, and he walks into a table.\nAnd Tess laughs. She laughs and laughs. After a week of good morning and I have a lot of work, it’s like taking off tight shoes.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "It’s the first rain of the summer, and there’s a very strong wind.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"prima","lang":"it","lemma":"primo","meaning":"first","new":true,"post":" "},
+        {"text":"pioggia","lang":"it","lemma":"pioggia","meaning":"rain","new":true,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"vento","lang":"it","lemma":"vento","meaning":"wind","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "The sky is almost black.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cielo","lang":"it","lemma":"cielo","meaning":"sky","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"quasi","lang":"it","lemma":"quasi","meaning":"almost","new":true,"post":" "},
+        {"text":"black","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "Today Aunt Rosa is at a friend’s house, and Tess is closing the café when the door flies open.",
+     "tokens": [
+        {"text":"Oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"amica","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":", "},
+        {"text":"and","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is closing the café when the door flies open","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "It’s Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "He looks like something the sea has sent back.",
+     "tokens": [
+        {"text":"He looks like something the sea has sent back","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "“I have a problem at the yard, and I can’t get home,” he says.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"problema","lang":"it","lemma":"problema","meaning":"problem","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"posso","lang":"it","lemma":"potere","meaning":"I can","new":false,"post":" "},
+        {"text":"andare","lang":"it","lemma":"andare","meaning":"to go","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "“The street is a sea.”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"strada","lang":"it","lemma":"strada","meaning":"street","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "newLine": true,
+     "translation": "There is a bang like the end of the world, and the light goes out.",
+     "tokens": [
+        {"text":"There is a bang like the end of the world","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":true,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"phrase":"va via: goes out, goes away","post":" "},
+        {"text":"via","lang":"it","lemma":"via","meaning":"away","new":false,"extra":true,"phrase":"va via: goes out, goes away","post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“The light,” says Tess in the dark.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"in the dark","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "newLine": true,
+     "translation": "“I see,” says Luca.",
+     "check": "A joke: the light has gone out and he answers \"I see\". Does it work in Italian?",
+     "tokens": [
+        {"text":"Vedo","lang":"it","lemma":"vedere","meaning":"I see","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "But he can see almost nothing, and he walks into a table.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"quasi","lang":"it","lemma":"quasi","meaning":"almost","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":", "},
+        {"text":"and he walks into a table","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "newLine": true,
+     "translation": "And Tess laughs.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "translation": "She laughs and laughs.",
+     "tokens": [
+        {"text":"Ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":", "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":", "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s14",
+     "translation": "After a week of good morning and I have a lot of work, it’s like taking off tight shoes.",
+     "tokens": [
+        {"text":"After a week of","lang":"en","post":" "},
+        {"text":"buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"post":" "},
+        {"text":"and","lang":"en","post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"work","new":false,"post":", "},
+        {"text":"it’s like taking off tight shoes","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "In the kitchen there are candles. It’s a small light, but a beautiful one.\n“Do you like bread?” she asks. “Do you like lemons? Or do you want to eat a lemon?”\n“I like everything,” says Luca. “Almost everything. I don’t like salt in my coffee.”\nThey laugh together. She has waited all summer to ask.\n“The first time. You drank it. Why? Tell me.”\nNow Luca isn’t laughing. He looks into the pan.\n“I remember your hands,” he says. “You were holding the spoon with two hands.”\nTess finds that she has to look for the garlic. It is in her hand.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "In the kitchen there are candles.",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"phrase":"in cucina: in the kitchen","post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":true,"phrase":"in cucina: in the kitchen","post":" "},
+        {"text":"there are candles","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "It’s a small light, but a beautiful one.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Do you like bread?” she asks.",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":true,"phrase":"ti piace: do you like, you like","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":true,"phrase":"ti piace: do you like, you like","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "“Do you like lemons?",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti piacciono: do you like (are they “pleasing to you”)","pre":"“","post":" "},
+        {"text":"piacciono","lang":"it","lemma":"piacere","meaning":"are pleasing","new":false,"phrase":"ti piacciono: do you like (are they “pleasing to you”)","post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "Or do you want to eat a lemon?”",
+     "tokens": [
+        {"text":"O","lang":"it","lemma":"o","meaning":"or","new":false,"post":" "},
+        {"text":"vuoi","lang":"it","lemma":"volere","meaning":"you want","new":false,"post":" "},
+        {"text":"mangiare","lang":"it","lemma":"mangiare","meaning":"to eat","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"limone","lang":"it","lemma":"limone","meaning":"lemon","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "“I like everything,” says Luca.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":true,"phrase":"mi piace: I like (it “is pleasing to me”)","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "“Almost everything.",
+     "tokens": [
+        {"text":"Quasi","lang":"it","lemma":"quasi","meaning":"almost","new":false,"pre":"“","post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "I don’t like salt in my coffee.”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":" "},
+        {"text":"nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "newLine": true,
+     "translation": "They laugh together.",
+     "tokens": [
+        {"text":"Ridono","lang":"it","lemma":"ridere","meaning":"laugh","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "She has waited all summer to ask.",
+     "tokens": [
+        {"text":"She has waited all summer to ask","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "“The first time.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"prima","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"volta","lang":"it","lemma":"volta","meaning":"time (one time","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "You drank it.",
+     "tokens": [
+        {"text":"You drank it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "Why?",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "Tell me.”",
+     "tokens": [
+        {"text":"Racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "Now Luca isn’t laughing.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "He looks into the pan.",
+     "tokens": [
+        {"text":"He looks into the pan","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "newLine": true,
+     "translation": "“I remember your hands,” he says.",
+     "tokens": [
+        {"text":"Ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":false,"pre":"“","post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tue","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "translation": "“You were holding the spoon with two hands.”",
+     "tokens": [
+        {"text":"You were holding the spoon","lang":"en","pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s19",
+     "newLine": true,
+     "translation": "Tess finds that she has to look for the garlic.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"finds that she has to look for the garlic","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s20",
+     "translation": "It is in her hand.",
+     "tokens": [
+        {"text":"It is in her hand","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "Aunt Rosa has an old radio, with batteries. Tess looks for some music. First there’s a noise like frying, and then there’s music, an old love story.\n“Do you like this music? Do you like dancing?” she asks.\n“I don’t dance,” says Luca. “I stand.”\nBut they dance. They dance in the kitchen, with the music and the rain. Luca dances like a chair. He counts under his breath, and he looks at the floor.\n“We’re dancing,” says Tess. “You have to look at me.”\nHe looks at her.\nThat is a mistake. Nobody is counting now. The music finishes, but they don’t. They hear the rain on the window, and the wind.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "Aunt Rosa has an old radio, with batteries.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"radio","lang":"it","lemma":"radio","meaning":"radio","new":false,"extra":true,"post":", "},
+        {"text":"with batteries","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Tess looks for some music.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"extra":true,"post":" "},
+        {"text":"musica","lang":"it","lemma":"musica","meaning":"music","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "First there’s a noise like frying, and then there’s music, an old love story.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"a noise like frying","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"musica","lang":"it","lemma":"musica","meaning":"music","new":false,"post":", "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"d’","lang":"it","lemma":"di","meaning":"of","new":false},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“Do you like this music?",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti piace: do you like, you like","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"ti piace: do you like, you like","post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"musica","lang":"it","lemma":"musica","meaning":"music","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Do you like dancing?” she asks.",
+     "tokens": [
+        {"text":"Ti","lang":"it","lemma":"ti","meaning":"you","new":false,"phrase":"ti piace: do you like, you like","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"ti piace: do you like, you like","post":" "},
+        {"text":"ballare","lang":"it","lemma":"ballare","meaning":"to dance","new":true,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“I don’t dance,” says Luca.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ballo","lang":"it","lemma":"ballare","meaning":"I dance","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "“I stand.”",
+     "tokens": [
+        {"text":"I stand","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "But they dance.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"ballano","lang":"it","lemma":"ballare","meaning":"dance","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "They dance in the kitchen, with the music and the rain.",
+     "tokens": [
+        {"text":"Ballano","lang":"it","lemma":"ballare","meaning":"dance","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"phrase":"in cucina: in the kitchen","post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"phrase":"in cucina: in the kitchen","post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"musica","lang":"it","lemma":"musica","meaning":"music","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pioggia","lang":"it","lemma":"pioggia","meaning":"rain","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "Luca dances like a chair.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"balla","lang":"it","lemma":"ballare","meaning":"dances","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sedia","lang":"it","lemma":"sedia","meaning":"chair","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "He counts under his breath, and he looks at the floor.",
+     "tokens": [
+        {"text":"He counts under his breath, and he looks at the floor","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "newLine": true,
+     "translation": "“We’re dancing,” says Tess.",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":false,"pre":"“","post":" "},
+        {"text":"balliamo","lang":"it","lemma":"ballare","meaning":"we dance","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "“You have to look at me.”",
+     "tokens": [
+        {"text":"Devi","lang":"it","lemma":"dovere","meaning":"you have to","new":false,"pre":"“","post":" "},
+        {"text":"guardare","lang":"it","lemma":"guardare","meaning":"to look at","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "newLine": true,
+     "translation": "He looks at her.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "newLine": true,
+     "translation": "That is a mistake.",
+     "tokens": [
+        {"text":"That is a mistake","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "Nobody is counting now.",
+     "tokens": [
+        {"text":"Nobody is counting now","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "translation": "The music finishes, but they don’t.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"musica","lang":"it","lemma":"musica","meaning":"music","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finishes","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "translation": "They hear the rain on the window, and the wind.",
+     "tokens": [
+        {"text":"Sentono","lang":"it","lemma":"sentire","meaning":"hear","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pioggia","lang":"it","lemma":"pioggia","meaning":"rain","new":false,"post":" "},
+        {"text":"sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vento","lang":"it","lemma":"vento","meaning":"wind","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "“I like the rain,” says Tess. Her voice comes out smaller than she meant.\n“I like this kitchen,” says Luca.\n“That evening, in the square. It was only a dinner.”\n“I know.”\n“And thank you for the stars. I like them very much.”\nHe nods. He still has one hand on her back, and he seems to have forgotten that it’s his.\n“I like…” he says, and he stops. He tries again, the way he tries a new piece of wood, turning it round to find the side that fits. He almost has no voice.\n“I like you,” he says.\nTwo words. In English you could say them to your dentist. But in Italian, in that kitchen, in that light, they aren’t small words.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "“I like the rain,” says Tess.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pioggia","lang":"it","lemma":"pioggia","meaning":"rain","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "Her voice comes out smaller than she meant.",
+     "tokens": [
+        {"text":"Her voice comes out smaller than she meant","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "“I like this kitchen,” says Luca.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "“That evening, in the square.",
+     "tokens": [
+        {"text":"Quella","lang":"it","lemma":"quello","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "It was only a dinner.”",
+     "tokens": [
+        {"text":"It was only a dinner","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "“I know.”",
+     "tokens": [
+        {"text":"So","lang":"it","lemma":"sapere","meaning":"I know","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "“And thank you for the stars.",
+     "tokens": [
+        {"text":"And thank you","lang":"en","pre":"“","post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "I like them very much.”",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piacciono: I like (they “are pleasing to me”)","post":" "},
+        {"text":"piacciono","lang":"it","lemma":"piacere","meaning":"are pleasing","new":false,"phrase":"mi piacciono: I like (they “are pleasing to me”)","post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "He nods.",
+     "tokens": [
+        {"text":"He nods","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "He still has one hand on her back, and he seems to have forgotten that it’s his.",
+     "tokens": [
+        {"text":"He still has one","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"on her back, and he seems to have forgotten that it’s his","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "“I like…” he says, and he stops.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","pre":"“","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"phrase":"mi piace: I like (it “is pleasing to me”)","post":"…” "},
+        {"text":"he says, and he stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "He tries again, the way he tries a new piece of wood, turning it round to find the side that fits.",
+     "tokens": [
+        {"text":"He tries again, the way he tries a new piece of wood, turning it round to find the side that fits","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "He almost has no voice.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"quasi","lang":"it","lemma":"quasi","meaning":"almost","new":false,"post":" "},
+        {"text":"senza","lang":"it","lemma":"senza","meaning":"without","new":false,"extra":true,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“I like you,” he says.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi piaci: I like you (you “are pleasing to me”)","pre":"“","post":" "},
+        {"text":"piaci","lang":"it","lemma":"piacere","meaning":"you are pleasing","new":false,"phrase":"mi piaci: I like you (you “are pleasing to me”)","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "newLine": true,
+     "translation": "Two words.",
+     "tokens": [
+        {"text":"Two words","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "In English you could say them to your dentist.",
+     "tokens": [
+        {"text":"In English you could say them to your dentist","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "But in Italian, in that kitchen, in that light, they aren’t small words.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":false,"post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"piccole","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Tess knows what she wants to say. She has known for weeks. She even knows the grammar.\n“You also…”\nAnd the light comes back, hard and white. The door is open.\nIt’s Sofia. The rain is running down her face, or something is. For the first time, Sofia isn’t laughing.\n“Luca,” she says. “It’s Grandpa.”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Tess knows what she wants to say.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"vuole","lang":"it","lemma":"volere","meaning":"wants","new":false,"post":" "},
+        {"text":"dire","lang":"it","lemma":"dire","meaning":"to say","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "She has known for weeks.",
+     "tokens": [
+        {"text":"She has known for weeks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "She even knows the grammar.",
+     "tokens": [
+        {"text":"She even knows the grammar","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“You also…”",
+     "tokens": [
+        {"text":"Anche","lang":"it","lemma":"anche","meaning":"also","new":false,"pre":"“","post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "And the light comes back, hard and white.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":false,"post":" "},
+        {"text":"ritorna","lang":"it","lemma":"ritornare","meaning":"comes back","new":false,"extra":true,"post":", "},
+        {"text":"hard and white","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "The door is open.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"aperta","lang":"it","lemma":"aprire","meaning":"open","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "It’s Sofia.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "The rain is running down her face, or something is.",
+     "tokens": [
+        {"text":"The rain is running down her face, or something is","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "For the first time, Sofia isn’t laughing.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"prima","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"volta","lang":"it","lemma":"volta","meaning":"time (one time","new":false,"post":", "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "newLine": true,
+     "translation": "“Luca,” she says.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "“It’s Grandpa.”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":".”"}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Mi piace",
+  "body": "Italian doesn’t say “I like the rain”. It says “the rain is pleasing to me”: *mi piace la pioggia*. For more than one thing, use *piacciono*: *ti piacciono i limoni?* And *mi piaci* means “I like you”.",
+  "examples": [
+   {
+    "sentence": "p2s4",
+    "translation": "“Do you like lemons?"
+   },
+   {
+    "sentence": "p4s1",
+    "translation": "“I like the rain,” says Tess."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "Why does Luca stay at the café?",
+   "options": [
+    "The storm has flooded the street",
+    "He’s hungry",
+    "Rosa invited him"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "Why did he drink the salty coffee?",
+   "options": [
+    "He was thirsty",
+    "He saw how nervous Tess was",
+    "He lost a bet"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "it",
+   "prompt": "Cosa dice Luca a Tess?",
+   "options": [
+    "Non parlo inglese",
+    "Mi piaci",
+    "Vai a casa"
+   ],
+   "answer": 1,
+   "promptEn": "What does Luca say to Tess?",
+   "optionsEn": [
+    "I don’t speak English",
+    "I like you",
+    "Go home"
+   ]
+  }
+ ],
+ "hook": "“Mi piaci,” he says, very quietly. Then Sofia is at the door, soaked. “It’s Grandpa.”",
+ "teaser": "Tomorrow: a night in plastic chairs, and an old man’s confession."
+}

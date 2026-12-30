@@ -1,0 +1,47 @@
+it: La decisione
+en: The Decision
+new: decidere; cambiare; sperare; settembre; biglietto; presto; telefono; città; studiare
+grammar: What will happen
+body: The future is one word in Italian. For "I", it ends in *-ò*: *cambierò* (I will change), *studierò* (I will study), *andrò* (I will go). For "you", it ends in *-ai*: *cosa farai?* (what will you do?)
+hook: Luca sees an open suitcase and a ticket, and he leaves without saying what he came to say.
+teaser: Tomorrow: the *Elena* goes back to the sea.
+---
+[È presto, molto presto]<It's early, very early>. [Il bar è chiuso e la strada dorme]<The café is closed and the street is asleep>. [Tess si siede sotto i limoni con il telefono in mano]<Tess sits down under the lemons with the phone in her hand>. [In Australia è già sera]<In Australia it's already evening>.
+[Sua madre risponde subito{right away}]<Her mother answers right away>.
+"[Non voglio quel lavoro{lavoro:job}]<I don't want that job>," says Tess.
+There is a silence on the line, and she realises that she has said it in Italian.
+[Al telefono c'è il mare, o forse solo il tempo]<On the phone there's the sea, or maybe only time>. [Poi sua madre parla]<Then her mother speaks>. [La sua voce è dolce, e ha le vecchie parole di Elena]<Her voice is gentle, and it has Elena's old words>. She hasn't used them since the hospital.
+"[Allora cosa vuoi, amore]<Then what do you want, love>?"
+
+[E Tess racconta tutto]<And Tess tells her everything>.
+"[Voglio studiare. Voglio studiare davvero]<I want to study. I really want to study>. [Era il mio sogno da bambina]<It was my dream as a child>. [C'è una scuola{school} in città, a Bari]<There's a school in the city, in Bari>."
+[Sua madre ascolta]<Her mother listens>. "[Studiare cosa]<Study what>?"
+"[Le parole! È una buona idea, no? Avrò meno soldi, ma sarò più felice]<Words! It's a good idea, isn't it? I'll have less money, but I'll be happier>. [Studierò, scriverò, e un giorno sarà il mio lavoro{lavoro:job}]<I'll study, I'll write, and one day it will be my job>."
+"[E i soldi]<And the money>?"
+"[Lavorerò al bar con la zia]<I'll work in the café with Aunt Rosa>. §[Cambierò vita]<I'll change my life>. [Cambierò tutto]<I'll change everything>."
+"[Quando hai cambiato idea]<When did you change your mind>? [Sei innamorata]<Are you in love>?"
+"[Sì, sono innamorata]<Yes, I'm in love>. [Ma non è per lui. È importante per me]<But it isn't for him. It's important to me>. [Mi perdoni]<Do you forgive me>?"
+"[Non c'è niente da perdonare]<There's nothing to forgive>. [Non sono arrabbiata. Ho fiducia in te, cara]<I'm not angry. I trust you, dear>. [Se hai scelto tu, è meglio]<If you chose it, it's better that way>. [Hai deciso davvero]<Have you really decided>?"
+[Tess guarda il mare]<Tess looks at the sea>. [Ha paura? Sì. Ma sotto la paura c'è una cosa più forte]<Is she afraid? Yes. But under the fear there's something stronger>.
+"[Sì. Ho deciso io]<Yes. I decided>," she says.
+"[Tua nonna sperava in una cosa così]<Your grandmother hoped for something like this>," says her mother. She's crying, but it's a good sort of crying. "[Lo{lo:it} sperava per qualcuno]<She hoped for it for someone>."
+[Tess chiude il telefono, e guarda il telefono per un momento]<Tess closes the phone, and looks at the phone for a moment>. [Non era difficile. Era la cosa giusta]<It wasn't difficult. It was the right thing>.
+
+[Tess scrive a Perth. Non firma]<Tess writes to Perth. She isn't signing>. It takes her four minutes to turn down the rest of her life. [Grazie, scrive, ma ho deciso di restare qui]<Thank you, she writes, but I've decided to stay here>.
+[Poi guarda il biglietto]<Then she looks at the ticket>. [È un biglietto per il primo settembre]<It's a ticket for the first of September>. [Non cambia il biglietto. Adesso è solo carta]<She doesn't change the ticket. Now it's only paper>, and she drops it on the table.
+§[Il primo settembre andrò in città, e tornerò la sera]<On the first of September I'll go to the city, and I'll come back in the evening>, she thinks. She has to sign on for the course in person. [A settembre la città è bella]<In September the city is beautiful>.
+[Non dice niente a nessuno]<She doesn't say anything to anyone>. [Spera di vedere Luca presto]<She hopes to see Luca soon>. [Ma questa cosa è sua, e per un giorno è solo sua]<But this thing is hers, and for one day it's only hers>.
+Upstairs she opens her big suitcase. She wants her old school papers. They're at the bottom, so everything else has to come out.
+
+[Anche Luca ha deciso]<Luca has decided too>. [Oggi si è svegliato presto, e ha provato le parole con la barca]<Today he woke up early, and he tried out the words on the boat>. [La barca non ha detto di no]<The boat didn't say no>.
+[Va al bar. Spera]<He goes to the café. He is hoping>. He has washed his hands, and most of the blue has come off.
+"She's upstairs," says [zia Rosa]<Aunt Rosa>, very interested in a cup.
+[La porta è aperta. Tess non c'è]<The door is open. Tess isn't there>. She's in the garden, singing. [Ma lui vede il letto]<But he sees the bed>, and the clothes, and the suitcase, wide open. [E sul tavolo c'è un biglietto. Primo settembre]<And on the table there's a ticket. First of September>.
+[Ha deciso, pensa Luca]<She has decided, thinks Luca>. [Tornerà nella sua città]<She'll go back to her city>.
+[Si ferma sulla porta]<He stops at the door>, for as long as it takes to put a sentence away.
+"[Vai già via]<Are you leaving already>?" says Rosa. "[È presto]<It's early>."
+"[No]," says Luca. "[È tardi]<It's late>." [Ed esce]<And he goes out>.
+---
+QI: Cosa vuole fare Tess? | Tornare a Perth | *Studiare a Bari | Comprare il bar || What does Tess want to do? | Go back to Perth | Study in Bari | Buy the café
+QI: Chi sa cosa ha deciso Tess? | *Sua madre | Luca | Tutto il paese || Who knows what Tess has decided? | Her mother | Luca | The whole town
+QI: Cosa pensa Luca quando vede il biglietto? | Che Tess lavora troppo | Che Tess è a Bari | *Che Tess parte || What does Luca think when he sees the ticket? | That Tess works too much | That Tess is in Bari | That Tess is leaving

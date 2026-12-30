@@ -1,0 +1,973 @@
+{
+ "schemaVersion": 1,
+ "episode": 18,
+ "title": {
+  "it": "La verità di Piero",
+  "en": "Piero's Truth"
+ },
+ "newWords": [
+  {
+   "lemma": "lo",
+   "pos": "word",
+   "meaning": "him, it"
+  },
+  {
+   "lemma": "ospedale",
+   "pos": "noun",
+   "meaning": "hospital"
+  },
+  {
+   "lemma": "medico",
+   "pos": "noun",
+   "meaning": "doctor"
+  },
+  {
+   "lemma": "chiamare",
+   "pos": "verb",
+   "meaning": "to call"
+  },
+  {
+   "lemma": "malato",
+   "pos": "adjective",
+   "meaning": "ill"
+  },
+  {
+   "lemma": "forte",
+   "pos": "adjective",
+   "meaning": "strong"
+  },
+  {
+   "lemma": "portare",
+   "pos": "verb",
+   "meaning": "to carry, to bring"
+  },
+  {
+   "lemma": "vita",
+   "pos": "noun",
+   "meaning": "life"
+  },
+  {
+   "lemma": "cercare",
+   "pos": "verb",
+   "meaning": "to look for"
+  },
+  {
+   "lemma": "dentro",
+   "pos": "word",
+   "meaning": "inside"
+  },
+  {
+   "lemma": "altro",
+   "pos": "adjective",
+   "meaning": "other"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "The hospital is big and white. It’s night, but inside the hospital there’s always light.\nThe doctor is a young woman.\n“Call your mother,” she says. “Your grandfather is very ill. It’s his heart. It’s old, but it’s strong. Tomorrow you can see him.”\n“I’ll call my mother,” says Sofia. “I’ll call her now.” And she goes away from the door, so that nobody can see her cry.\nLuca doesn’t call, he doesn’t speak. He looks for the doctor, he looks for another doctor, he looks for something to do with his hands, and he can’t find it.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "The hospital is big and white.",
+     "tokens": [
+        {"text":"L’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":true,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "It’s night, but inside the hospital there’s always light.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"dentro","lang":"it","lemma":"dentro","meaning":"inside","new":true,"post":" "},
+        {"text":"l’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"luce","lang":"it","lemma":"luce","meaning":"light","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "newLine": true,
+     "translation": "The doctor is a young woman.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"medico","lang":"it","lemma":"medico","meaning":"doctor","new":true,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“Call your mother,” she says.",
+     "tokens": [
+        {"text":"Chiamate","lang":"it","lemma":"chiamare","meaning":"call","new":true,"pre":"“","post":" "},
+        {"text":"vostra","lang":"it","lemma":"vostro","meaning":"your","new":false,"extra":true,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "“Your grandfather is very ill.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"malato","lang":"it","lemma":"malato","meaning":"ill","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "It’s his heart.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "It’s old, but it’s strong.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "Tomorrow you can see him.”",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"him","new":true,"post":" "},
+        {"text":"potete","lang":"it","lemma":"potere","meaning":"you can","new":false,"post":" "},
+        {"text":"vedere","lang":"it","lemma":"vedere","meaning":"to see","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“I’ll call my mother,” says Sofia.",
+     "tokens": [
+        {"text":"Chiamo","lang":"it","lemma":"chiamare","meaning":"I call","new":false,"pre":"“","post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "“I’ll call her now.”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"lo","meaning":"her","new":false,"pre":"“","post":" "},
+        {"text":"chiamo","lang":"it","lemma":"chiamare","meaning":"I call","new":false,"post":" "},
+        {"text":"adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "And she goes away from the door, so that nobody can see her cry.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":" "},
+        {"text":"lontano","lang":"it","lemma":"lontano","meaning":"far","new":false,"post":" "},
+        {"text":"dalla","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":", "},
+        {"text":"so that nobody can see her cry","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "newLine": true,
+     "translation": "Luca doesn’t call, he doesn’t speak.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"chiama","lang":"it","lemma":"chiamare","meaning":"calls","new":false,"post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "translation": "He looks for the doctor, he looks for another doctor, he looks for something to do with his hands, and he can’t find it.",
+     "tokens": [
+        {"text":"Cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":true,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"medico","lang":"it","lemma":"medico","meaning":"doctor","new":false,"post":", "},
+        {"text":"cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":true,"post":" "},
+        {"text":"medico","lang":"it","lemma":"medico","meaning":"doctor","new":false,"post":", "},
+        {"text":"cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"fare","lang":"it","lemma":"fare","meaning":"to do","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"trova","lang":"it","lemma":"trovare","meaning":"finds","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "Tess brings a hospital coffee. He takes it, and he makes a face.\n“Yours is good,” he says. “Even with the salt.”\nThen he talks. “He takes me to the sea. He takes me to the boatyard.” He opens his hands and looks at them. “Everything I have in these, he put there. He’s my whole life.”\nShe could say *it will be fine*. People say it all the time. But she doesn’t know if it’s true, and she thinks he would hear that. So she doesn’t speak. She puts her hand inside his hand, and she leaves it there.\nNobody mentions what he said in the kitchen. It sits with them all night, like another person, on the empty chair.\nAfter many hours Tess is asleep, with her head on his shoulder. From the window Luca sees the first sun. He doesn’t move his arm. He can’t feel his arm.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "Tess brings a hospital coffee.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"porta","lang":"it","lemma":"portare","meaning":"brings","new":true,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "He takes it, and he makes a face.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":", "},
+        {"text":"and he makes a face","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Yours is good,” he says.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"tuo","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "“Even with the salt.”",
+     "tokens": [
+        {"text":"Anche","lang":"it","lemma":"anche","meaning":"also","new":false,"pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "Then he talks.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "“He takes me to the sea.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"pre":"“","post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"portare","meaning":"takes","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "He takes me to the boatyard.”",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"portare","meaning":"takes","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "He opens his hands and looks at them.",
+     "tokens": [
+        {"text":"He opens his","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"and looks at them","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "“Everything I have in these, he put there.",
+     "tokens": [
+        {"text":"Everything I have in these, he put there","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "He’s my whole life.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "She could say *it will be fine*.",
+     "tokens": [
+        {"text":"She could say *it will be fine","lang":"en","post":"*."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "People say it all the time.",
+     "tokens": [
+        {"text":"People say it all the time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "But she doesn’t know if it’s true, and she thinks he would hear that.",
+     "tokens": [
+        {"text":"But she doesn’t know if it’s true, and she thinks he would hear that","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "So she doesn’t speak.",
+     "tokens": [
+        {"text":"Così","lang":"it","lemma":"così","meaning":"so","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "translation": "She puts her hand inside his hand, and she leaves it there.",
+     "check": "\"Nella sua mano\" is more usual. \"Dentro\" is one of the episode's new words.",
+     "tokens": [
+        {"text":"She puts her","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"dentro","lang":"it","lemma":"dentro","meaning":"inside","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":", "},
+        {"text":"and she leaves it there","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "newLine": true,
+     "translation": "Nobody mentions what he said in the kitchen.",
+     "tokens": [
+        {"text":"Nobody mentions what he said in the","lang":"en","post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "translation": "It sits with them all night, like another person, on the empty chair.",
+     "tokens": [
+        {"text":"It sits with them all night","lang":"en","post":", "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"altra","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"persona","lang":"it","lemma":"persona","meaning":"person","new":false,"extra":true,"post":", "},
+        {"text":"on the empty chair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "newLine": true,
+     "translation": "After many hours Tess is asleep, with her head on his shoulder.",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"post":" "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"ore","lang":"it","lemma":"ora","meaning":"hours","new":false,"extra":true,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"dorme","lang":"it","lemma":"dormire","meaning":"sleeps","new":false,"post":", "},
+        {"text":"with her head on his shoulder","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s19",
+     "translation": "From the window Luca sees the first sun.",
+     "tokens": [
+        {"text":"Dalla","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"primo","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"sole","lang":"it","lemma":"sole","meaning":"sun","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s20",
+     "translation": "He doesn’t move his arm.",
+     "tokens": [
+        {"text":"He doesn’t move his arm","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s21",
+     "translation": "He can’t feel his arm.",
+     "tokens": [
+        {"text":"He can’t feel his arm","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "Today Piero is all right. In fact, he is angry about his breakfast.\n“This isn’t bread!” he says. “And this hospital isn’t a place for a man like me! For the doctor I’m ill. I’m not ill. I’m old. It’s a different thing.”\n“He’s strong,” says Luca. “He isn’t ill.” And for the first time in twelve hours he breathes out.\nPiero looks at the two of them, he looks at their hands. The hands are not touching now, but they have clearly only just stopped.\n“I want to talk to Tess,” he says. “Luca, look for another coffee. Far.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "Today Piero is all right.",
+     "tokens": [
+        {"text":"Oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"post":" "},
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"sta","lang":"it","lemma":"stare","meaning":"is","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "In fact, he is angry about his breakfast.",
+     "tokens": [
+        {"text":"In fact, he is angry about his breakfast","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“This isn’t bread!” he says.",
+     "tokens": [
+        {"text":"Questo","lang":"it","lemma":"questo","meaning":"this","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"!” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "“And this hospital isn’t a place for a man like me!",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"a place for a man like me","lang":"en","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "For the doctor I’m ill.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"medico","lang":"it","lemma":"medico","meaning":"doctor","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"malato","lang":"it","lemma":"malato","meaning":"ill","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "I’m not ill.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"malato","lang":"it","lemma":"malato","meaning":"ill","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "I’m old.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "It’s a different thing.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"altra","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "“He’s strong,” says Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "“He isn’t ill.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"malato","lang":"it","lemma":"malato","meaning":"ill","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "And for the first time in twelve hours he breathes out.",
+     "tokens": [
+        {"text":"And for the first time in twelve hours he breathes out","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "newLine": true,
+     "translation": "Piero looks at the two of them, he looks at their hands.",
+     "tokens": [
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":", "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "The hands are not touching now, but they have clearly only just stopped.",
+     "tokens": [
+        {"text":"The hands are not touching now, but they have clearly only just stopped","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "newLine": true,
+     "translation": "“I want to talk to Tess,” he says.",
+     "tokens": [
+        {"text":"Voglio","lang":"it","lemma":"volere","meaning":"I want","new":false,"pre":"“","post":" "},
+        {"text":"parlare","lang":"it","lemma":"parlare","meaning":"to speak","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "“Luca, look for another coffee.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":", "},
+        {"text":"cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "Far.”",
+     "tokens": [
+        {"text":"Lontano","lang":"it","lemma":"lontano","meaning":"far","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Now Piero is small, in that big bed.\n“In my life,” he says, “I have told one big lie. One, in my whole life. I told it to you.”\nTess pulls her chair close.\n“The letter to Elena,” he says. “It’s true, she doesn’t write. She never answered, because she never knew. All my love is inside it. I write the letter, I go to the harbour, I see her family… and I’m afraid.” His fingers open and close on the sheet. “If you ask, a person can say no. If you don’t ask, it doesn’t end.”\n“And she doesn’t read the letter,” whispers Tess. “In her whole life, she doesn’t read it.”\n“She was waiting for me to say it. I could see her waiting. And I, the strong boy, the boy who’s always laughing, I said, have a good journey.”\nSilence. In the corridor somebody is pushing a trolley with one bad wheel.\nTess opens her notebook, because she needs to hold something.\n“Where is the letter now?” she asks. “I’ll look for it. I’ll look for it and I’ll bring it here.”\nPiero takes her wrist. His hand is still strong.\n“I hid it,” he says, “in the only place that was hers. Look inside the boat.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Now Piero is small, in that big bed.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"quel","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"letto","lang":"it","lemma":"leggere","meaning":"read","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“In my life,” he says, “I have told one big lie.",
+     "tokens": [
+        {"text":"Nella","lang":"it","lemma":"in","meaning":"in the","new":false,"pre":"“","post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":",” "},
+        {"text":"he says, “I have told one big lie","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "One, in my whole life.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "I told it to you.”",
+     "tokens": [
+        {"text":"I told it to you","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "newLine": true,
+     "translation": "Tess pulls her chair close.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"pulls her chair close","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "“The letter to Elena,” he says.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "“It’s true, she doesn’t write.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":", "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "She never answered, because she never knew.",
+     "tokens": [
+        {"text":"She never answered, because she never knew","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "All my love is inside it.",
+     "tokens": [
+        {"text":"Dentro","lang":"it","lemma":"dentro","meaning":"inside","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "I write the letter, I go to the harbour, I see her family… and I’m afraid.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"scrivo","lang":"it","lemma":"scrivere","meaning":"I write","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":", "},
+        {"text":"vado","lang":"it","lemma":"andare","meaning":"I go","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"vedo","lang":"it","lemma":"vedere","meaning":"I see","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":"… "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "His fingers open and close on the sheet.",
+     "tokens": [
+        {"text":"His fingers open and close on the sheet","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "“If you ask, a person can say no.",
+     "tokens": [
+        {"text":"If you ask, a person can say no","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "If you don’t ask, it doesn’t end.”",
+     "tokens": [
+        {"text":"If you don’t ask","lang":"en","post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finishes","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“And she doesn’t read the letter,” whispers Tess.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":",” "},
+        {"text":"whispers","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "“In her whole life, she doesn’t read it.”",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"pre":"“","post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":", "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "newLine": true,
+     "translation": "“She was waiting for me to say it.",
+     "tokens": [
+        {"text":"She was waiting for me to say it","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "I could see her waiting.",
+     "tokens": [
+        {"text":"I could see her waiting","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "translation": "And I, the strong boy, the boy who’s always laughing, I said, have a good journey.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":false,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":", "},
+        {"text":"I said, have a good journey","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "newLine": true,
+     "translation": "Silence.",
+     "tokens": [
+        {"text":"Silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s20",
+     "translation": "In the corridor somebody is pushing a trolley with one bad wheel.",
+     "tokens": [
+        {"text":"In the corridor somebody is pushing a trolley with one bad wheel","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s21",
+     "newLine": true,
+     "translation": "Tess opens her notebook, because she needs to hold something.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"apre","lang":"it","lemma":"aprire","meaning":"opens","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":", "},
+        {"text":"because she needs to hold something","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s22",
+     "newLine": true,
+     "translation": "“Where is the letter now?” she asks.",
+     "tokens": [
+        {"text":"Dov’","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s23",
+     "translation": "“I’ll look for it.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"lo","meaning":"it","new":false,"pre":"“","post":" "},
+        {"text":"cerco","lang":"it","lemma":"cercare","meaning":"I look for","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s24",
+     "translation": "I’ll look for it and I’ll bring it here.”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"cerco","lang":"it","lemma":"cercare","meaning":"I look for","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"portare","meaning":"bring","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s25",
+     "newLine": true,
+     "translation": "Piero takes her wrist.",
+     "tokens": [
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"takes her wrist","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s26",
+     "translation": "His hand is still strong.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s27",
+     "newLine": true,
+     "translation": "“I hid it,” he says, “in the only place that was hers.",
+     "tokens": [
+        {"text":"I hid it,” he says, “in the only place that was hers","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s28",
+     "translation": "Look inside the boat.”",
+     "tokens": [
+        {"text":"Cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"post":" "},
+        {"text":"dentro","lang":"it","lemma":"dentro","meaning":"inside","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":".”"}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Him, her, it",
+  "body": "To say “him” or “it”, put *lo* before the verb. For “her” or a feminine “it”, use *la*. So *cerco la lettera* becomes *la cerco*, and *chiamo Piero* becomes *lo chiamo*.",
+  "examples": [
+   {
+    "sentence": "p4s23",
+    "translation": "“I’ll look for it."
+   },
+   {
+    "sentence": "p4s24",
+    "translation": "I’ll look for it and I’ll bring it here.”"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does the doctor say about Piero?",
+   "options": [
+    "He can go home at once",
+    "His heart is old but strong",
+    "He won’t get better"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Why did Elena never answer the letter?",
+   "options": [
+    "Piero never gave it to her",
+    "She was too angry",
+    "It was lost at sea"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "it",
+   "prompt": "Dov’è la lettera di Piero?",
+   "options": [
+    "In ospedale",
+    "Dentro la barca",
+    "A casa di Elena"
+   ],
+   "answer": 1,
+   "promptEn": "Where is Piero’s letter?",
+   "optionsEn": [
+    "In the hospital",
+    "Inside the boat",
+    "At Elena’s house"
+   ]
+  }
+ ],
+ "hook": "“I never gave Elena the letter. I hid it. It’s still in the boat.”",
+ "teaser": "Tomorrow: lanterns, fried fish, and an envelope on the boatyard door."
+}

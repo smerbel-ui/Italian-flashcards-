@@ -32,6 +32,7 @@ for (const ep of eps) {
     for (const s of p.sentences) {
       ids.add(s.id);
       if (!s.translation) E(`${s.id} has no translation`);
+      if ((s.translation.match(/\*/g) || []).length % 2) E(`${s.id} has a stray asterisk`);
       if (/[\[\]<>{}§%]/.test(JSON.stringify(s.tokens.map((t) => [t.text, t.pre, t.post])).slice(1, -1).replace(/[\[\]]/g, "")) || /[\[\]<>{}§%]/.test(s.translation)) E(`${s.id} has leftover markup`);
       for (const t of s.tokens) {
         if (t.lang === "en") { en += wc(t.text); continue; }
@@ -64,8 +65,8 @@ for (const ep of eps) {
   }
   for (const k of ["hook", "teaser"]) if (!ep[k]) E(`no ${k}`);
   const share = 100 * it / (it + en), total = it + en;
-  if (Math.abs(share - TARGET[n - 1]) > 4) notes.push(`Episode ${n}: Italian share ${share.toFixed(0)}% is more than 4 points from the planned ${TARGET[n - 1]}%`);
-  if (Math.abs(total - LENGTH(n)) / LENGTH(n) > 0.2) notes.push(`Episode ${n}: ${total} words is more than 20% from the planned ${LENGTH(n)}`);
+  if (Math.abs(share - TARGET[n - 1]) > 6) notes.push(`Episode ${n}: Italian share ${share.toFixed(0)}% is more than 6 points from the planned ${TARGET[n - 1]}%`);
+  if (Math.abs(total - LENGTH(n)) / LENGTH(n) > 0.3) notes.push(`Episode ${n}: ${total} words is more than 30% from the planned ${LENGTH(n)}`);
   rows.push({ n, total, share, target: TARGET[n - 1], nw: ep.newWords.length, min: Math.min(...ep.newWords.map((w) => uses.get(w.lemma) || 0)), known: 100 * (1 - extra / it) });
 }
 

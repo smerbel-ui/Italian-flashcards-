@@ -1,0 +1,979 @@
+{
+ "schemaVersion": 1,
+ "episode": 12,
+ "title": {
+  "it": "Il quaderno",
+  "en": "The Notebook"
+ },
+ "newWords": [
+  {
+   "lemma": "leggere",
+   "pos": "verb",
+   "meaning": "to read"
+  },
+  {
+   "lemma": "scrivere",
+   "pos": "verb",
+   "meaning": "to write"
+  },
+  {
+   "lemma": "vedere",
+   "pos": "verb",
+   "meaning": "to see"
+  },
+  {
+   "lemma": "prendere",
+   "pos": "verb",
+   "meaning": "to take"
+  },
+  {
+   "lemma": "lettera",
+   "pos": "noun",
+   "meaning": "letter"
+  },
+  {
+   "lemma": "quaderno",
+   "pos": "noun",
+   "meaning": "notebook"
+  },
+  {
+   "lemma": "sera",
+   "pos": "noun",
+   "meaning": "evening"
+  },
+  {
+   "lemma": "sempre",
+   "pos": "word",
+   "meaning": "always"
+  },
+  {
+   "lemma": "ancora",
+   "pos": "word",
+   "meaning": "still, again"
+  },
+  {
+   "lemma": "vicino",
+   "pos": "word",
+   "meaning": "near"
+  },
+  {
+   "lemma": "anche",
+   "pos": "word",
+   "meaning": "also"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "Tess buys a notebook. It’s small and green. In this notebook Tess writes everything: the words she knows, the words she wants, the new words, and also the words that she doesn’t understand. She writes in the café. She writes on the harbour wall. She is always writing.\n“What are you writing?” asks Sofia.\n“I’m writing down your brother’s words.”\n“Ah, a small notebook,” says Sofia.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "Tess buys a notebook.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"compra","lang":"it","lemma":"comprare","meaning":"buys","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "It’s small and green.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"verde","lang":"it","lemma":"verde","meaning":"green","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "In this notebook Tess writes everything: the words she knows, the words she wants, the new words, and also the words that she doesn’t understand.",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":true,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":": "},
+        {"text":"the words she knows, the words she wants","lang":"en","post":", "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"nuove","lang":"it","lemma":"nuovo","meaning":"new","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":true,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"capisce","lang":"it","lemma":"capire","meaning":"understands","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "She writes in the café.",
+     "tokens": [
+        {"text":"Scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"bar","lang":"it","lemma":"bar","meaning":"bar","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "She writes on the harbour wall.",
+     "tokens": [
+        {"text":"She writes on the harbour wall","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "She is always writing.",
+     "tokens": [
+        {"text":"Scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“What are you writing?” asks Sofia.",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"pre":"“","post":" "},
+        {"text":"scrivi","lang":"it","lemma":"scrivere","meaning":"you write","new":false,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "newLine": true,
+     "translation": "“I’m writing down your brother’s words.”",
+     "tokens": [
+        {"text":"Scrivo","lang":"it","lemma":"scrivere","meaning":"I write","new":false,"pre":"“","post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"tuo","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“Ah, a small notebook,” says Sofia.",
+     "tokens": [
+        {"text":"Ah","lang":"en","pre":"“","post":", "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "In the evening the café is quiet. Now Luca has his coffee in the evening too.\nLuca takes the notebook and reads. He has his pencil.\n“Again,” he says.\n“Again? What do you find wrong with it?”\n“Do you see this word? You write *aqua*.”\n“It’s water!”\n“Water. With a C and a Q.”\n“Why?”\n“Because it’s Italian,” says Luca.\nTess writes it again. He is close. He’s very close. He smells of wood and salt, and she spells it wrong a second time.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "In the evening the café is quiet.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":true,"post":" "},
+        {"text":"the café is quiet","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Now Luca has his coffee in the evening too.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"extra":true,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":true,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "Luca takes the notebook and reads.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "He has his pencil.",
+     "tokens": [
+        {"text":"He has his pencil","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "“Again,” he says.",
+     "tokens": [
+        {"text":"Ancora","lang":"it","lemma":"ancora","meaning":"still","new":true,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "“Again?",
+     "tokens": [
+        {"text":"Ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "What do you find wrong with it?”",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"trovi","lang":"it","lemma":"trovare","meaning":"you find","new":false,"post":" "},
+        {"text":"wrong with it","lang":"en","post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "newLine": true,
+     "translation": "“Do you see this word?",
+     "tokens": [
+        {"text":"Vedi","lang":"it","lemma":"vedere","meaning":"you see","new":true,"pre":"“","post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "You write *aqua*.”",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"scrivi","lang":"it","lemma":"scrivere","meaning":"you write","new":false,"post":" "},
+        {"text":"aqua","lang":"en","pre":"*","post":"*.”"}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "“It’s water!”",
+     "tokens": [
+        {"text":"It’s water","lang":"en","pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "“Water.",
+     "tokens": [
+        {"text":"Acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "With a C and a Q.”",
+     "tokens": [
+        {"text":"With a C and a Q","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "newLine": true,
+     "translation": "“Why?”",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "newLine": true,
+     "translation": "“Because it’s Italian,” says Luca.",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "Tess writes it again.",
+     "check": "Means \"writes it again\". \"La riscrive\" would be more exact.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "He is close.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "translation": "He’s very close.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "translation": "He smells of wood and salt, and she spells it wrong a second time.",
+     "tokens": [
+        {"text":"He smells of wood and salt, and she spells it wrong a second time","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "The corrections start to change.\nNext to the word “limone” there is now a lemon with an angry face. Next to the word “bello” there is a flower. Next to the word “sale” he has drawn a small cup, with a skull on it. Next to the word “nonna” there is no drawing. There is only a line under it, very straight, done with care. Tess sees this too. She doesn’t say anything.\nShe has begun to look forward to her mistakes. Once or twice, she has made one on purpose.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "The corrections start to change.",
+     "tokens": [
+        {"text":"The corrections start to change","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "Next to the word “limone” there is now a lemon with an angry face.",
+     "tokens": [
+        {"text":"Vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"limone","lang":"it","lemma":"limone","meaning":"lemon","new":false,"post":" "},
+        {"text":"there is now a lemon with an angry face","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "Next to the word “bello” there is a flower.",
+     "tokens": [
+        {"text":"Vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "Next to the word “sale” he has drawn a small cup, with a skull on it.",
+     "tokens": [
+        {"text":"Vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":" "},
+        {"text":"he has drawn a small cup, with a skull on it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Next to the word “nonna” there is no drawing.",
+     "tokens": [
+        {"text":"Vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false,"phrase":"non c’è: isn’t there"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"drawing","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "There is only a line under it, very straight, done with care.",
+     "tokens": [
+        {"text":"There is only a line under it, very straight, done with care","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "Tess sees this too.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "She doesn’t say anything.",
+     "tokens": [
+        {"text":"She doesn’t say anything","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "She has begun to look forward to her mistakes.",
+     "tokens": [
+        {"text":"She has begun to look forward to her mistakes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "Once or twice, she has made one on purpose.",
+     "tokens": [
+        {"text":"Once or twice, she has made one on purpose","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "“Do you always write in the evening?” he asks her.\n“Yes, always. And you? Do you read? Do you write?”\n“I read. I don’t write. My grandfather writes.” He turns the pencil over. “He has a lot of letters at home. Old letters from friends. But he doesn’t have a letter from Elena.”\nTess has thought about this every night since Sunday.\n“My grandmother answered everything,” she says. “She answered birthday cards. She’s a woman who always writes. A love letter, and she doesn’t answer? I don’t understand.”\n“I don’t understand either,” says Luca.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "“Do you always write in the evening?” he asks her.",
+     "tokens": [
+        {"text":"Scrivi","lang":"it","lemma":"scrivere","meaning":"you write","new":false,"pre":"“","post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":"?” "},
+        {"text":"he asks her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“Yes, always.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "And you?",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "Do you read?",
+     "tokens": [
+        {"text":"Leggi","lang":"it","lemma":"leggere","meaning":"you read","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "Do you write?”",
+     "tokens": [
+        {"text":"Scrivi","lang":"it","lemma":"scrivere","meaning":"you write","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "“I read.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"leggo","lang":"it","lemma":"leggere","meaning":"I read","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "I don’t write.",
+     "tokens": [
+        {"text":"I don’t write","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "My grandfather writes.”",
+     "tokens": [
+        {"text":"Mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "He turns the pencil over.",
+     "tokens": [
+        {"text":"He turns the pencil over","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "“He has a lot of letters at home.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"pre":"“","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"lettere","lang":"it","lemma":"lettera","meaning":"letters","new":true,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "Old letters from friends.",
+     "tokens": [
+        {"text":"Vecchie","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"lettere","lang":"it","lemma":"lettera","meaning":"letters","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"amici","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "But he doesn’t have a letter from Elena.”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "newLine": true,
+     "translation": "Tess has thought about this every night since Sunday.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has thought about this every night since Sunday","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“My grandmother answered everything,” she says.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"pre":"“","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"answered everything,” she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "“She answered birthday cards.",
+     "tokens": [
+        {"text":"She answered birthday cards","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "She’s a woman who always writes.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "A love letter, and she doesn’t answer?",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"d’","lang":"it","lemma":"di","meaning":"of","new":false},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":", "},
+        {"text":"and she doesn’t answer","lang":"en","post":"?"}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "translation": "I don’t understand.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "newLine": true,
+     "translation": "“I don’t understand either,” says Luca.",
+     "tokens": [
+        {"text":"Anche","lang":"it","lemma":"anche","meaning":"also","new":false,"pre":"“","post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "One evening, it gets late. The moths go round the lamp.\n“Are you two still here?” calls Aunt Rosa from the stairs. She doesn’t sound sorry about it.\nTess pushes the notebook across the table. “You write too,” she says. “Go on. Something for me to read.”\nLuca takes the notebook. He looks at Tess. He looks out at the dark harbour, where the boat is. Then he writes.\nHe writes the way he works. He chooses one word, and looks at it, and fits it against the next one. It is one whole sentence. She counts nine words.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "One evening, it gets late.",
+     "tokens": [
+        {"text":"One","lang":"en","post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":", "},
+        {"text":"it gets late","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "The moths go round the lamp.",
+     "tokens": [
+        {"text":"The moths go round the lamp","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "“Are you two still here?” calls Aunt Rosa from the stairs.",
+     "tokens": [
+        {"text":"Siete","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":", "},
+        {"text":"voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":"?” "},
+        {"text":"calls","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"from the stairs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "She doesn’t sound sorry about it.",
+     "tokens": [
+        {"text":"She doesn’t sound sorry about it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "Tess pushes the notebook across the table.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"pushes","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"across the table","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "“You write too,” she says.",
+     "tokens": [
+        {"text":"Scrivi","lang":"it","lemma":"scrivere","meaning":"you write","new":false,"pre":"“","post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "“Go on.",
+     "tokens": [
+        {"text":"Go on","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "Something for me to read.”",
+     "tokens": [
+        {"text":"Something for me to read","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "Luca takes the notebook.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "He looks at Tess.",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "He looks out at the dark harbour, where the boat is.",
+     "tokens": [
+        {"text":"He looks out at the dark harbour, where","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"is","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "Then he writes.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "newLine": true,
+     "translation": "He writes the way he works.",
+     "tokens": [
+        {"text":"He writes the way he works","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "He chooses one word, and looks at it, and fits it against the next one.",
+     "tokens": [
+        {"text":"He chooses one word, and looks at it, and fits it against the next one","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "It is one whole sentence.",
+     "tokens": [
+        {"text":"It is one whole sentence","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "She counts nine words.",
+     "tokens": [
+        {"text":"She counts nine","lang":"en","post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "“Who… no. I can see the word “barca”,” she says, trying to read it upside down. “Twice! And I see…”\nLuca takes the notebook, and he closes it.\n“Not yet,” he says.\n“When?”\n“When…” He puts the notebook into her hands, and for a second he doesn’t let go. “Read it when you know enough.”\nHe says it in English, slowly, and there is nothing wrong with it at all.\nThen he takes his jacket and goes, and Tess sits there with the notebook. It’s like a letter. It’s a letter of nine words, and she can’t read it.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "“Who… no.",
+     "tokens": [
+        {"text":"Chi","lang":"it","lemma":"chi","meaning":"who","new":false,"pre":"“","post":"… "},
+        {"text":"no","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "I can see the word “barca”,” she says, trying to read it upside down.",
+     "tokens": [
+        {"text":"Vedo","lang":"it","lemma":"vedere","meaning":"I see","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":",” "},
+        {"text":"she says, trying to read it upside down","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "“Twice!",
+     "tokens": [
+        {"text":"Twice","lang":"en","pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "And I see…”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"vedo","lang":"it","lemma":"vedere","meaning":"I see","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "newLine": true,
+     "translation": "Luca takes the notebook, and he closes it.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":", "},
+        {"text":"and he closes it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“Not yet,” he says.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non ancora: not yet","pre":"“","post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"phrase":"non ancora: not yet","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "newLine": true,
+     "translation": "“When?”",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "“When…”",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"pre":"“","post":"…”"}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "He puts the notebook into her hands, and for a second he doesn’t let go.",
+     "tokens": [
+        {"text":"He puts","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"into her hands, and for a second he doesn’t let go","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "“Read it when you know enough.”",
+     "tokens": [
+        {"text":"Read it when you know enough","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "He says it in English, slowly, and there is nothing wrong with it at all.",
+     "tokens": [
+        {"text":"He says it in English, slowly, and there is nothing wrong with it at all","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "newLine": true,
+     "translation": "Then he takes his jacket and goes, and Tess sits there with the notebook.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"he takes his jacket and goes, and","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sits there","lang":"en","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "translation": "It’s like a letter.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "translation": "It’s a letter of nine words, and she can’t read it.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"nine","lang":"en","post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"leggere","lang":"it","lemma":"leggere","meaning":"to read","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Verbs in -ere",
+  "body": "Verbs in *-ere* take *-o* for “I”, *-i* for “you” and *-e* for “he” or “she”: *leggo, leggi, legge*. *Scrivere*, *vedere* and *prendere* work in the same way.",
+  "examples": [
+   {
+    "sentence": "p2s3",
+    "translation": "Luca takes the notebook and reads."
+   },
+   {
+    "sentence": "p4s1",
+    "translation": "“Do you always write in the evening?” he asks her."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What do Luca’s corrections turn into?",
+   "options": [
+    "Little drawings",
+    "Long lessons",
+    "A letter to Rosa"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What puzzles Tess about Piero’s story?",
+   "options": [
+    "The colour of the boat",
+    "Her grandmother always answered letters",
+    "Piero’s age"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Luca write in the notebook?",
+   "options": [
+    "A shopping list",
+    "A sentence that she can’t read yet",
+    "His phone number"
+   ],
+   "answer": 1
+  }
+ ],
+ "hook": "He writes one whole sentence and closes the cover. “Read it when you know enough.”",
+ "teaser": "Tomorrow: a day off, a small motorboat, and nobody else for miles."
+}

@@ -1,0 +1,45 @@
+it: Solo una barca
+en: Only a Boat
+new: prima; bambino; sogno; felice; diverso; stesso; mondo; scegliere; allora
+grammar: How things used to be
+body: For how things were, or what used to happen, Italian has a softer past: *ero* (I was), *era* (he, she or it was), *avevo* (I had), *volevo* (I wanted). It paints the background. It doesn't say when something began or ended.
+hook: She doesn't call him. She picks up the pen and starts a list.
+teaser: Tomorrow: the whole town in one small café, and Tess on a chair.
+---
+[È tardi, e tutto il paese dorme]<It's late, and the whole town is asleep>. In June, Tess looked at this page and understood one word. [Adesso legge piano, senza dizionario]<Now she reads slowly, without a dictionary>.
+
+§[Quando sei arrivata, la barca era solo una barca]<When you arrived, the boat was only a boat>.
+
+[Le stesse parole, e un altro mondo]<The same words, and another world>. [Tess legge ancora una volta]<Tess reads it one more time>. [Il suo cuore va forte%%Meant as "her heart is racing". "Batte forte" is safer.%%]<Her heart is going fast>. [Poi piange, e mentre piange, ride]<Then she cries, and while she cries, she laughs>.
+He wrote it in June. [Prima di quella notte sul mare]<Before that night on the sea>. [Prima della festa. Prima di tutto]<Before the festival. Before everything>.
+[Allora lui lo{lo:it} sapeva già]<So he already knew>, she thinks. [E io no]<And I didn't>.
+
+She thinks about the girl in June. [È venuta qui per un'estate, e per nessuno]<She came here for one summer, and for no one>.
+[Prima dell'estate Tess era diversa]<Before the summer Tess was different>. [Aveva un lavoro{lavoro:job} pronto, una vita pronta]<She had a job ready, a life ready>. [Non era triste. Ma non era felice, e non lo{lo:it} diceva a nessuno]<She wasn't sad. But she wasn't happy, and she didn't tell anyone>. [Voleva davvero quella vita? No]<Did she really want that life? No>.
+She picks up the pen. [Scrive sotto le parole di Luca]<She writes under Luca's words>.
+§[Da bambina avevo un sogno]<As a child I had a dream>. [Volevo capire tutte le parole del mondo]<I wanted to understand all the words in the world>.
+[Quella bambina aveva un quaderno]<That child had a notebook>, a red one, full of words from maps and cereal boxes. [Per lei una parola diversa era un mondo diverso]<For her a different word was a different world>. [Era una bambina felice]<She was a happy child>. [Poi qualcuno{someone} ha detto: un sogno non è un lavoro{lavoro:job}]<Then someone said: a dream isn't a job>. [E la bambina ha creduto a tutti, e ha chiuso il quaderno]<And the child believed everyone, and closed the notebook>.
+[Tess guarda il quaderno verde]<Tess looks at the green notebook>. [È lo stesso sogno. Il sogno era qui]<It's the same dream. The dream was here>. [Il mare è lo stesso, il cielo è lo stesso, ma lei è diversa]<The sea is the same, the sky is the same, but she is different>.
+"[Allora ero felice, e non lo{lo:it} sapevo]<I was happy then, and I didn't know it>," she says to the lamp. "[Adesso sono felice, e ho paura. Mi sono innamorata]<Now I'm happy, and I'm afraid. I've fallen in love>."
+
+"[Mi sono svegliata]<I woke up>," says [zia Rosa]<Aunt Rosa> from the stairs. "[C'era una voce]<There was a voice>." [Vede la carta, vede gli occhi di Tess]<She sees the paper, she sees Tess's eyes>, and she asks nothing.
+"[Zia, hanno già venduto il cantiere]<Aunt Rosa, have they already sold the boatyard>?"
+"[Alla festa hanno detto così]<At the festival that's what they said>. But the papers are for the thirty-first. [Prima, sono solo parole]<Before that, they're only words>. [Il paese vende, e il paese sceglie]<The town is selling, and the town chooses>."
+[Solo parole]<Only words>, thinks Tess. [Ma le parole sono il mio mondo]<But words are my world>.
+"[Allora il paese può scegliere un altro]<Then the town can choose someone else>," she says.
+"[Hai coraggio, cara]<You're brave, my dear>," says Rosa. She has to look out of the window for a moment. "[In ospedale, tua nonna parlava solo di quella barca]<In the hospital, your grandmother talked only about that boat>. [Allora]..." And she ties her dressing gown like a soldier. "[Allora io preparo il caffè]<I'll make the coffee>."
+
+[Tess può chiamare Luca, o può scrivere un'altra lettera]<Tess can call Luca, or she can write another letter>. [Ma non può scegliere per Luca]<But she can't choose for Luca>. [Può solo scegliere cosa fare lei]<She can only choose what she does herself>.
+[Ha una chiave, un quaderno e una settimana]<She has a key, a notebook and a week>. She turns the page and starts a list.
+"One. [Scrivere agli inglesi: ho sbagliato una parola]<Write to the English people: I got one word wrong>.
+Two. [Dire la verità a tutto il paese]<Tell the truth to the whole town>.
+Three. [Trovare i soldi]<Find the money>."
+She looks at number three for a while, and gives it two question marks.
+"[E Luca]<And Luca>?" says Rosa, who is reading over her shoulder.
+"[Prima il cantiere]<First the boatyard>," says Tess. But when Rosa turns round to the coffee, she writes one more, very small.
+"Four. [Un bacio]<A kiss>."
+[È solo un desiderio]<It's only a wish>. She crosses it out. Not very hard.
+---
+QI: Cosa dice Luca nel quaderno? | La barca è vecchia | *Prima di Tess, la barca era solo una barca | Vuole vendere la barca || What does Luca say in the notebook? | The boat is old | Before Tess, the boat was only a boat | He wants to sell the boat
+QI: Qual è il vecchio sogno di Tess? | *Capire tutte le parole del mondo | Comprare una barca | Tornare in Australia || What is Tess's old dream? | To understand all the words in the world | To buy a boat | To go back to Australia
+QI: Chi può scegliere cosa fare con il cantiere? | Davide | Zia Rosa | *Il paese || Who can choose what to do with the boatyard? | Davide | Aunt Rosa | The town

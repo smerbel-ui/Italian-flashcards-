@@ -1,5 +1,5 @@
 # base form | kind | meaning : form=meaning; form=meaning ...
-names: Tess, Rosa, Luca, Sofia, Piero, Davide, Elena, Porto Sereno, Puglia, Perth, Australia, Fremantle, Bari, Italy, Per Elena, Per Tess
+names: Tess, Rosa, Luca, Sofia, Piero, Davide, Elena, Porto Sereno, Puglia, Perth, Australia, Fremantle, Bari, Italy
 # --- 1
 ciao|greeting|hi, bye:
 sì|word|yes:
@@ -17,7 +17,7 @@ porto|noun|harbour:
 blu|adjective|blue:
 scusa|word|sorry: scusi=sorry
 grazie|word|thank you:
-e|word|and:
+e|word|and: ed=and
 # --- 3
 un|word|a, an: una=a; un'=a; uno=a
 buongiorno|greeting|good morning:
@@ -28,3 +28,383 @@ zucchero|noun|sugar:
 sale|noun|salt:
 buono|adjective|good: buona=good; buoni=good; buone=good; buon=good
 molto|word|very, a lot: molta=a lot of; molti=many; molte=many
+~ come stai = how are you?
+~ come sta = how is he? how is she?
+~ tutto bene = all good, everything's fine
+~ piano piano = little by little, nice and slowly
+# --- 4
+avere|verb|to have: ho=I have; hai=you have; ha=has; abbiamo=we have; avete=you have; hanno=have; aveva=had; avevo=I had; avevi=you had; avevano=had; avuto=had; avremo=we will have; avrà=will have; avrò=I will have; avrai=you will have
+anno|noun|year: anni=years
+fratello|noun|brother: fratelli=brothers
+sorella|noun|sister: sorelle=sisters
+amico|noun|friend: amica=friend; amici=friends; amiche=friends
+casa|noun|house, home: case=houses
+di|word|of, from: del=of the; della=of the; dello=of the; dell'=of the; dei=of the; delle=of the; degli=of the; d'=of
+bene|word|well:
+come|word|how, like: com'=how
+stare|verb|to be, to stay: sto=I am; stai=you are; sta=is; stiamo=we are; state=you are; stanno=are; stavo=I was; stavi=you were; stava=was; stavano=were
+# --- 5
+non|word|not:
+capire|verb|to understand: capisco=I understand; capisci=you understand; capisce=understands; capiamo=we understand; capiscono=understand; capito=understood
+io|word|I:
+tu|word|you: te=you
+parlare|verb|to speak: parlo=I speak; parli=you speak; parla=speaks; parliamo=we speak; parlate=you speak; parlano=speak; parlato=spoken; parlava=was speaking; parlavo=I was speaking; parlavano=were speaking; parlando=speaking; parlerò=I will speak
+italiano|noun|Italian: italiana=Italian; italiani=Italians
+inglese|noun|English: inglesi=English
+parola|noun|word: parole=words
+piano|word|slowly, softly:
+qui|word|here:
+# --- 6
+lavorare|verb|to work: lavoro=work; lavori=you work; lavora=works; lavoriamo=we work; lavorate=you work; lavorano=work; lavorato=worked; lavorava=was working; lavorando=working; lavorerò=I will work; lavoravo=I used to work
+guardare|verb|to look at: guardo=I look at; guardi=you look at; guarda=looks at; guardiamo=we look at; guardano=look at; guardato=looked at; guardava=was looking at; guardavo=I was looking at; guardando=looking at; guardavi=you were looking at; guardavano=were looking at
+trovare|verb|to find: trovo=I find; trovi=you find; trova=finds; troviamo=we find; trovano=find; trovato=found; troverò=I will find; troveremo=we will find; trovata=found
+giorno|noun|day: giorni=days
+mano|noun|hand: mani=hands
+vecchio|adjective|old: vecchia=old; vecchi=old; vecchie=old
+nome|noun|name: nomi=names
+nonna|noun|grandmother: nonno=grandfather; nonni=grandparents
+con|word|with:
+questo|word|this: questa=this; questi=these; queste=these; quest'=this
+# --- 7
+piccolo|adjective|small: piccola=small; piccoli=small; piccole=small
+grande|adjective|big: grandi=big; gran=big
+nuovo|adjective|new: nuova=new; nuovi=new; nuove=new
+giovane|adjective|young: giovani=young
+bianco|adjective|white: bianca=white; bianchi=white; bianche=white
+foto|noun|photo:
+donna|noun|woman: donne=women
+uomo|noun|man: uomini=men
+in|word|in: nel=in the; nella=in the; nello=in the; nell'=in the; nei=in the; nelle=in the; negli=in the
+forse|word|maybe:
+# --- 8
+mercato|noun|market:
+limone|noun|lemon: limoni=lemons
+fiore|noun|flower: fiori=flowers
+occhio|noun|eye: occhi=eyes
+verde|adjective|green: verdi=green
+sorriso|noun|smile: sorrisi=smiles
+comprare|verb|to buy: compro=I buy; compri=you buy; compra=buys; compriamo=we buy; comprate=buy; comprano=buy; comprato=bought; compreremo=we will buy; compreranno=will buy
+due|word|two:
+tutto|word|all, everything: tutta=all; tutti=everyone; tutte=all; tutt'=all
+a|word|to, at: al=to the; alla=to the; allo=to the; all'=to the; ai=to the; alle=to the; agli=to the; ad=to
+ci|word|there: c'=there
+~ ha paura = is afraid (he or she "has fear")
+~ ho paura = I'm afraid (I "have fear")
+~ hai paura = you're afraid (you "have fear")
+~ non c' è = isn't there
+~ non ancora = not yet
+~ fa una domanda = asks a question
+~ fa domande = asks questions
+~ una volta = once
+~ a casa = home, at home
+# --- 9
+chi|word|who:
+cosa|noun|what, thing: cose=things; cos'=what
+dove|word|where: dov'=where
+perché|word|why, because:
+quando|word|when: quand'=when
+domanda|noun|question: domande=questions
+sapere|verb|to know: so=I know; sai=you know; sa=knows; sappiamo=we know; sapete=you know; sanno=know; sapevo=I knew; sapevi=you knew; sapeva=knew; sapevano=knew; saputo=known
+lui|word|he, him:
+ma|word|but:
+vero|adjective|true, right?: vera=true; veri=real; vere=real
+# --- 10
+mio|word|my: mia=my; miei=my; mie=my
+tuo|word|your: tua=your; tuoi=your; tue=your
+suo|word|his, her: sua=his; suoi=his; sue=his
+famiglia|noun|family: famiglie=families
+domenica|noun|Sunday:
+mangiare|verb|to eat: mangio=I eat; mangi=you eat; mangia=eats; mangiamo=we eat; mangiate=eat; mangiano=eat; mangiato=eaten; mangiando=eating; mangiava=was eating
+pane|noun|bread:
+vino|noun|wine:
+madre|noun|mother:
+lei|word|she, her:
+poi|word|then:
+# --- 11
+noi|word|we, us:
+voi|word|you (more than one person):
+loro|word|they:
+insieme|word|together:
+storia|noun|story: storie=stories
+estate|noun|summer: estati=summers
+amore|noun|love:
+raccontare|verb|to tell (a story): racconto=I tell; racconti=you tell; racconta=tells; raccontiamo=we tell; raccontano=tell; raccontato=told; raccontava=was telling
+ricordare|verb|to remember: ricordo=I remember; ricordi=you remember; ricorda=remembers; ricordiamo=we remember; ricordate=you remember; ricordano=remember; ricordato=remembered
+per|word|for:
+che|word|that, who, which: ch'=that
+# --- 12
+leggere|verb|to read: leggo=I read; leggi=you read; legge=reads; leggiamo=we read; leggono=read; letto=read; letta=read; leggeva=was reading
+scrivere|verb|to write: scrivo=I write; scrivi=you write; scrive=writes; scriviamo=we write; scrivono=write; scritto=written; scriveva=was writing; scriverò=I will write; scritta=written
+vedere|verb|to see: vedo=I see; vedi=you see; vede=sees; vediamo=we see; vedete=you see; vedono=see; visto=seen; vista=seen; vedrò=I will see; vedremo=we will see; vedrai=you will see; vedeva=saw
+prendere|verb|to take: prendo=I take; prendi=you take; prende=takes; prendiamo=we take; prendono=take; preso=taken; presa=taken
+lettera|noun|letter: lettere=letters
+quaderno|noun|notebook:
+sera|noun|evening: sere=evenings
+sempre|word|always:
+ancora|word|still, again:
+vicino|word|near: vicina=near; vicini=close; vicine=close
+anche|word|also: anch'=also
+# --- 13
+andare|verb|to go: vado=I go; vai=you go; va=goes; andiamo=we go; andate=you go; vanno=go; andato=gone; andata=gone; andati=gone; andrò=I will go; andrai=you will go; andremo=we will go; andava=was going; andrà=will go
+fare|verb|to do, to make: faccio=I do; fai=you do; fa=does; facciamo=we do; fate=you do; fanno=do; fatto=done; farò=I will do; farai=you will do; farà=will do; faremo=we will do; faceva=was doing; facevo=I was doing; facendo=doing; fatta=made
+oggi|word|today:
+sole|noun|sun:
+vento|noun|wind:
+onda|noun|wave: onde=waves
+paura|noun|fear:
+lontano|word|far: lontana=far away; lontani=far away
+cielo|noun|sky:
+adesso|word|now:
+volta|noun|time (one time, two times): volte=times
+# --- small extras that are on no episode's list
+poco|word|little, not much: po'=little bit; pochi=few
+bar|noun|café, bar:
+# --- used once or twice before their own episode
+tempo|noun|time, weather:
+primo|adjective|first: primi=first; prime=first
+silenzio|noun|silence:
+venire|verb|to come: vengo=I come; vieni=you come; viene=comes; veniamo=we come; vengono=come; venuto=came; venuta=came; venuti=came; verrò=I will come; verrai=you will come; venivo=I used to come; venite=come
+telefono|noun|telephone:
+più|word|more:
+finire|verb|to finish: finisco=I finish; finisci=you finish; finisce=finishes; finiamo=we finish; finiscono=finish; finito=finished; finita=finished
+~ non fa niente = it doesn't matter
+~ va via = goes out, goes away
+~ mi piace = I like (it "is pleasing to me")
+~ mi piacciono = I like (they "are pleasing to me")
+~ ti piacciono = do you like (are they "pleasing to you")
+~ ti piace = do you like, you like
+~ mi piaci = I like you (you "are pleasing to me")
+~ mi piacevi = I liked you
+~ per strada = in the street
+~ in cucina = in the kitchen
+~ o questa o quella = either this one or that one
+# --- 14
+sentire|verb|to hear, to feel: sento=I hear; senti=you hear; sente=hears; sentiamo=we hear; sentite=hear; sentono=hear; sentito=heard; sentiva=heard
+dormire|verb|to sleep: dormo=I sleep; dormi=you sleep; dorme=sleeps; dormono=sleep; dormito=slept; dormiva=was sleeping
+aprire|verb|to open: apro=I open; apri=you open; apre=opens; aprono=open; aperto=opened; aperta=open; aperti=open
+notte|noun|night: notti=nights
+stella|noun|star: stelle=stars
+cuore|noun|heart: cuori=hearts
+voce|noun|voice: voci=voices
+niente|word|nothing:
+così|word|so, like this:
+# --- 15
+da|word|from, by: dal=from the; dalla=from the; dallo=from the; dall'=from the; dai=from the; dalle=from the; dagli=from the
+su|word|on: sul=on the; sulla=on the; sullo=on the; sull'=on the; sui=on the; sulle=on the; sugli=on the
+piazza|noun|square: piazze=squares
+strada|noun|street, road: strade=streets
+cena|noun|dinner: cene=dinners
+tavolo|noun|table: tavoli=tables
+porta|noun|door: porte=doors
+finestra|noun|window: finestre=windows
+dopo|word|after, later:
+invitare|verb|to invite: invito=I invite; inviti=you invite; invita=invites; invitato=invited; invitata=invited
+quello|word|that: quella=that; quel=that; quei=those; quegli=those; quelli=those; quelle=those; quell'=that
+# --- 16
+potere|verb|to be able to, can: posso=I can; puoi=you can; può=can; possiamo=we can; potete=you can; possono=can; potevo=I could; potevi=you could; poteva=could; potuto=been able to; potrei=I could; potresti=you could; potrebbe=could; potremmo=we could; potrà=will be able to
+volere|verb|to want: voglio=I want; vuoi=you want; vuole=wants; vogliamo=we want; volete=you want; vogliono=want; volevo=I wanted; volevi=you wanted; voleva=wanted; voluto=wanted; vorrei=I would like; vorresti=you would like; vorrebbe=would like; volevano=wanted
+dovere|verb|to have to, must: devo=I have to; devi=you have to; deve=has to; dobbiamo=we have to; dovete=you have to; devono=have to; dovevo=I had to; doveva=had to; dovuto=had to
+aiutare|verb|to help: aiuto=I help; aiuti=you help; aiuta=helps; aiutiamo=we help; aiutano=help; aiutato=helped; aiutava=was helping
+lavoro|noun|work, job:
+soldi|noun|money:
+problema|noun|problem: problemi=problems
+facile|adjective|easy: facili=easy
+domani|word|tomorrow:
+cantiere|noun|boatyard: cantieri=boatyards
+o|word|or:
+# --- 17
+piacere|verb|to be pleasing (mi piace): piace=is pleasing; piacciono=are pleasing; piaci=you are pleasing; piaceva=was pleasing; piaciuto=was pleasing
+mi|word|me, to me: me=me; m'=me
+ti|word|you, to you: t'=you
+pioggia|noun|rain:
+cucina|noun|kitchen:
+musica|noun|music:
+ballare|verb|to dance: ballo=I dance; balli=you dance; balla=dances; balliamo=we dance; ballano=dance; ballato=danced; ballando=dancing
+ridere|verb|to laugh: rido=I laugh; ridi=you laugh; ride=laughs; ridiamo=we laugh; ridono=laugh; riso=laughed; ridendo=laughing; rideva=was laughing
+luce|noun|light: luci=lights
+quasi|word|almost:
+# --- 18
+lo|word|him, it:
+ospedale|noun|hospital:
+medico|noun|doctor:
+chiamare|verb|to call: chiamo=I call; chiami=you call; chiama=calls; chiamano=call; chiamate=call; chiamato=called; chiamata=called; chiamerò=I will call
+malato|adjective|ill: malata=ill
+forte|adjective|strong: forti=strong
+portare|verb|to carry, to bring: porti=you bring; portano=bring; portato=brought; portata=brought; portiamo=we bring; porterò=I will bring; portava=was carrying
+vita|noun|life:
+cercare|verb|to look for: cerco=I look for; cerchi=you look for; cerca=looks for; cerchiamo=we look for; cercano=look for; cercato=looked for; cercando=looking for; cercava=was looking for; cercavo=I was looking for
+dentro|word|inside:
+altro|adjective|other: altra=other; altri=other; altre=other; altr'=other
+# --- more small extras
+giacca|noun|jacket:
+ristorante|noun|restaurant:
+arrivare|verb|to arrive: arriva=arrives; arrivi=you arrive; arrivo=I arrive; arrivano=arrive; arrivato=arrived; arrivata=arrived; arrivati=arrived
+sette|word|seven:
+ora|noun|hour, now: ore=hours
+solo|word|alone, only: sola=alone; soli=alone
+mettere|verb|to put: metto=I put; metti=you put; mette=puts; mettono=put; messo=put; messa=put; mettiamo=we put
+dire|verb|to say: dico=I say; dici=you say; dice=says; diciamo=we say; dite=you say; dicono=say; detto=said; detta=said; diceva=was saying; dirò=I will say; dimmi=tell me
+via|word|away:
+sotto|word|under:
+allegro|adjective|cheerful: allegra=cheerful
+padre|noun|father:
+tre|word|three:
+legno|noun|wood:
+riga|noun|line:
+dizionario|noun|dictionary:
+macchia|noun|stain:
+chiedere|verb|to ask: chiedo=I ask; chiedi=you ask; chiede=asks; chiesto=asked; chiederò=I will ask; chiedono=ask; chiedeva=was asking
+già|word|already:
+segno|noun|mark:
+momento|noun|moment: momenti=moments
+scarpa|noun|shoe: scarpe=shoes
+tra|word|between:
+senza|word|without:
+ritornare|verb|to come back: ritorna=comes back
+vostro|word|your (more than one person): vostra=your; vostri=your
+nessuno|word|no one: nessuna=no; nessun=no
+tazza|noun|cup:
+carta|noun|paper: carte=papers
+bere|verb|to drink: bevo=I drink; bevi=you drink; beve=drinks; bevono=drink; bevuto=drunk
+persona|noun|person: persone=people
+sedia|noun|chair: sedie=chairs
+letto|noun|bed: letti=beds
+semplice|adjective|simple:
+faccia|noun|face:
+triste|adjective|sad: tristi=sad
+frase|noun|sentence:
+chiudere|verb|to close: chiudo=I close; chiudi=you close; chiude=closes; chiudono=close; chiuso=closed; chiusa=closed; chiudeva=was closing
+pasta|noun|pasta:
+radio|noun|radio:
+canzone|noun|song: canzoni=songs
+male|word|badly:
+terra|noun|ground, land:
+menu|noun|menu:
+vetro|noun|glass:
+~ ho paura di = I'm afraid of
+~ da una settimana = for a week
+~ colpa tua = your fault
+~ colpa mia = my fault
+~ mi siedo = I sit down
+~ si siede = sits down
+~ si ferma = stops
+~ mi fermo = I stop
+~ si sveglia = wakes up
+~ mi sveglio = I wake up
+~ mi sono innamorato = I fell in love
+~ va bene = all right, that's fine
+# --- 19
+festa|noun|festival, party: feste=parties
+paese|noun|town: paesi=towns
+preparare|verb|to prepare: preparo=I prepare; prepara=prepares; preparano=prepare; preparando=preparing; preparato=prepared; prepariamo=we prepare
+vendere|verb|to sell: vendo=I sell; vende=sells; vendono=they are selling; venduto=sold; vendi=you sell; vendiamo=we sell
+pronto|adjective|ready: pronta=ready; pronti=ready
+settimana|noun|week: settimane=weeks
+contento|adjective|happy, pleased: contenta=happy; contenti=happy
+mentre|word|while:
+# --- 20
+ieri|word|yesterday:
+pensare|verb|to think: penso=I think; pensi=you think; pensa=thinks; pensiamo=we think; pensano=think; pensato=thought; pensava=was thinking; pensavo=I thought; pensando=thinking
+desiderio|noun|wish: desideri=wishes
+bacio|noun|kiss: baci=kisses
+mai|word|never, ever:
+sbagliare|verb|to make a mistake: sbaglio=I make mistakes; sbagli=you make mistakes; sbaglia=makes mistakes; sbagliato=made a mistake; sbagliata=wrong; sbagliano=make mistakes
+credere|verb|to believe: credete=believe; credo=I believe; credi=you believe; crede=believes; crediamo=we believe; creduto=believed; credevo=I believed; credono=believe
+davvero|word|really:
+verità|noun|truth:
+# --- 21
+tornare|verb|to return: torno=I'm coming back; torni=you come back; torna=comes back; tornato=came back; tornata=came back; tornati=came back; tornano=come back; tornerò=I will come back; tornerai=you will come back; tornerà=will come back; torniamo=we go back
+uscire|verb|to go out: esco=I go out; esci=you go out; esce=goes out; escono=go out; uscito=went out; uscita=went out; usciti=went out
+partire|verb|to leave: parto=I'm leaving; parti=you leave; parte=leaves; partono=leave; partito=left; partita=left; partirò=I will leave; partirai=you will leave; partiva=was leaving
+piangere|verb|to cry: piango=I cry; piangi=you cry; piange=cries; piangono=cry; pianto=cried; piangeva=was crying; piangendo=crying
+colpa|noun|fault:
+# --- 22
+chiave|noun|key: chiavi=keys
+rispondere|verb|to answer: rispondo=I answer; rispondi=you answer; risponde=answers; rispondono=answer; risposto=answered; risponderò=I will answer
+arrabbiato|adjective|angry: arrabbiata=angry; arrabbiati=angry
+# --- 23
+si|word|himself, herself:
+sedersi|verb|to sit down: siedo=sit down; siedi=sit down; siede=sits down; siedono=sit down; seduto=sat down; seduta=sat down; seduti=sitting; siediti=sit down
+fermarsi|verb|to stop: fermo=stop; fermi=stop; ferma=stops; fermano=stop; fermato=stopped; fermata=stopped
+innamorarsi|verb|to fall in love: innamoro=fall in love; innamori=fall in love; innamora=falls in love; innamorato=in love; innamorata=in love; innamorati=in love
+svegliarsi|verb|to wake up: sveglio=wake up; svegli=wake up; sveglia=wakes up; svegliano=wake up; svegliato=woke up; svegliata=woke up; svegliavo=used to wake up
+se|word|if:
+restare|verb|to stay: resto=I'll stay; resti=you stay; resta=stay; restiamo=we stay; restano=stay; restato=stayed; restata=stayed; resterò=I will stay; resterai=you will stay
+coraggio|noun|courage:
+caro|adjective|dear: cara=dear; cari=dear; care=dear
+tardi|word|late:
+bravo|adjective|good, clever: brava=good; bravi=good
+nostro|word|our: nostra=our; nostri=our; nostre=our
+# --- 24-30
+bambino|noun|child: bambina=child; bambini=children; bambine=children
+sogno|noun|dream: sogni=dreams
+felice|adjective|happy: felici=happy
+diverso|adjective|different: diversa=different; diversi=different; diverse=different
+stesso|adjective|same: stessa=same; stessi=same; stesse=same
+mondo|noun|world:
+scegliere|verb|to choose: scelgo=I choose; scegli=you choose; sceglie=chooses; scelto=chosen; sceglieva=was choosing; scelgono=choose
+allora|word|then, so:
+idea|noun|idea: idee=ideas
+ascoltare|verb|to listen: ascolto=I listen; ascolti=you listen; ascolta=listens; ascoltate=listen; ascoltano=listen; ascoltato=heard; ascoltava=was listening; ascoltavano=were listening
+provare|verb|to try: provo=I try; provi=you try; prova=tries; proviamo=we try; provato=tried; provano=try
+firmare|verb|to sign: firmo=I sign; firmi=you sign; firma=signs; firmano=sign; firmato=signed; firmiamo=we sign
+qualcuno|word|someone:
+ogni|word|every:
+abbastanza|word|enough:
+importante|adjective|important: importanti=important
+gente|noun|people:
+continuare|verb|to continue: continuo=I continue; continui=you continue; continua=continues; continuate=keep going; continuano=continue; continuato=continued; continuiamo=we continue
+meno|word|less:
+meglio|word|better:
+difficile|adjective|difficult: difficili=difficult
+lungo|adjective|long: lunga=long; lunghi=long; lunghe=long
+dolce|adjective|sweet, gentle: dolci=sweet
+giusto|adjective|right, fair: giusta=right; giusti=right; giuste=right
+perdonare|verb|to forgive: perdono=I forgive; perdoni=you forgive; perdona=forgives; perdonato=forgiven; perdonata=forgiven
+fiducia|noun|trust:
+decidere|verb|to decide: decido=I decide; decidi=you decide; decide=decides; deciso=decided; decideva=was deciding; deciderò=I will decide
+cambiare|verb|to change: cambio=I change; cambi=you change; cambia=changes; cambiato=changed; cambierò=I will change; cambierà=will change
+sperare|verb|to hope: spero=I hope; speri=you hope; spera=hopes; sperato=hoped; sperava=was hoping; speravo=I was hoping
+settembre|noun|September:
+biglietto|noun|ticket: biglietti=tickets
+presto|word|soon, early:
+città|noun|city:
+studiare|verb|to study: studio=I study; studi=you study; studia=studies; studierò=I will study; studierai=you will study; studiato=studied
+lasciare|verb|to leave, to let go: lascio=I leave; lasci=you leave; lascia=leaves; lasciate=let go; lasciano=let go; lasciato=left; lasciata=left
+libero|adjective|free: libera=free; liberi=free
+valigia|noun|suitcase: valigie=suitcases
+scuola|noun|school:
+gelato|noun|ice cream:
+dieci|word|ten:
+passo|noun|step: passi=steps
+pagina|noun|page: pagine=pages
+quale|word|which: quali=which
+ultimo|adjective|last: ultima=last; ultimi=last; ultime=last
+abbracciare|verb|to hug: abbraccio=I hug; abbracci=you hug; abbraccia=hugs; abbracciano=hug; abbracciato=hugged
+finalmente|word|finally, at last:
+promettere|verb|to promise: prometto=I promise; prometti=you promise; promette=promises; promesso=promised
+autobus|noun|bus:
+correre|verb|to run: corro=I run; corri=you run; corre=runs; corrono=run; corso=run; correva=was running; correndo=running
+salire|verb|to get on, to go up: salgo=I get on; sali=you get on; salito=got on; salita=got on; salgono=get on
+minuto|noun|minute: minuti=minutes
+mancare|verb|to be missing: manca=is missing; manchi=you are missing; mancano=are missing; mancherai=you will be missing; mancato=been missing
+subito|word|right away:
+verso|word|towards:
+scendere|verb|to get off, to go down: scendo=I get off; scendi=you get off; scende=gets off; sceso=got off; scesa=got off; scendono=get off
+amare|verb|to love: amo=I love; ami=you love; ama=loves; amano=love; amato=loved; amava=loved
+baciare|verb|to kiss: bacia=kisses; baciano=kiss; baciato=kissed
+vestito|noun|dress: vestiti=clothes
+cominciare|verb|to begin: comincio=I begin; cominci=you begin; comincia=begins; cominciamo=we begin; cominceremo=we will begin; cominciato=begun; cominciava=was beginning
+sorpresa|noun|surprise: sorprese=surprises
+perfetto|adjective|perfect: perfetta=perfect
+prima|word|before:
+fine|noun|end:
+~ prima di = before
+~ mi manchi = I miss you
+~ mi manca = I miss her
+~ ti manca = you miss her
+~ ti amo = I love you
+~ si abbracciano = hug each other
+~ si baciano = kiss
+~ vai via = go away
+~ non più = not any more

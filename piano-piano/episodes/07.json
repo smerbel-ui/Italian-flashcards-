@@ -1,0 +1,910 @@
+{
+ "schemaVersion": 1,
+ "episode": 7,
+ "title": {
+  "it": "Una foto",
+  "en": "A Photograph"
+ },
+ "newWords": [
+  {
+   "lemma": "piccolo",
+   "pos": "adjective",
+   "meaning": "small"
+  },
+  {
+   "lemma": "grande",
+   "pos": "adjective",
+   "meaning": "big"
+  },
+  {
+   "lemma": "nuovo",
+   "pos": "adjective",
+   "meaning": "new"
+  },
+  {
+   "lemma": "giovane",
+   "pos": "adjective",
+   "meaning": "young"
+  },
+  {
+   "lemma": "bianco",
+   "pos": "adjective",
+   "meaning": "white"
+  },
+  {
+   "lemma": "foto",
+   "pos": "noun",
+   "meaning": "photo"
+  },
+  {
+   "lemma": "donna",
+   "pos": "noun",
+   "meaning": "woman"
+  },
+  {
+   "lemma": "uomo",
+   "pos": "noun",
+   "meaning": "man"
+  },
+  {
+   "lemma": "in",
+   "pos": "word",
+   "meaning": "in"
+  },
+  {
+   "lemma": "forse",
+   "pos": "word",
+   "meaning": "maybe"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "“Aunt Rosa,” says Tess that evening, as if it doesn’t matter at all, “the boat has a name.”\nRosa is drying cups. “Yes? A lot of boats have a name.”\n“The name is Elena.”\nThe cup hits the floor. It breaks into one big piece and about a hundred small ones.\n“Sorry,” says Rosa. “My hands are wet. Elena. It’s a name… it’s a very common name, Tess.”\n“Like Grandma.”\n“Yes. Like Grandma.” Rosa is on her knees now, with a brush, and Tess can’t see her face. “Maybe… maybe somebody just liked it.”\n“Maybe,” says Tess.\nRosa sweeps the same clean tile three times. For a woman who talks to her coffee machine, she is suddenly very quiet.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "“Aunt Rosa,” says Tess that evening, as if it doesn’t matter at all, “the boat has a name.”",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"that evening, as if it doesn’t matter at all","lang":"en","post":", "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "newLine": true,
+     "translation": "Rosa is drying cups.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"is drying cups","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "“Yes?",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "A lot of boats have a name.”",
+     "tokens": [
+        {"text":"Molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"barche","lang":"it","lemma":"barca","meaning":"boats","new":false,"post":" "},
+        {"text":"hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“The name is Elena.”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "The cup hits the floor.",
+     "tokens": [
+        {"text":"The cup hits the floor","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "It breaks into one big piece and about a hundred small ones.",
+     "tokens": [
+        {"text":"It breaks into one","lang":"en","post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":true,"post":" "},
+        {"text":"piece and about a hundred","lang":"en","post":" "},
+        {"text":"piccoli","lang":"it","lemma":"piccolo","meaning":"small","new":true,"post":" "},
+        {"text":"ones","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "newLine": true,
+     "translation": "“Sorry,” says Rosa.",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "“My hands are wet.",
+     "tokens": [
+        {"text":"My","lang":"en","pre":"“","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"are wet","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "Elena.",
+     "tokens": [
+        {"text":"Elena","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "It’s a name… it’s a very common name, Tess.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"… "},
+        {"text":"it’s a very common name","lang":"en","post":", "},
+        {"text":"Tess","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "newLine": true,
+     "translation": "“Like Grandma.”",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s14",
+     "translation": "Like Grandma.”",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s15",
+     "translation": "Rosa is on her knees now, with a brush, and Tess can’t see her face.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"is on her knees now, with a brush, and","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"can’t see her face","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s16",
+     "translation": "“Maybe… maybe somebody just liked it.”",
+     "tokens": [
+        {"text":"Forse","lang":"it","lemma":"forse","meaning":"maybe","new":true,"pre":"“","post":"… "},
+        {"text":"forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"post":" "},
+        {"text":"somebody just liked it","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s17",
+     "newLine": true,
+     "translation": "“Maybe,” says Tess.",
+     "tokens": [
+        {"text":"Forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s18",
+     "newLine": true,
+     "translation": "Rosa sweeps the same clean tile three times.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"sweeps the same clean tile three times","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s19",
+     "translation": "For a woman who talks to her coffee machine, she is suddenly very quiet.",
+     "tokens": [
+        {"text":"For","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":true,"post":" "},
+        {"text":"who talks to her coffee machine, she is suddenly very quiet","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "Aunt Rosa’s house is small and white, and it sits on top of the café like a hat. Tess’s room has a small window, a bed, and a big cupboard that doesn’t close.\nAt midnight she is still awake. She lies there and thinks about the name. Then she gets up, very quietly, and opens the cupboard.\nThere are blankets, and a radio, and one red shoe. At the back Tess finds a box. And in the box there are hundreds of photo.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "Aunt Rosa’s house is small and white, and it sits on top of the café like a hat.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"bianca","lang":"it","lemma":"bianco","meaning":"white","new":true,"post":", "},
+        {"text":"and it sits on top of the café like a hat","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Tess’s room has a small window, a bed, and a big cupboard that doesn’t close.",
+     "tokens": [
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"room has","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"window, a bed, and","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":" "},
+        {"text":"cupboard that doesn’t close","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "At midnight she is still awake.",
+     "tokens": [
+        {"text":"At midnight she is still awake","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "She lies there and thinks about the name.",
+     "tokens": [
+        {"text":"She lies there and thinks about","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "Then she gets up, very quietly, and opens the cupboard.",
+     "tokens": [
+        {"text":"Then she gets up","lang":"en","post":", "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":", "},
+        {"text":"and opens the cupboard","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "There are blankets, and a radio, and one red shoe.",
+     "tokens": [
+        {"text":"There are blankets, and a radio, and one red shoe","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "At the back Tess finds a box.",
+     "tokens": [
+        {"text":"At the back","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"trova","lang":"it","lemma":"trovare","meaning":"finds","new":false,"post":" "},
+        {"text":"a box","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "And in the box there are hundreds of photo.",
+     "tokens": [
+        {"text":"And","lang":"en","post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":true,"post":" "},
+        {"text":"the box there are hundreds of","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":true,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "She sits on the floor with a torch and looks.\nA photo of Aunt Rosa, young, with very big glasses. Aunt Rosa’s sister, who is Tess’s mother, on a beach, young and cross. A man with a boat. A woman with a croissant, for some reason. A man and a woman on a white scooter, both of them shouting.\nThe photo at the top are new. Then they are not so new. Then they are old, and the colours have gone soft. Little by little, Tess goes back through the years.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "She sits on the floor with a torch and looks.",
+     "tokens": [
+        {"text":"She sits on the floor with a torch","lang":"en","post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "A photo of Aunt Rosa, young, with very big glasses.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":true,"post":", "},
+        {"text":"with very","lang":"en","post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":" "},
+        {"text":"glasses","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "Aunt Rosa’s sister, who is Tess’s mother, on a beach, young and cross.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"who is","lang":"en","post":" "},
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"mother, on a beach","lang":"en","post":", "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":" "},
+        {"text":"and cross","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "A man with a boat.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":true,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "A woman with a croissant, for some reason.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":", "},
+        {"text":"for some reason","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "A man and a woman on a white scooter, both of them shouting.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"on a","lang":"en","post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"scooter, both of them shouting","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "The photo at the top are new.",
+     "tokens": [
+        {"text":"The","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"at the top are","lang":"en","post":" "},
+        {"text":"nuove","lang":"it","lemma":"nuovo","meaning":"new","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "Then they are not so new.",
+     "tokens": [
+        {"text":"Then they are not so","lang":"en","post":" "},
+        {"text":"nuove","lang":"it","lemma":"nuovo","meaning":"new","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "Then they are old, and the colours have gone soft.",
+     "tokens": [
+        {"text":"Then they are","lang":"en","post":" "},
+        {"text":"vecchie","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":", "},
+        {"text":"and the colours have gone soft","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "Little by little, Tess goes back through the years.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":", "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"goes back through the","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "The last one is a very small photo with a white edge. She holds it under the light.\nThe harbour is small and out of focus, but she knows that wall. She knows that church. It’s Porto Sereno.\nThe woman in the photo is young. She has a white dress, and the wind has blown her hair across her face, and she is laughing so hard that she has blurred.\nTess has never seen her grandmother laugh like that. Grandma smiled politely, like somebody waiting for a bus.\nBut it’s Grandma. It’s her nose. It is also, unfortunately, Tess’s nose.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "The last one is a very small photo with a white edge.",
+     "tokens": [
+        {"text":"The last one is","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"with a","lang":"en","post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"edge","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "She holds it under the light.",
+     "tokens": [
+        {"text":"She holds it under the light","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "The harbour is small and out of focus, but she knows that wall.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"and out of focus, but she knows that wall","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "She knows that church.",
+     "tokens": [
+        {"text":"She knows that church","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "It’s Porto Sereno.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"Porto Sereno","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "The woman in the photo is young.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"nella","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "She has a white dress, and the wind has blown her hair across her face, and she is laughing so hard that she has blurred.",
+     "tokens": [
+        {"text":"She has a","lang":"en","post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"dress, and the wind has blown her hair across her face, and she is laughing so hard that she has blurred","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "Tess has never seen her grandmother laugh like that.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has never seen her","lang":"en","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"laugh like that","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "Grandma smiled politely, like somebody waiting for a bus.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"smiled politely, like somebody waiting for a bus","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "But it’s Grandma.",
+     "tokens": [
+        {"text":"But","lang":"en","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "It’s her nose.",
+     "tokens": [
+        {"text":"It’s her nose","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "It is also, unfortunately, Tess’s nose.",
+     "tokens": [
+        {"text":"It is also, unfortunately","lang":"en","post":", "},
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"nose","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Behind her there is a boat, up on wooden legs. It isn’t an old boat. In this photo the boat is new. Tess can’t see the colour, and she can’t read the name, but she doesn’t need to. She has had her hands on that wood every day for a week.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Behind her there is a boat, up on wooden legs.",
+     "tokens": [
+        {"text":"Behind her there is","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"up on wooden legs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "It isn’t an old boat.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "In this photo the boat is new.",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"nuova","lang":"it","lemma":"nuovo","meaning":"new","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "Tess can’t see the colour, and she can’t read the name, but she doesn’t need to.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"can’t see the colour, and she can’t read","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":", "},
+        {"text":"but she doesn’t need to","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "She has had her hands on that wood every day for a week.",
+     "tokens": [
+        {"text":"She has had her","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"on that wood every","lang":"en","post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"for a week","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "And beside her grandmother there is a man.\nHe’s young, maybe very young. He’s a boy, really. He has big hands, and his sleeves are rolled up, and there is paint on his arms. He isn’t looking at the camera. He’s looking at the woman. He looks at her as if the photographer, and the harbour, and the whole sea behind them have not been invited.\nTess turns over the photo. Someone has written on the back in blue: Elena, Porto Sereno, 1965.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "And beside her grandmother there is a man.",
+     "tokens": [
+        {"text":"And beside her","lang":"en","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"there is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "newLine": true,
+     "translation": "He’s young, maybe very young.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"he is","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":", "},
+        {"text":"forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "He’s a boy, really.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":", "},
+        {"text":"really","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "He has big hands, and his sleeves are rolled up, and there is paint on his arms.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":", "},
+        {"text":"and his sleeves are rolled up, and there is paint on his arms","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "He isn’t looking at the camera.",
+     "tokens": [
+        {"text":"He isn’t looking at the camera","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "He’s looking at the woman.",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "He looks at her as if the photographer, and the harbour, and the whole sea behind them have not been invited.",
+     "tokens": [
+        {"text":"He looks at her as if the photographer, and the","lang":"en","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"and the whole","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"behind them have not been invited","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "Tess turns over the photo.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"turns over the","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "Someone has written on the back in blue: Elena, Porto Sereno, 1965.",
+     "tokens": [
+        {"text":"Someone has written on the back","lang":"en","post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":": "},
+        {"text":"Elena","lang":"name","post":", "},
+        {"text":"Porto Sereno","lang":"name","post":", "},
+        {"text":"1965","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "Tess has seen a thousand photo of her grandfather. He was a small man, and round, and kind, and he had no hair at twenty-two.\nShe looks again at the boy with the big hands.\n“You’re not Grandpa,” she whispers. “Are you a friend? A good friend, maybe?”\nThe boy in the photo goes on looking at Elena. A young man, a young woman, a new boat. It’s 1965, and something is about to happen, and nobody in this family has ever said one word about it.",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "Tess has seen a thousand photo of her grandfather.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has seen a thousand","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"of her grandfather","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "He was a small man, and round, and kind, and he had no hair at twenty-two.",
+     "tokens": [
+        {"text":"He was","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"and round, and kind, and he had no hair at twenty-two","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "newLine": true,
+     "translation": "She looks again at the boy with the big hands.",
+     "tokens": [
+        {"text":"She looks again at","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "newLine": true,
+     "translation": "“You’re not Grandpa,” she whispers.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":",” "},
+        {"text":"she whispers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "“Are you a friend?",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"amico","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "translation": "A good friend, maybe?”",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"buon","lang":"it","lemma":"buono","meaning":"good","new":false,"post":" "},
+        {"text":"amico","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":", "},
+        {"text":"forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "newLine": true,
+     "translation": "The boy in the photo goes on looking at Elena.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"nella","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"goes on looking at","lang":"en","post":" "},
+        {"text":"Elena","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "translation": "A young man, a young woman, a new boat.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":", "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":", "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"nuova","lang":"it","lemma":"nuovo","meaning":"new","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "translation": "It’s 1965, and something is about to happen, and nobody in this family has ever said one word about it.",
+     "tokens": [
+        {"text":"It’s 1965, and something is about to happen, and nobody","lang":"en","post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"this family has ever said one","lang":"en","post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"about it","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Adjectives that match",
+  "body": "An adjective changes to match its noun. With a masculine noun it’s *piccolo*, with a feminine noun it’s *piccola*: *il porto è piccolo*, *la casa è piccola*. Adjectives in *-e*, like *grande* and *giovane*, are the same for both.",
+  "examples": [
+   {
+    "sentence": "p2s1",
+    "translation": "Aunt Rosa’s house is small and white, and it sits on top of the café like a hat."
+   },
+   {
+    "sentence": "p4s3",
+    "translation": "The harbour is small and out of focus, but she knows that wall."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "How does Rosa react to the name on the boat?",
+   "options": [
+    "She laughs",
+    "She drops a cup",
+    "She calls Luca"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Where does Tess find the photo?",
+   "options": [
+    "In a box in the cupboard",
+    "In the boat",
+    "Behind the coffee machine"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What is strange about the photo?",
+   "options": [
+    "The boat is missing",
+    "Her grandmother looks sad",
+    "The man isn’t Tess’s grandfather"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "The man beside her grandmother isn’t her grandfather.",
+ "teaser": "Tomorrow: market day, too many lemons, and a stranger in a white shirt."
+}

@@ -1,0 +1,50 @@
+it: Un'estate
+en: One Summer
+new: noi; voi; loro; insieme; storia; estate; amore; raccontare; ricordare; per; che
+grammar: We, you and they
+body: With *noi*, *-are* verbs end in *-iamo*: *lavoriamo*. With *voi*, which is "you" for more than one person, they end in *-ate*: *lavorate*. With *loro* they end in *-ano*: *lavorano*. Listen for the ending and you'll know who it is.
+hook: "I asked her to stay. She never answered."
+teaser: Tomorrow: a green notebook, and a sentence that Tess isn't allowed to read.
+---
+"[No, nonno]<No, Grandpa>," says Luca gently. "[Lei non è Elena. Lei è Tess]<She isn't Elena. She's Tess>."
+The old man sits down. [Guarda Tess per molto tempo{time}]<He looks at Tess for a long time>. [I suoi occhi sono blu, come la barca]<His eyes are blue, like the boat>.
+"[Elena è mia nonna]<Elena is my grandmother>," says Tess. She has to stop. "She died two [anni] ago."
+"[Due anni]<Two years>," says Luca. Now he is looking at [suo nonno]<his grandfather>. "Two [anni] ago you came to me and said, please, fix [la barca]<the boat>."
+[Piero non parla]<Piero doesn't speak>. He doesn't need to.
+
+"[Voi ragazzi non sapete questa storia]<You kids don't know this story>," he says in the end. "[È una storia vecchia]<It's an old story>."
+"[Racconta, nonno]<Tell us, Grandpa>," says Sofia, and she fills his glass. "[Noi]... we have all afternoon."
+So [piano piano]<little by little> he tells it, and Sofia puts it into [inglese], properly this time.
+
+"[È l'estate]<It's the summer> of 1965. [Io sono giovane]<I'm young>. I have no money. [Ho due mani]<I have two hands>. [E poi c'è una ragazza che compra il pane e un fiore]<And then there's a girl who's buying bread and a flower>. [È Elena]<It's Elena>." He looks into his [vino]. "[Lei guarda il mare. Io guardo lei]<She looks at the sea. I look at her>. [Per tutta l'estate noi siamo sempre{always} insieme]<All summer long we're always together>. [Parliamo, parliamo]<We talk and talk>."
+"About what?" asks Tess.
+"[Non ricordo]<I don't remember>. [Ricordo il suo sorriso]<I remember her smile>." He laughs a little. "[Io so che è amore]<I know that it's love>. [Mia madre non sa]<My mother doesn't know>. She thinks that it's only the weather."
+"§[Loro ricordano tutto]<They remember everything>," Sofia whispers to Tess. "Old people. But not where they put their glasses."
+
+[Tess guarda le mani di Piero]<Tess looks at Piero's hands>. [Loro]<They>, at least, are not old.
+"[Ma la famiglia di Elena]<But Elena's family> has tickets for a ship. In September [loro vanno{go}]<they are going> to Australia, all of them. [Elena sa. Io so]<Elena knows. I know>. [Ma noi non parliamo di questo]<But we don't talk about this>."
+"[Capisco]," says Tess.
+He turns his glass round. "[L'amore ha paura]<Love is afraid>. So I don't speak. I make her something. I can't buy a ring, so I make [una barca]<a boat>. [Una barca nuova, bella, per lei]<A new, beautiful boat, for her>. [Lavoro per amore]<I work for love>. I paint it [blu]. And here, at the front, [il suo nome]<her name>."
+His finger writes it on the tablecloth.
+
+"There was a photograph," says Piero. "[Ricordo la foto]<I remember the photo>."
+Tess looks at Luca. For a long moment Luca looks at [suo nonno]<his grandfather>. Then he nods.
+She puts it on the table, next to [il pane]<the bread>.
+Piero doesn't touch it. [Nella foto loro sono ancora{still} insieme]<In the photo they're still together>.
+"[Siamo noi]<It's us>," he says. "[Noi due, insieme]<The two of us, together>. [Che giovani]<How young>."
+Nobody [racconta] any more stories for a while. Then the old man lifts his head, and looks at Tess, and at Luca, and at the very small space between their chairs.
+"[Voi siete giovani]<You are young>," he says. "[E voi due]<And you two>? [Voi lavorate insieme, vero]<You work together, right>?"
+"§[Noi lavoriamo insieme]<We work together>," says Tess. "Only [per]<for> the paint."
+"[Per]<For> the paint," says Piero politely.
+
+Sofia makes [il caffè]<the coffee>, with sugar that everybody has checked.
+"[Ma la storia non finisce{finish} qui]<But the story doesn't finish here>," says Tess. "[Racconta]<Tell me>, [per_favore]. [L'estate]<The summer> ended. [Tutte le estati finiscono{finish}]<All summers end>. Did you ask her to stay?"
+The old man takes [la foto]<the photo>. He holds it close to his eyes, [e poi]<and then> he puts it down again, with Elena against the tablecloth.
+"I wrote to her," he says. "I put it all on paper. [Tutto il mio amore]<All my love>. I asked her to stay."
+"[E lei]<And her>?"
+"She never answered. [Forse]..." He stops.
+He says it to the [pane]. He doesn't say it to Tess. And Tess, who is good with words, and with the holes between them, thinks: [in questa storia c'è una cosa che lui non racconta]<in this story there is one thing that he isn't telling>.
+---
+Q: What did Piero make for Elena? | A ring | *A boat | A table
+Q: Why did Elena leave? | *Her family was moving to Australia | She was angry | She found a job in Bari
+Q: What does Tess suspect at the end? | That Piero has forgotten | That Elena is alive | *That Piero is leaving something out

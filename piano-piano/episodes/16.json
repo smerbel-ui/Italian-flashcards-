@@ -1,0 +1,939 @@
+{
+ "schemaVersion": 1,
+ "episode": 16,
+ "title": {
+  "it": "Una parola",
+  "en": "One Word"
+ },
+ "newWords": [
+  {
+   "lemma": "potere",
+   "pos": "verb",
+   "meaning": "to be able to, can"
+  },
+  {
+   "lemma": "volere",
+   "pos": "verb",
+   "meaning": "to want"
+  },
+  {
+   "lemma": "dovere",
+   "pos": "verb",
+   "meaning": "to have to, must"
+  },
+  {
+   "lemma": "aiutare",
+   "pos": "verb",
+   "meaning": "to help"
+  },
+  {
+   "lemma": "lavoro",
+   "pos": "noun",
+   "meaning": "work, job"
+  },
+  {
+   "lemma": "soldi",
+   "pos": "noun",
+   "meaning": "money"
+  },
+  {
+   "lemma": "problema",
+   "pos": "noun",
+   "meaning": "problem"
+  },
+  {
+   "lemma": "facile",
+   "pos": "adjective",
+   "meaning": "easy"
+  },
+  {
+   "lemma": "domani",
+   "pos": "word",
+   "meaning": "tomorrow"
+  },
+  {
+   "lemma": "cantiere",
+   "pos": "noun",
+   "meaning": "boatyard"
+  },
+  {
+   "lemma": "o",
+   "pos": "word",
+   "meaning": "or"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "“Luca, I want to talk to you,” says Tess at the boatyard.\n“Today I can’t,” says Luca. “I have to work.”\n“And tomorrow?”\n“Tomorrow I have to work.”\n“And Sunday?”\nHe thinks about it. “On Sundays I eat with my family.”\nHe is sanding a place that is already as smooth as glass.\n“It was only a dinner, Luca.”\n“You can eat with whoever you want,” he says. “It’s not a problem.”\nHe says it the way other people say *the ship is sinking*.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "“Luca, I want to talk to you,” says Tess at the boatyard.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":", "},
+        {"text":"voglio","lang":"it","lemma":"volere","meaning":"I want","new":true,"post":" "},
+        {"text":"parlare","lang":"it","lemma":"parlare","meaning":"to speak","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"at the boatyard","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "newLine": true,
+     "translation": "“Today I can’t,” says Luca.",
+     "tokens": [
+        {"text":"Oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"posso","lang":"it","lemma":"potere","meaning":"I can","new":true,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "“I have to work.”",
+     "tokens": [
+        {"text":"Devo","lang":"it","lemma":"dovere","meaning":"I have to","new":true,"pre":"“","post":" "},
+        {"text":"lavorare","lang":"it","lemma":"lavorare","meaning":"to work","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“And tomorrow?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":true,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“Tomorrow I have to work.”",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"pre":"“","post":" "},
+        {"text":"devo","lang":"it","lemma":"dovere","meaning":"I have to","new":false,"post":" "},
+        {"text":"lavorare","lang":"it","lemma":"lavorare","meaning":"to work","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "“And Sunday?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "He thinks about it.",
+     "tokens": [
+        {"text":"He thinks about it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "“On Sundays I eat with my family.”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"mangio","lang":"it","lemma":"mangiare","meaning":"I eat","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "He is sanding a place that is already as smooth as glass.",
+     "tokens": [
+        {"text":"He is sanding a place that is already as smooth as glass","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "newLine": true,
+     "translation": "“It was only a dinner, Luca.”",
+     "tokens": [
+        {"text":"It was only","lang":"en","pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":", "},
+        {"text":"Luca","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "newLine": true,
+     "translation": "“You can eat with whoever you want,” he says.",
+     "tokens": [
+        {"text":"Puoi","lang":"it","lemma":"potere","meaning":"you can","new":false,"pre":"“","post":" "},
+        {"text":"mangiare","lang":"it","lemma":"mangiare","meaning":"to eat","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"vuoi","lang":"it","lemma":"volere","meaning":"you want","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "translation": "“It’s not a problem.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"problema","lang":"it","lemma":"problema","meaning":"problem","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "newLine": true,
+     "translation": "He says it the way other people say *the ship is sinking*.",
+     "tokens": [
+        {"text":"He says it the way other people say *the ship is sinking","lang":"en","post":"*."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "So Tess is ready for an easier conversation, and with Davide it’s easy. He’s at the big table with a letter, and he looks tragic.\n“Can I help?” she asks.\n“Yes! You can help my family,” says Davide. “My mother and father have some English friends, and this is the letter. My English is good for jokes, but not for business. It’s a job for you. And there’s money.”\n“I don’t want money. I want to help. I like helping.”\n“You must take the money, or for me it’s a problem. It’s a real job.”\nA job. Nobody has ever called it that before.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "So Tess is ready for an easier conversation, and with Davide it’s easy.",
+     "tokens": [
+        {"text":"So","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is ready for an easier conversation","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"facile","lang":"it","lemma":"facile","meaning":"easy","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "He’s at the big table with a letter, and he looks tragic.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":", "},
+        {"text":"and he looks tragic","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Can I help?” she asks.",
+     "tokens": [
+        {"text":"Posso","lang":"it","lemma":"potere","meaning":"I can","new":false,"pre":"“","post":" "},
+        {"text":"aiutare","lang":"it","lemma":"aiutare","meaning":"to help","new":true,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“Yes!",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "You can help my family,” says Davide.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"puoi","lang":"it","lemma":"potere","meaning":"you can","new":false,"post":" "},
+        {"text":"aiutare","lang":"it","lemma":"aiutare","meaning":"to help","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Davide","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "“My mother and father have some English friends, and this is the letter.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"pre":"“","post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"padre","lang":"it","lemma":"padre","meaning":"father","new":false,"extra":true,"post":" "},
+        {"text":"hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"amici","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":" "},
+        {"text":"inglesi","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "My English is good for jokes, but not for business.",
+     "tokens": [
+        {"text":"My English is good for jokes, but not for business","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "It’s a job for you.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"job","new":true,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "And there’s money.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "“I don’t want money.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"voglio","lang":"it","lemma":"volere","meaning":"I want","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "I want to help.",
+     "tokens": [
+        {"text":"Voglio","lang":"it","lemma":"volere","meaning":"I want","new":false,"post":" "},
+        {"text":"aiutare","lang":"it","lemma":"aiutare","meaning":"to help","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "I like helping.”",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"to me","new":false,"extra":true,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"extra":true,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"aiutare","lang":"it","lemma":"aiutare","meaning":"to help","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "newLine": true,
+     "translation": "“You must take the money, or for me it’s a problem.",
+     "tokens": [
+        {"text":"Devi","lang":"it","lemma":"dovere","meaning":"you have to","new":false,"pre":"“","post":" "},
+        {"text":"prendere","lang":"it","lemma":"prendere","meaning":"to take","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":", "},
+        {"text":"o","lang":"it","lemma":"o","meaning":"or","new":true,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"extra":true,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"problema","lang":"it","lemma":"problema","meaning":"problem","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "It’s a real job.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"job","new":false,"post":" "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "A job.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"job","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "Nobody has ever called it that before.",
+     "tokens": [
+        {"text":"Nobody has ever called it that before","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "In the evening Tess works in the kitchen, with the green notebook. She reads, she writes, she reads again.\nIt isn’t easy. One Italian word can be two English words, or nothing. *Old*, she writes. She looks at it. *Old, or ancient, or historic*? This one or that one. You have to hold each word up to the light. And when you find the one that fits, there is a small click that only you can hear.\nAfter two hours Tess hears a voice, humming. It is hers.\n“Are you still together, you and that letter?” says Aunt Rosa. “You have to sleep.”\n“Tomorrow I’ll sleep. Aunt Rosa, I like this work.”\n“For the money?”\n“No, not for the money. I think I’m good at it.”\nAunt Rosa looks at her, she looks at the notebook, and she kisses the top of her head.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "In the evening Tess works in the kitchen, with the green notebook.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"lavora","lang":"it","lemma":"lavorare","meaning":"works","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"phrase":"in cucina: in the kitchen","post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"extra":true,"phrase":"in cucina: in the kitchen","post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"verde","lang":"it","lemma":"verde","meaning":"green","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "She reads, she writes, she reads again.",
+     "tokens": [
+        {"text":"Legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":", "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":", "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "It isn’t easy.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"facile","lang":"it","lemma":"facile","meaning":"easy","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "One Italian word can be two English words, or nothing. *Old*, she writes.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"italiana","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"essere","lang":"it","lemma":"essere","meaning":"to be","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"inglesi","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":", "},
+        {"text":"o","lang":"it","lemma":"o","meaning":"or","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":". "},
+        {"text":"Old*, she writes","lang":"en","pre":"*","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "She looks at it. *Old, or ancient, or historic*?",
+     "tokens": [
+        {"text":"She looks at it. *Old, or ancient, or historic","lang":"en","post":"*?"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "This one or that one.",
+     "tokens": [
+        {"text":"O","lang":"it","lemma":"o","meaning":"or","new":false,"phrase":"o questa o quella: either this one or that one","post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"phrase":"o questa o quella: either this one or that one","post":" "},
+        {"text":"o","lang":"it","lemma":"o","meaning":"or","new":false,"phrase":"o questa o quella: either this one or that one","post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"phrase":"o questa o quella: either this one or that one","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "You have to hold each word up to the light.",
+     "tokens": [
+        {"text":"You have to hold each word up to the light","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "And when you find the one that fits, there is a small click that only you can hear.",
+     "tokens": [
+        {"text":"And when you find the one that fits, there is a small click that only you can hear","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "After two hours Tess hears a voice, humming.",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"ore","lang":"it","lemma":"ora","meaning":"hours","new":false,"extra":true,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":", "},
+        {"text":"humming","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "It is hers.",
+     "tokens": [
+        {"text":"It is hers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "newLine": true,
+     "translation": "“Are you still together, you and that letter?” says Aunt Rosa.",
+     "tokens": [
+        {"text":"Siete","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":", "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "“You have to sleep.”",
+     "tokens": [
+        {"text":"Devi","lang":"it","lemma":"dovere","meaning":"you have to","new":false,"pre":"“","post":" "},
+        {"text":"dormire","lang":"it","lemma":"dormire","meaning":"to sleep","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "newLine": true,
+     "translation": "“Tomorrow I’ll sleep.",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"pre":"“","post":" "},
+        {"text":"dormo","lang":"it","lemma":"dormire","meaning":"I sleep","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "Aunt Rosa, I like this work.”",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":", "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"extra":true,"post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"extra":true,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"work","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "newLine": true,
+     "translation": "“For the money?”",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"pre":"“","post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "newLine": true,
+     "translation": "“No, not for the money.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "translation": "I think I’m good at it.”",
+     "tokens": [
+        {"text":"I think I’m good at it","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "newLine": true,
+     "translation": "Aunt Rosa looks at her, she looks at the notebook, and she kisses the top of her head.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":", "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":", "},
+        {"text":"and she kisses the top of her head","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "At midnight there is only one line that she doesn’t like. It’s easy, but there’s one word that Tess doesn’t remember. *The purchase and development of the boatyard*.\nBoatyard. It isn’t in the notebook. The old dictionary says *building site*. It also gives a second meaning, but there is a coffee stain on it.\nDavide’s father builds hotels. A “cantiere” can be that, maybe. But it isn’t an easy word, and there wasn’t a click.\nI can ask Luca a question, she thinks. Tomorrow. She writes *building site*, and beside boatyard she puts a tiny pencil question mark.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "At midnight there is only one line that she doesn’t like.",
+     "tokens": [
+        {"text":"At midnight there is only one line that she doesn’t like","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "It’s easy, but there’s one word that Tess doesn’t remember. *The purchase and development of the boatyard*.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"facile","lang":"it","lemma":"facile","meaning":"easy","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ricorda","lang":"it","lemma":"ricordare","meaning":"remembers","new":false,"post":". "},
+        {"text":"The purchase and development of the","lang":"en","pre":"*","post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":true,"post":"*."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "Boatyard.",
+     "tokens": [
+        {"text":"Cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "It isn’t in the notebook.",
+     "tokens": [
+        {"text":"Nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false,"phrase":"non c’è: isn’t there"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"phrase":"non c’è: isn’t there","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "The old dictionary says *building site*.",
+     "tokens": [
+        {"text":"The old dictionary says *building site","lang":"en","post":"*."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "It also gives a second meaning, but there is a coffee stain on it.",
+     "tokens": [
+        {"text":"It also gives a second meaning, but there is a coffee stain on it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "Davide’s father builds hotels.",
+     "tokens": [
+        {"text":"Davide’s","lang":"name","post":" "},
+        {"text":"father builds hotels","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "A “cantiere” can be that, maybe.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"essere","lang":"it","lemma":"essere","meaning":"to be","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":", "},
+        {"text":"forse","lang":"it","lemma":"forse","meaning":"maybe","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "But it isn’t an easy word, and there wasn’t a click.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"facile","lang":"it","lemma":"facile","meaning":"easy","new":false,"post":", "},
+        {"text":"and there wasn’t a click","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "I can ask Luca a question, she thinks.",
+     "tokens": [
+        {"text":"Posso","lang":"it","lemma":"potere","meaning":"I can","new":false,"post":" "},
+        {"text":"fare","lang":"it","lemma":"fare","meaning":"to do","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"she thinks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "Tomorrow.",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "She writes *building site*, and beside boatyard she puts a tiny pencil question mark.",
+     "tokens": [
+        {"text":"She writes *building site*, and beside","lang":"en","post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":" "},
+        {"text":"she puts a tiny pencil question mark","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "But the next day Davide is here, at ten to seven.\n“The two of us,” he says, reading it standing up, “we are a very good team!” Then he sees the word “cantiere”, and the little question mark.\n“I wasn’t sure about that one,” says Tess. “Is it a problem?”\nDavide looks at the page a little longer than he needs to.\n“A problem? No,” he says. “They’ll understand.” And he puts the money on the table.\nThe door opens. Luca sees the money. He sees him, he sees her, together.\n“Good morning to you both,” he says. And he closes the door, from the outside.\nTess forgets all about the question mark.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "But the next day Davide is here, at ten to seven.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":", "},
+        {"text":"at ten to seven","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "newLine": true,
+     "translation": "“The two of us,” he says, reading it standing up, “we are a very good team!”",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":false,"pre":"“","post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":",” "},
+        {"text":"he says, reading it standing up, “we are a very good team","lang":"en","post":"!”"}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "Then he sees the word “cantiere”, and the little question mark.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":", "},
+        {"text":"and the little question mark","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“I wasn’t sure about that one,” says Tess.",
+     "tokens": [
+        {"text":"I wasn’t sure about that one,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "“Is it a problem?”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"problema","lang":"it","lemma":"problema","meaning":"problem","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "Davide looks at the page a little longer than he needs to.",
+     "tokens": [
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"looks at the page a little longer than he needs to","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "“A problem?",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"problema","lang":"it","lemma":"problema","meaning":"problem","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "No,” he says.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "“They’ll understand.”",
+     "tokens": [
+        {"text":"They’ll understand","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "And he puts the money on the table.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"mette","lang":"it","lemma":"mettere","meaning":"puts","new":false,"extra":true,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":" "},
+        {"text":"sul","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "newLine": true,
+     "translation": "The door opens.",
+     "tokens": [
+        {"text":"The door opens","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "Luca sees the money.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "He sees him, he sees her, together.",
+     "tokens": [
+        {"text":"Vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":", "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":", "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "newLine": true,
+     "translation": "“Good morning to you both,” he says.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "And he closes the door, from the outside.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"chiude","lang":"it","lemma":"chiudere","meaning":"closes","new":false,"extra":true,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":", "},
+        {"text":"from the outside","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "newLine": true,
+     "translation": "Tess forgets all about the question mark.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"forgets all about the question mark","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Can, want to, must",
+  "body": "*Posso* (I can), *voglio* (I want) and *devo* (I have to) go in front of a second verb, which stays in its base form: *posso aiutare*, *voglio finire*, *devo lavorare*.",
+  "examples": [
+   {
+    "sentence": "p1s3",
+    "translation": "“I have to work.”"
+   },
+   {
+    "sentence": "p2s3",
+    "translation": "“Can I help?” she asks."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does Tess discover about herself?",
+   "options": [
+    "She can’t type",
+    "She loves this kind of work",
+    "She wants to build hotels"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does her old dictionary say about “cantiere”?",
+   "options": [
+    "Building site",
+    "Boatyard",
+    "Nothing at all"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "it",
+   "prompt": "Cosa fa Tess per Davide?",
+   "options": [
+    "Un lavoro con le parole",
+    "Una cena",
+    "Un caffè"
+   ],
+   "answer": 0,
+   "promptEn": "What does Tess do for Davide?",
+   "optionsEn": [
+    "A job with words",
+    "A dinner",
+    "A coffee"
+   ]
+  }
+ ],
+ "hook": "There’s one word she doesn’t know. She means to look it up tomorrow.",
+ "teaser": "Tomorrow: a storm, a kitchen with no lights, and two very short words."
+}

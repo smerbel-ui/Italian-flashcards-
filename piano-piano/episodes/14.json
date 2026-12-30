@@ -1,0 +1,1098 @@
+{
+ "schemaVersion": 1,
+ "episode": 14,
+ "title": {
+  "it": "La notte",
+  "en": "The Night"
+ },
+ "newWords": [
+  {
+   "lemma": "sentire",
+   "pos": "verb",
+   "meaning": "to hear, to feel"
+  },
+  {
+   "lemma": "dormire",
+   "pos": "verb",
+   "meaning": "to sleep"
+  },
+  {
+   "lemma": "aprire",
+   "pos": "verb",
+   "meaning": "to open"
+  },
+  {
+   "lemma": "finire",
+   "pos": "verb",
+   "meaning": "to finish"
+  },
+  {
+   "lemma": "notte",
+   "pos": "noun",
+   "meaning": "night"
+  },
+  {
+   "lemma": "stella",
+   "pos": "noun",
+   "meaning": "star"
+  },
+  {
+   "lemma": "cuore",
+   "pos": "noun",
+   "meaning": "heart"
+  },
+  {
+   "lemma": "voce",
+   "pos": "noun",
+   "meaning": "voice"
+  },
+  {
+   "lemma": "niente",
+   "pos": "word",
+   "meaning": "nothing"
+  },
+  {
+   "lemma": "silenzio",
+   "pos": "noun",
+   "meaning": "silence"
+  },
+  {
+   "lemma": "così",
+   "pos": "word",
+   "meaning": "so, like this"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "It’s night. There’s no wind, there are no waves. In the sky there are stars, so many stars, more than Tess has ever seen.\n“So,” says Tess.\n“So,” says Luca.\nSilence.\n“Where are we? Who knows that we’re here?”\n“Your aunt. She always knows everything.”\nHe gives her his jacket. “And you?” she asks.\n“It doesn’t matter.” But she can hear his teeth. So Tess moves next to him. Now they are close, very close, and there’s one jacket for two.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "It’s night.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "There’s no wind, there are no waves.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false,"phrase":"non c’è: isn’t there"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"vento","lang":"it","lemma":"vento","meaning":"wind","new":false,"post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"onde","lang":"it","lemma":"onda","meaning":"waves","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "In the sky there are stars, so many stars, more than Tess has ever seen.",
+     "tokens": [
+        {"text":"Nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"cielo","lang":"it","lemma":"cielo","meaning":"sky","new":false,"post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":true,"post":", "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":false,"post":", "},
+        {"text":"more than","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has ever seen","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“So,” says Tess.",
+     "tokens": [
+        {"text":"Così","lang":"it","lemma":"così","meaning":"so","new":true,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“So,” says Luca.",
+     "tokens": [
+        {"text":"Così","lang":"it","lemma":"così","meaning":"so","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "newLine": true,
+     "translation": "Silence.",
+     "tokens": [
+        {"text":"Silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“Where are we?",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“","post":" "},
+        {"text":"siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "Who knows that we’re here?”",
+     "tokens": [
+        {"text":"Chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“Your aunt.",
+     "tokens": [
+        {"text":"Tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"pre":"“","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "She always knows everything.”",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "newLine": true,
+     "translation": "He gives her his jacket.",
+     "tokens": [
+        {"text":"He gives her his jacket","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "translation": "“And you?” she asks.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"?” "},
+        {"text":"she asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "newLine": true,
+     "translation": "“It doesn’t matter.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non fa niente: it doesn’t matter","pre":"“","post":" "},
+        {"text":"fa","lang":"it","lemma":"fare","meaning":"does","new":false,"phrase":"non fa niente: it doesn’t matter","post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":true,"phrase":"non fa niente: it doesn’t matter","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s14",
+     "translation": "But she can hear his teeth.",
+     "tokens": [
+        {"text":"But she can hear his teeth","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s15",
+     "translation": "So Tess moves next to him.",
+     "tokens": [
+        {"text":"So","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"moves next to him","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s16",
+     "translation": "Now they are close, very close, and there’s one jacket for two.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"vicini","lang":"it","lemma":"vicino","meaning":"close","new":false,"post":", "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vicini","lang":"it","lemma":"vicino","meaning":"close","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"giacca","lang":"it","lemma":"giacca","meaning":"jacket","new":false,"extra":true,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "In the pocket there are some biscuits. He had to to buy them at the market for Sofia.\nThey eat together, in silence.\n“It’s like Sunday with the family,” says Luca. “But without the bread and the wine.”\nThen he looks at the stars and tells stories. There’s a story for this star, and a story for that one. He uses the old words of the fishermen.\n“I don’t understand anything,” says Tess happily.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "In the pocket there are some biscuits.",
+     "tokens": [
+        {"text":"In the pocket there are some biscuits","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "He had to to buy them at the market for Sofia.",
+     "tokens": [
+        {"text":"He had to","lang":"en","post":" "},
+        {"text":"comprare","lang":"it","lemma":"comprare","meaning":"to buy","new":false,"post":" "},
+        {"text":"them","lang":"en","post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":false,"post":" "},
+        {"text":"for","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "They eat together, in silence.",
+     "tokens": [
+        {"text":"Mangiano","lang":"it","lemma":"mangiare","meaning":"eat","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“It’s like Sunday with the family,” says Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "“But without the bread and the wine.”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"senza","lang":"it","lemma":"senza","meaning":"without","new":false,"extra":true,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "Then he looks at the stars and tells stories.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "There’s a story for this star, and a story for that one.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"stella","lang":"it","lemma":"stella","meaning":"star","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "He uses the old words of the fishermen.",
+     "tokens": [
+        {"text":"He uses the old words of the fishermen","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "newLine": true,
+     "translation": "“I don’t understand anything,” says Tess happily.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"happily","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "In the dark it is easier to talk.\n“Now ask a question,” says Luca. “A real question.”\n“Why are you still here? Your mother is in Bari. Your friends are far away.”\nHe is quiet for so long that she thinks he hasn’t understood.\n“I remember one summer,” he says. He opens and closes his hand. Then he goes on, in English. “My father sold his boat, and he went to Germany. My mother cried for a week. I think she cried for the boat. So I thought, somebody should stay. Somebody should look after one thing, and not go far.”\nTess turns her head very slowly.\n“Luca. You speak English.”\n“No.”\n“You speak *very good* English!”\n“I worked in Dublin for one year. You never asked.”\n“It was the first thing I asked you! The first time!”\n“Yes,” he says. “But when you speak Italian, I hear…” And he doesn’t finish.\n“Finish!”\n“I don’t always finish my stories,” says Luca.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "In the dark it is easier to talk.",
+     "tokens": [
+        {"text":"In the dark it is easier to talk","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "“Now ask a question,” says Luca.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"pre":"“","post":" "},
+        {"text":"fai","lang":"it","lemma":"fare","meaning":"you do","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "“A real question.”",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":" "},
+        {"text":"vera","lang":"it","lemma":"vero","meaning":"true","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“Why are you still here?",
+     "tokens": [
+        {"text":"Perché","lang":"it","lemma":"perché","meaning":"why","new":false,"pre":"“","post":" "},
+        {"text":"sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Your mother is in Bari.",
+     "tokens": [
+        {"text":"Tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Bari","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "Your friends are far away.”",
+     "tokens": [
+        {"text":"I","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tuoi","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"amici","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"lontani","lang":"it","lemma":"lontano","meaning":"far away","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "He is quiet for so long that she thinks he hasn’t understood.",
+     "tokens": [
+        {"text":"He is quiet for so long that she thinks he hasn’t understood","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "“I remember one summer,” he says.",
+     "tokens": [
+        {"text":"Ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":false,"pre":"“","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "He opens and closes his hand.",
+     "tokens": [
+        {"text":"Apre","lang":"it","lemma":"aprire","meaning":"opens","new":true,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"chiude","lang":"it","lemma":"chiudere","meaning":"closes","new":false,"extra":true,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "Then he goes on, in English.",
+     "tokens": [
+        {"text":"Then he goes on, in English","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "“My father sold his boat, and he went to Germany.",
+     "tokens": [
+        {"text":"My father sold his boat, and he went to Germany","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "My mother cried for a week.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"cried for a week","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "I think she cried for the boat.",
+     "tokens": [
+        {"text":"I think she cried for the boat","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "So I thought, somebody should stay.",
+     "tokens": [
+        {"text":"So I thought, somebody should stay","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "Somebody should look after one thing, and not go far.”",
+     "tokens": [
+        {"text":"Somebody should look after one thing, and not go","lang":"en","post":" "},
+        {"text":"lontano","lang":"it","lemma":"lontano","meaning":"far","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "newLine": true,
+     "translation": "Tess turns her head very slowly.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"turns her head very slowly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "newLine": true,
+     "translation": "“Luca.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "translation": "You speak English.”",
+     "tokens": [
+        {"text":"You speak English","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s19",
+     "newLine": true,
+     "translation": "“No.”",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s20",
+     "newLine": true,
+     "translation": "“You speak *very good* English!”",
+     "tokens": [
+        {"text":"You speak *very good* English","lang":"en","pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s21",
+     "newLine": true,
+     "translation": "“I worked in Dublin for one year.",
+     "tokens": [
+        {"text":"I worked in Dublin for one year","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s22",
+     "translation": "You never asked.”",
+     "tokens": [
+        {"text":"You never asked","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s23",
+     "newLine": true,
+     "translation": "“It was the first thing I asked you!",
+     "tokens": [
+        {"text":"It was the first thing I asked you","lang":"en","pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p3s24",
+     "translation": "The first time!”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"prima","lang":"it","lemma":"primo","meaning":"first","new":false,"extra":true,"post":" "},
+        {"text":"volta","lang":"it","lemma":"volta","meaning":"time (one time","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s25",
+     "newLine": true,
+     "translation": "“Yes,” he says.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s26",
+     "translation": "“But when you speak Italian, I hear…”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":", "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"sento","lang":"it","lemma":"sentire","meaning":"I hear","new":true,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p3s27",
+     "translation": "And he doesn’t finish.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finishes","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s28",
+     "newLine": true,
+     "translation": "“Finish!”",
+     "tokens": [
+        {"text":"Finisci","lang":"it","lemma":"finire","meaning":"you finish","new":false,"pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s29",
+     "newLine": true,
+     "translation": "“I don’t always finish my stories,” says Luca.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"finisco","lang":"it","lemma":"finire","meaning":"I finish","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mie","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"storie","lang":"it","lemma":"storia","meaning":"stories","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Tess hears his voice, and she hears the sea.\n“And you?” he says. “What are you afraid of?”\n“There’s a job waiting for me, in September. My family is so happy about it. And I feel nothing.” She has never said the next part aloud, in any language. “I don’t want it.”\nThe stars are still in the sky.\n“You see?” says Luca gently. “It’s nothing. Today you’re afraid, tomorrow the sun is out.”\n“Can you hear my heart?” says Tess. “I can hear my heart.”\n“The heart does that,” says Luca, “when you open a door.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Tess hears his voice, and she hears the sea.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":true,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“And you?” he says.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"?” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "“What are you afraid of?”",
+     "tokens": [
+        {"text":"Di","lang":"it","lemma":"di","meaning":"of","new":false,"pre":"“","post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "“There’s a job waiting for me, in September.",
+     "tokens": [
+        {"text":"There’s a job waiting for me, in September","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "My family is so happy about it.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"is so happy about it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "And I feel nothing.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sento","lang":"it","lemma":"sentire","meaning":"I hear","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "She has never said the next part aloud, in any language.",
+     "tokens": [
+        {"text":"She has never said the next part aloud, in any language","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "“I don’t want it.”",
+     "tokens": [
+        {"text":"I don’t want it","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "The stars are still in the sky.",
+     "tokens": [
+        {"text":"Le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"cielo","lang":"it","lemma":"cielo","meaning":"sky","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "“You see?” says Luca gently.",
+     "tokens": [
+        {"text":"Vedi","lang":"it","lemma":"vedere","meaning":"you see","new":false,"pre":"“","post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"gently","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "“It’s nothing.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "Today you’re afraid, tomorrow the sun is out.”",
+     "tokens": [
+        {"text":"Oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"post":" "},
+        {"text":"hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":", "},
+        {"text":"domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"extra":true,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sole","lang":"it","lemma":"sole","meaning":"sun","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "newLine": true,
+     "translation": "“Can you hear my heart?” says Tess.",
+     "tokens": [
+        {"text":"Senti","lang":"it","lemma":"sentire","meaning":"you hear","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":true,"post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "“I can hear my heart.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"sento","lang":"it","lemma":"sentire","meaning":"I hear","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "newLine": true,
+     "translation": "“The heart does that,” says Luca, “when you open a door.”",
+     "check": "Meant to be a little poetic. Does it sound right?",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":false,"post":" "},
+        {"text":"fa","lang":"it","lemma":"fare","meaning":"does","new":false,"post":" "},
+        {"text":"così","lang":"it","lemma":"così","meaning":"so","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"pre":"“","post":" "},
+        {"text":"apri","lang":"it","lemma":"aprire","meaning":"you open","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"extra":true,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "The night is big. They are small.\n“Are you asleep?” she whispers.\n“Yes. I’m sleeping very well.”\n“I’m not sleeping.”\n“No, you’re not sleeping. I hear your voice. I like your voice in the silence.”\nShe laughs. He turns to look at her, and he is so close that she can feel the warmth of his face.\n“Open your hand,” he says.\nTess opens her hand, and he puts the last biscuit in it. She doesn’t eat it. She doesn’t move at all. In the silence of the night Tess hears a heart, but she doesn’t know whose it is.\n“Tess,” he says. It’s a question.\nYes, she thinks. Yes.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "The night is big.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "They are small.",
+     "tokens": [
+        {"text":"Loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"piccoli","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "“Are you asleep?” she whispers.",
+     "tokens": [
+        {"text":"Dormi","lang":"it","lemma":"dormire","meaning":"you sleep","new":true,"pre":"“","post":"?” "},
+        {"text":"she whispers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "I’m sleeping very well.”",
+     "tokens": [
+        {"text":"Dormo","lang":"it","lemma":"dormire","meaning":"I sleep","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "“I’m not sleeping.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"dormo","lang":"it","lemma":"dormire","meaning":"I sleep","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "“No, you’re not sleeping.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"dormi","lang":"it","lemma":"dormire","meaning":"you sleep","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "I hear your voice.",
+     "tokens": [
+        {"text":"Sento","lang":"it","lemma":"sentire","meaning":"I hear","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "I like your voice in the silence.”",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"to me","new":false,"extra":true,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"piace","lang":"it","lemma":"piacere","meaning":"is pleasing","new":false,"extra":true,"phrase":"mi piace: I like (it “is pleasing to me”)","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":" "},
+        {"text":"nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "newLine": true,
+     "translation": "She laughs.",
+     "tokens": [
+        {"text":"She laughs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "He turns to look at her, and he is so close that she can feel the warmth of his face.",
+     "tokens": [
+        {"text":"He turns to look at her, and he is so close that she can feel the warmth of his face","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "newLine": true,
+     "translation": "“Open your hand,” he says.",
+     "tokens": [
+        {"text":"Apri","lang":"it","lemma":"aprire","meaning":"you open","new":false,"pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "newLine": true,
+     "translation": "Tess opens her hand, and he puts the last biscuit in it.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"apre","lang":"it","lemma":"aprire","meaning":"opens","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":", "},
+        {"text":"and he puts the last biscuit in it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "She doesn’t eat it.",
+     "tokens": [
+        {"text":"She doesn’t eat it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "She doesn’t move at all.",
+     "tokens": [
+        {"text":"She doesn’t move at all","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "In the silence of the night Tess hears a heart, but she doesn’t know whose it is.",
+     "tokens": [
+        {"text":"Nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "newLine": true,
+     "translation": "“Tess,” he says.",
+     "tokens": [
+        {"text":"Tess","lang":"name","pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s18",
+     "translation": "It’s a question.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"domanda","lang":"it","lemma":"domanda","meaning":"question","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s19",
+     "newLine": true,
+     "translation": "Yes, she thinks.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":", "},
+        {"text":"she thinks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s20",
+     "translation": "Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "And then everything is white. The night ends like this, in one second, in a huge hard light.\nA voice comes across the water, cheerful and wide awake, in perfect English.\n“Good evening!” calls Davide. “Does anybody need a lift?”",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "And then everything is white.",
+     "tokens": [
+        {"text":"And then everything is white","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "The night ends like this, in one second, in a huge hard light.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finishes","new":false,"post":" "},
+        {"text":"così","lang":"it","lemma":"così","meaning":"so","new":false,"post":", "},
+        {"text":"in one second, in a huge hard light","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "newLine": true,
+     "translation": "A voice comes across the water, cheerful and wide awake, in perfect English.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":" "},
+        {"text":"comes across the water, cheerful and wide awake, in perfect English","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "newLine": true,
+     "translation": "“Good evening!” calls Davide.",
+     "tokens": [
+        {"text":"Good evening!” calls","lang":"en","pre":"“","post":" "},
+        {"text":"Davide","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "“Does anybody need a lift?”",
+     "tokens": [
+        {"text":"Does anybody need a lift","lang":"en","pre":"“","post":"?”"}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Verbs in -ire",
+  "body": "Verbs in *-ire* take *-o*, *-i*, *-e*, like the *-ere* verbs: *sento, senti, sente*. Some of them add *-isc-* in the middle: *capisco, capisci, capisce*, and *finisco, finisci, finisce*.",
+  "examples": [
+   {
+    "sentence": "p2s9",
+    "translation": "“I don’t understand anything,” says Tess happily."
+   },
+   {
+    "sentence": "p5s8",
+    "translation": "I hear your voice."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does Tess find out about Luca?",
+   "options": [
+    "He can’t swim",
+    "He speaks very good English",
+    "He is moving to Milan"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Why did Luca stay in Porto Sereno?",
+   "options": [
+    "He thought somebody should stay",
+    "He hates cities",
+    "Piero made him promise"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess say aloud for the first time?",
+   "options": [
+    "That she misses home",
+    "That she’s in love",
+    "That she doesn’t want the job"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "He leans closer. Then a searchlight hits them both.",
+ "teaser": "Tomorrow: dinner with the hero of the week."
+}

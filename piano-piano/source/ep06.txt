@@ -1,0 +1,61 @@
+it: Il nome
+en: The Name
+new: lavorare; guardare; trovare; giorno; mano; vecchio; nome; nonna; con; questo
+grammar: Verbs in -are
+body: Most Italian verbs end in *-are*. Take off the ending and add *-o* for "I", *-i* for "you" and *-a* for "he" or "she": *lavoro, lavori, lavora*. The same pattern works for *guardare*, *trovare* and *parlare*.
+hook: Under the paint there is a name. It's her grandmother's.
+teaser: Tomorrow: a broken cup, and a photo from 1965.
+---
+So now every [giorno] has a shape. In the morning Tess makes [caffè]. In the afternoon, for one hour, she is at the boatyard.
+"[Lavori con Luca]<You work with Luca>?" says [zia Rosa]<Aunt Rosa>, polishing a glass that is already clean.
+"§[Lavoro con Luca]<I work with Luca>. It's only for the paint."
+"For the paint," Rosa tells the coffee machine.
+
+By the fourth [giorno] her [mani] hurt. [Le mani di Tess sono blu]<Tess's hands are blue>, and there is dust in her ears. The worst part is that she likes it. She keeps waiting for the feeling to pass.
+Luca shows her how to find the rough places. He closes his eyes and moves one [mano] over the wood. "[Non con gli occhi{eyes}]<Not with your eyes>," he says. "[Trovi tutto{everything} con la mano]<You find everything with your hand>."
+Tess closes her eyes. "[Trovo]<I find>... dust."
+"[Piano]," says Luca. "[Guarda{look} con le mani]<Look with your hands>."
+
+He talks a little more now. Not much. Perhaps ten [parole] a [giorno].
+"[Questo è vecchio]<This is old>," he says, with his thumb on a patch of grey. "[Questo è molto vecchio]<This is very old>."
+"[E questo]<And this>?"
+He looks at it for a long time. "[Questo è]<This is>... [blu]."
+That was a joke. It was a small one, but it was a joke.
+"[Tu parli, parli, parli]<You talk, talk, talk>," he says on the sixth [giorno], when she is telling him about Perth. "[E non lavori]<And you don't work>."
+"[Io lavoro e parlo]<I work and I talk>. [Sono molto italiana]<I'm very Italian>."
+
+Sofia comes to the door with [un'acqua]<a water> for them. She looks at her [fratello]. She looks at Tess, and at four [mani] on one [barca].
+"[Buongiorno]," she says, like a person who has found a very good seat at the cinema. "[Lavorate bene]<Work well>!" And she leaves.
+"[È{she is} una buona sorella]<She's a good sister>," says Luca.
+"[È{she is} una buona amica]<She's a good friend>," says Tess.
+
+There is more than one [blu]. Under the new [blu] there is [un blu vecchio, molto vecchio%%"Vecchio" for a colour is simple but odd. "Antico"?%%]<an old, very old blue>. Under that there is a green, and a dark red.
+"[Sì]!" says Tess. "[Come]... like a tree. One ring, one [anno]."
+"[Non capisco]<I don't understand>."
+She draws [un]<a> tree in the dust. §[Luca guarda la barca]<Luca looks at the boat>, and then at the little tree, and he nods, as if she has said something true.
+
+It is Tess who [trova] it.
+She is working high up at the front, on the left side, [con la mano]<with her hand>, not with her eyes. Her fingers [trovano] a line. It isn't a crack. A crack doesn't turn a corner.
+"Luca," she says. "[Guarda{look} qui]<Look here>."
+[Luca guarda]<Luca looks>. He puts his [mano] where her [mano] is, and he goes very quiet, even for him.
+"[È{is it} una parola]<Is it a word>?" she whispers.
+"[No]. [È{it is} un nome]<It's a name>."
+"You didn't know that it had [un nome]<a name>?"
+He shakes his head. "[Lavoro qui]<I've worked here>... two [anni]," he says. "[E non ha un nome]<And it doesn't have a name>."
+
+After that they don't talk. They work, [piano piano]<little by little>. A straight line comes up through the red, and then three short ones. E. A line with a corner. L. They are shoulder to shoulder, and neither of them moves away. E again. N. The hour ended a long time ago, and nobody mentions it.
+A.
+Luca blows away the dust. He wipes [una mano]<a hand> across his face and leaves it [blu].
+"Elena," he reads. "[È{it is} un bel nome]<It's a beautiful name>. [Un nome vecchio]<An old name>."
+Tess doesn't answer.
+"Tess? [Stai bene]<Are you all right>?"
+
+She puts her [mano] flat against the letters. She is thinking of her [nonna], who always smelled of lemons. If anyone asked her about Italy, she said that it was all a long time ago, and got up to wash the dishes.
+"[Elena è]<Elena is>..." Tess has to start again. "[È{it is} il nome della nonna]<It's my grandmother's name>."
+"[La nonna di Tess]<Tess's grandmother>?"
+"My [nonna]. Elena."
+Luca looks at [il nome]<the name>. Then he looks at Tess, as if there might be something written under her paint too.
+---
+Q: What is the worst part of the work, for Tess? | The dust | *She likes it | Her hands hurt
+Q: What do they find under the paint? | A hole | A date | *A name
+Q: Who was Elena? | *Tess's grandmother | Luca's mother | Sofia's best friend

@@ -1,0 +1,53 @@
+it: Più difficile
+en: Harder
+new: meno; meglio; difficile; lungo; dolce; giusto; perdonare; fiducia; tempo
+grammar: More and less
+body: To compare two things, put *più* (more) or *meno* (less) before the word, and *di* (than) after it: *più difficile di ieri* (harder than yesterday). *Better* has its own word: *meglio*.
+hook: Five days are left on her ticket, and Perth wants an answer by tomorrow.
+teaser: Tomorrow: a phone call, a decision, and an open suitcase.
+---
+[Il tempo oggi è bello]<The weather today is beautiful>. [Tess e Luca vanno piano, vicino al mare]<Tess and Luca are walking slowly, by the sea>. [Sono vicini, ma non molto]<They're close, but not very>. [Ieri tutti ascoltavano. Oggi ci sono solo loro due, e il mare]<Yesterday everyone was listening. Today there are only the two of them, and the sea>.
+§[Oggi è più difficile di ieri]<Today is harder than yesterday>.
+"[La tua idea era bella]<Your idea was beautiful>," says Luca at last. "[E difficile. Come te]<And difficult. Like you>."
+He almost smiles, and then he doesn't.
+"[Quando sono partito ero arrabbiato]<When I left I was angry>," he says. "[Era più facile]<It was easier>."
+"[Più facile di cosa]<Easier than what>?"
+"[Di questo]<Than this>." He looks at the space between them. It is about as wide as one plank.
+
+[C'è un silenzio lungo]<There's a long silence>. She lets it be long.
+"[Mio padre è partito di notte, senza una parola]<My father left at night, without a word>," he says. "[Io ero un bambino]<I was a child>. [E adesso ho fatto la stessa cosa a te]<And now I've done the same thing to you>. [Non era giusto]<It wasn't right>."
+"[No]," says Tess. "[Non era giusto]<It wasn't right>. [Ti ho chiamato ogni giorno. Ho pianto in cucina]<I called you every day. I cried in the kitchen>."
+"[Lo{lo:it} so. Mi svegliavo e volevo rispondere, ma non avevo il coraggio]<I know. I used to wake up and want to answer, but I didn't have the courage>. [È stata una settimana lunga]<It's been a long week>."
+"[Anche io ho sbagliato. Era anche colpa mia]<I got it wrong too. It was my fault too>. [Sapevo la verità, e volevo solo una sera dolce con te]<I knew the truth, and I only wanted one sweet evening with you>. [Tu avevi fiducia in me]<You trusted me>."
+"[Sì. E poi non credevo più a nessuno]<Yes. And then I didn't believe anyone any more>." He watches the water. "[Era una sera molto dolce]<It was a very sweet evening>," he says. "[Prima]<Before>."
+[Quasi ridono]<They almost laugh>. [Quasi].
+
+"[Mi perdoni]<Do you forgive me>?" asks Tess.
+[Lui guarda una barca, lontano]<He looks at a boat, far away>.
+"[Sì, ti perdono]<Yes, I forgive you>. [E tu mi perdoni]<And do you forgive me>?"
+"[Sì]. [Hai ancora fiducia in me]<Do you still trust me>?"
+He thinks about it for so long that a boat goes by.
+"[Perdonare non è difficile]<Forgiving isn't difficult>," says Luca. "[La fiducia è più difficile]<Trust is harder>. [Non torna in un giorno. La fiducia vuole tempo%%"Ci vuole tempo" is more common.%%]<It doesn't come back in a day. Trust takes time>."
+"[È giusto]<That's fair>."
+"[Come una barca]<Like a boat>."
+"[Sì]. [Meno parole, più tempo]<Fewer words, more time>." He thinks. "[Non meno parole tue{yours}]<Not fewer of your words>. [Le tue parole mi piacciono]<I like your words>."
+
+[La strada per il cantiere è lunga]<The road to the boatyard is long>.
+"§[È meno lunga con te]<It's less long with you>," he says, to his shoes.
+[Al cantiere c'è ancora molto lavoro{lavoro:work}]<At the boatyard there's still a lot of work>. [Si siedono vicino alla barca]<They sit down by the boat>, one on each side, and they start to sand. [Non parlano. Ma è un silenzio diverso, un silenzio dolce, il più bello del mondo]<They don't speak. But it's a different silence, a gentle silence, the most beautiful in the world>. [Anche il vento è dolce]<Even the wind is gentle>.
+"[Va meglio]<Is it going better>?" asks Tess after an hour.
+"[La barca o noi]<The boat or us>?"
+"[Noi]<Us>."
+"[Meglio]<Better>," says Luca. "[È meglio così, piano piano]<It's better like this, little by little>. [Un po'{poco:bit} meglio di ieri]<A bit better than yesterday>." [La sua mano è vicina alla mano di Tess]<His hand is close to Tess's hand>. [Tra le due mani c'è meno di una parola]<Between the two hands there's less than a word>. Neither of them moves.
+"[Ho letto il quaderno]<I read the notebook>," she says very quietly. "[Quello che hai scritto]<What you wrote>."
+[Lui si ferma per un momento]<He stops for a moment>.
+"[Allora adesso sai abbastanza]<So now you know enough>," he says. [E continua a lavorare]<And he goes on working>, but his ears are pink.
+
+[La sera, al bar, Luca si ferma]<In the evening, in the café, Luca stops>. Under the clock is her ticket home. Rosa pinned it there in June, so that it wouldn't get lost.
+"Five days," he says.
+[Tess non risponde. Per questo non ha la parola giusta]<Tess doesn't answer. For this she doesn't have the right word>.
+[Quella notte arriva una lettera sul suo telefono]<That night a letter arrives on her phone>. It's from Perth. [Vogliono un sì o un no]<They want a yes or a no>. [Il tempo è finito: domani]<Time is up: tomorrow>.
+---
+QI: Perché Luca è partito? | *Era arrabbiato | Aveva un lavoro a Perth | Era malato || Why did Luca leave? | He was angry | He had a job in Perth | He was ill
+QI: Per Luca, cosa è più difficile? | Perdonare | *La fiducia | Lavorare || For Luca, what is harder? | Forgiving | Trust | Working
+QI: Cosa vogliono da Perth? | Una foto | Il biglietto | *Un sì o un no || What do they want from Perth? | A photo | The ticket | A yes or a no

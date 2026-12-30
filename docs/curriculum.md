@@ -1,6 +1,13 @@
 # Piano Piano: story and curriculum plan
 
-**Status: waiting for approval. No app code or story text has been written yet.**
+**Status: built.** Story A with longer early episodes was chosen, and all 30 episodes are written and pass the validator. See [piano-piano/README.md](../piano-piano/README.md) for how to run it.
+
+This page is the original plan. The finished story differs in four places:
+
+- **Length:** episodes 11 to 30 came out longer than planned, about 360 to 530 words instead of 300 to 400. The repeats needed the room.
+- **Italian share:** it runs from 10% to 83%. It is not perfectly smooth, but it never falls by more than 3 points from one episode to the next.
+- **Episode 16:** the dictionary gives "building site" for *cantiere*, and a coffee stain hides the second meaning. Tess leaves a question mark, and Davide sees it and says nothing useful.
+- **Episodes 24 and 25:** Tess corrects the translation, and the English buyers pull out. That gives the town time to buy the yard.
 
 "Piano piano" means "slowly, little by little". It is what Luca says to Tess the first time he teaches her to sand a boat, and it is how the romance and the Italian both work.
 

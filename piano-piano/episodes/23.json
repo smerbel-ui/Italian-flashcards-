@@ -1,0 +1,996 @@
+{
+ "schemaVersion": 1,
+ "episode": 23,
+ "title": {
+  "it": "Per Elena",
+  "en": "For Elena"
+ },
+ "newWords": [
+  {
+   "lemma": "si",
+   "pos": "word",
+   "meaning": "himself, herself"
+  },
+  {
+   "lemma": "sedersi",
+   "pos": "verb",
+   "meaning": "to sit down"
+  },
+  {
+   "lemma": "fermarsi",
+   "pos": "verb",
+   "meaning": "to stop"
+  },
+  {
+   "lemma": "innamorarsi",
+   "pos": "verb",
+   "meaning": "to fall in love"
+  },
+  {
+   "lemma": "svegliarsi",
+   "pos": "verb",
+   "meaning": "to wake up"
+  },
+  {
+   "lemma": "se",
+   "pos": "word",
+   "meaning": "if"
+  },
+  {
+   "lemma": "restare",
+   "pos": "verb",
+   "meaning": "to stay"
+  },
+  {
+   "lemma": "coraggio",
+   "pos": "noun",
+   "meaning": "courage"
+  },
+  {
+   "lemma": "caro",
+   "pos": "adjective",
+   "meaning": "dear"
+  },
+  {
+   "lemma": "tardi",
+   "pos": "word",
+   "meaning": "late"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "When he wakes up, Tess is already at the door.\nHe sees what she has in her hand, and he stops. “Sit down, my dear,” he says after a while.\nTess sits down near Piero. She puts the key and the letter on the table. “It was inside the boat, under the name.” “Dear Piero,” she says. “Are you ready?”\n“I’ve been ready for sixty years,” says the old man.\n“My eyes are old,” he says. “You read it, please.”\nSo she does. It is his own letter, sixty years late, in a foreign accent, and she understands everything.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "When he wakes up, Tess is already at the door.",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":true,"phrase":"si sveglia: wakes up","post":" "},
+        {"text":"sveglia","lang":"it","lemma":"svegliarsi","meaning":"wakes up","new":true,"phrase":"si sveglia: wakes up","post":", "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"già","lang":"it","lemma":"già","meaning":"already","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "newLine": true,
+     "translation": "He sees what she has in her hand, and he stops.",
+     "tokens": [
+        {"text":"He sees what she has in her hand","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si ferma: stops","post":" "},
+        {"text":"ferma","lang":"it","lemma":"fermarsi","meaning":"stops","new":true,"phrase":"si ferma: stops","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "“Sit down, my dear,” he says after a while.",
+     "tokens": [
+        {"text":"Siediti","lang":"it","lemma":"sedersi","meaning":"sit down","new":true,"pre":"“","post":", "},
+        {"text":"cara","lang":"it","lemma":"caro","meaning":"dear","new":true,"post":",” "},
+        {"text":"he says after a while","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "Tess sits down near Piero.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"siede","lang":"it","lemma":"sedersi","meaning":"sits down","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Piero","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "She puts the key and the letter on the table.",
+     "tokens": [
+        {"text":"Mette","lang":"it","lemma":"mettere","meaning":"puts","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"chiave","lang":"it","lemma":"chiave","meaning":"key","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"sul","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "“It was inside the boat, under the name.”",
+     "tokens": [
+        {"text":"Era","lang":"it","lemma":"essere","meaning":"was","new":false,"pre":"“","post":" "},
+        {"text":"dentro","lang":"it","lemma":"dentro","meaning":"inside","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"sotto","lang":"it","lemma":"sotto","meaning":"under","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "“Dear Piero,” she says.",
+     "tokens": [
+        {"text":"Caro","lang":"it","lemma":"caro","meaning":"dear","new":false,"pre":"“","post":" "},
+        {"text":"Piero","lang":"name","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "“Are you ready?”",
+     "tokens": [
+        {"text":"Sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"pronto","lang":"it","lemma":"pronto","meaning":"ready","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“I’ve been ready for sixty years,” says the old man.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"pre":"“","post":" "},
+        {"text":"pronto","lang":"it","lemma":"pronto","meaning":"ready","new":false,"post":" "},
+        {"text":"da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"sixty years,” says the old man","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "newLine": true,
+     "translation": "“My eyes are old,” he says.",
+     "tokens": [
+        {"text":"I","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"miei","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"vecchi","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "“You read it, please.”",
+     "tokens": [
+        {"text":"Leggi","lang":"it","lemma":"leggere","meaning":"you read","new":false,"pre":"“","post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "newLine": true,
+     "translation": "So she does.",
+     "tokens": [
+        {"text":"So she does","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "translation": "It is his own letter, sixty years late, in a foreign accent, and she understands everything.",
+     "tokens": [
+        {"text":"It is his own letter, sixty years late, in a foreign accent","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"capisce","lang":"it","lemma":"capire","meaning":"understands","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "Dear Elena,\nit’s late, and the whole town is asleep. Not me.\nTomorrow you’re leaving, and I don’t have the courage to speak. So I’m writing.\nI fell in love with you on the first day, when you bought the bread. When I wake up, I think of you. I have only one wish, and it’s you. When you laugh, I stop.\nI have no money. I have two strong hands, and a boat with your name.\nIf you want to leave, leave. I’ll remember you all my life. But if you want to stay, stay. Stay with me.\nI’m here. I’m always here. A kiss.\nPiero",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "Dear Elena,",
+     "tokens": [
+        {"text":"Cara","lang":"it","lemma":"caro","meaning":"dear","new":false,"post":" "},
+        {"text":"Elena","lang":"name","post":","}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "newLine": true,
+     "translation": "it’s late, and the whole town is asleep.",
+     "tokens": [
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":true,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"dorme","lang":"it","lemma":"dormire","meaning":"sleeps","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "Not me.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "Tomorrow you’re leaving, and I don’t have the courage to speak.",
+     "tokens": [
+        {"text":"Domani","lang":"it","lemma":"domani","meaning":"tomorrow","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"parti","lang":"it","lemma":"partire","meaning":"you leave","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":true,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"parlare","lang":"it","lemma":"parlare","meaning":"to speak","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "So I’m writing.",
+     "tokens": [
+        {"text":"Così","lang":"it","lemma":"così","meaning":"so","new":false,"post":" "},
+        {"text":"scrivo","lang":"it","lemma":"scrivere","meaning":"I write","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "I fell in love with you on the first day, when you bought the bread.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi sono innamorato: I fell in love","post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"phrase":"mi sono innamorato: I fell in love","post":" "},
+        {"text":"innamorato","lang":"it","lemma":"innamorarsi","meaning":"in love","new":true,"phrase":"mi sono innamorato: I fell in love","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"primo","lang":"it","lemma":"primo","meaning":"first","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":", "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"post":" "},
+        {"text":"comprato","lang":"it","lemma":"comprare","meaning":"bought","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "When I wake up, I think of you.",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi sveglio: I wake up","post":" "},
+        {"text":"sveglio","lang":"it","lemma":"svegliarsi","meaning":"wake up","new":false,"phrase":"mi sveglio: I wake up","post":", "},
+        {"text":"penso","lang":"it","lemma":"pensare","meaning":"I think","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"te","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "I have only one wish, and it’s you.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"desiderio","lang":"it","lemma":"desiderio","meaning":"wish","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "When you laugh, I stop.",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"ridi","lang":"it","lemma":"ridere","meaning":"you laugh","new":false,"post":", "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"mi","lang":"it","lemma":"mi","meaning":"me","new":false,"phrase":"mi fermo: I stop","post":" "},
+        {"text":"fermo","lang":"it","lemma":"fermarsi","meaning":"stop","new":false,"phrase":"mi fermo: I stop","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "I have no money.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "I have two strong hands, and a boat with your name.",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"forti","lang":"it","lemma":"forte","meaning":"strong","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tuo","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "newLine": true,
+     "translation": "If you want to leave, leave.",
+     "tokens": [
+        {"text":"Se","lang":"it","lemma":"se","meaning":"if","new":true,"post":" "},
+        {"text":"vuoi","lang":"it","lemma":"volere","meaning":"you want","new":false,"post":" "},
+        {"text":"partire","lang":"it","lemma":"partire","meaning":"to leave","new":false,"post":", "},
+        {"text":"parti","lang":"it","lemma":"partire","meaning":"you leave","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "I’ll remember you all my life.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"ti","lang":"it","lemma":"ti","meaning":"you","new":false,"post":" "},
+        {"text":"ricordo","lang":"it","lemma":"ricordare","meaning":"I remember","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "But if you want to stay, stay.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"se","lang":"it","lemma":"se","meaning":"if","new":false,"post":" "},
+        {"text":"vuoi","lang":"it","lemma":"volere","meaning":"you want","new":false,"post":" "},
+        {"text":"restare","lang":"it","lemma":"restare","meaning":"to stay","new":true,"post":", "},
+        {"text":"resta","lang":"it","lemma":"restare","meaning":"stay","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "translation": "Stay with me.",
+     "tokens": [
+        {"text":"Resta","lang":"it","lemma":"restare","meaning":"stay","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "newLine": true,
+     "translation": "I’m here.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "translation": "I’m always here.",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "translation": "A kiss.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s19",
+     "newLine": true,
+     "translation": "Piero",
+     "tokens": [
+        {"text":"Piero","lang":"name"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "Tess stops. She has to wipe her face with her sleeve. While she reads, he looks out of the window, at the lemon tree and the sea behind it.\n“A good boy,” says Piero softly. “But without courage. He took the letter to the harbour, and then he brought it back here.”\n“If she…” says Tess. “Would she have stayed? Did she want to stay?”\n“Nobody knows. If she says no, you cry, and then you wake up and you work. But “I don’t know’…” He shakes his head. “That never ends.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "Tess stops.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si ferma: stops","post":" "},
+        {"text":"ferma","lang":"it","lemma":"fermarsi","meaning":"stops","new":false,"phrase":"si ferma: stops","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "She has to wipe her face with her sleeve.",
+     "tokens": [
+        {"text":"She has to wipe her face with her sleeve","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "While she reads, he looks out of the window, at the lemon tree and the sea behind it.",
+     "tokens": [
+        {"text":"Mentre","lang":"it","lemma":"mentre","meaning":"while","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":", "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"dalla","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":", "},
+        {"text":"at the lemon tree and the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"behind it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“A good boy,” says Piero softly.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"bravo","lang":"it","lemma":"bravo","meaning":"good","new":false,"extra":true,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"softly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "“But without courage.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"senza","lang":"it","lemma":"senza","meaning":"without","new":false,"post":" "},
+        {"text":"coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "He took the letter to the harbour, and then he brought it back here.”",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"portato","lang":"it","lemma":"portare","meaning":"brought","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"l’","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"portata","lang":"it","lemma":"portare","meaning":"brought","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“If she…” says Tess.",
+     "tokens": [
+        {"text":"Se","lang":"it","lemma":"se","meaning":"if","new":false,"pre":"“","post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"…” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "“Would she have stayed?",
+     "tokens": [
+        {"text":"Would she have stayed","lang":"en","pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "Did she want to stay?”",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"voleva","lang":"it","lemma":"volere","meaning":"wanted","new":false,"post":" "},
+        {"text":"restare","lang":"it","lemma":"restare","meaning":"to stay","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“Nobody knows.",
+     "tokens": [
+        {"text":"Nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"pre":"“","post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"sa","lang":"it","lemma":"sapere","meaning":"knows","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "If she says no, you cry, and then you wake up and you work.",
+     "tokens": [
+        {"text":"If she says no","lang":"en","post":", "},
+        {"text":"piangi","lang":"it","lemma":"piangere","meaning":"you cry","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"ti","lang":"it","lemma":"ti","meaning":"you","new":false,"post":" "},
+        {"text":"svegli","lang":"it","lemma":"svegliarsi","meaning":"wake up","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lavori","lang":"it","lemma":"lavorare","meaning":"you work","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "But “I don’t know’…”",
+     "tokens": [
+        {"text":"But “I don’t know","lang":"en","post":"’…”"}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "He shakes his head.",
+     "tokens": [
+        {"text":"He shakes his head","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "“That never ends.”",
+     "tokens": [
+        {"text":"Quello","lang":"it","lemma":"quello","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"finisce","lang":"it","lemma":"finire","meaning":"finishes","new":false,"post":" "},
+        {"text":"mai","lang":"it","lemma":"mai","meaning":"never","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "There is one more thing, and it isn’t Tess’s to keep.\n“Piero,” she says. “Elena came back. Once, with Aunt Rosa. She stopped at the harbour, and she cried. She fell in love too. I think it was the same day.”\nThe old man sits back down, although he was already sitting. He’s crying and laughing at once.\n“She came back,” he says. “She really came. I’m not sad, Tess. I don’t believe my eyes.”\nThen he takes Tess’s hands.\n“Dear girl. Luca is like me. He has fallen in love, and he’s afraid. And you’ve fallen in love too, and you’re afraid too. If nobody speaks, somebody finds a letter in sixty years. Don’t be like me. For me it’s late. For you two it isn’t late. Courage, Tess! Another bit of courage.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "There is one more thing, and it isn’t Tess’s to keep.",
+     "tokens": [
+        {"text":"There is one more thing, and it isn’t","lang":"en","post":" "},
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"to keep","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "newLine": true,
+     "translation": "“Piero,” she says.",
+     "tokens": [
+        {"text":"Piero","lang":"name","pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "“Elena came back.",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tornata","lang":"it","lemma":"tornare","meaning":"came back","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "Once, with Aunt Rosa.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"phrase":"una volta: once","post":" "},
+        {"text":"volta","lang":"it","lemma":"volta","meaning":"time (one time","new":false,"phrase":"una volta: once","post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "She stopped at the harbour, and she cried.",
+     "tokens": [
+        {"text":"Si","lang":"it","lemma":"si","meaning":"himself","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"fermata","lang":"it","lemma":"fermarsi","meaning":"stopped","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"pianto","lang":"it","lemma":"piangere","meaning":"cried","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "She fell in love too.",
+     "tokens": [
+        {"text":"Anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"innamorata","lang":"it","lemma":"innamorarsi","meaning":"in love","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "I think it was the same day.”",
+     "tokens": [
+        {"text":"I think it was the same day","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "The old man sits back down, although he was already sitting.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"siede","lang":"it","lemma":"sedersi","meaning":"sits down","new":false,"phrase":"si siede: sits down","post":", "},
+        {"text":"although he was already sitting","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "He’s crying and laughing at once.",
+     "tokens": [
+        {"text":"Piange","lang":"it","lemma":"piangere","meaning":"cries","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "“She came back,” he says.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"tornata","lang":"it","lemma":"tornare","meaning":"came back","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "“She really came.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"venuta","lang":"it","lemma":"venire","meaning":"came","new":false,"post":" "},
+        {"text":"davvero","lang":"it","lemma":"davvero","meaning":"really","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "I’m not sad, Tess.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"triste","lang":"it","lemma":"triste","meaning":"sad","new":false,"post":", "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "I don’t believe my eyes.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"credo","lang":"it","lemma":"credere","meaning":"I believe","new":false,"post":" "},
+        {"text":"ai","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"miei","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "Then he takes Tess’s hands.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "newLine": true,
+     "translation": "“Dear girl.",
+     "tokens": [
+        {"text":"Cara","lang":"it","lemma":"caro","meaning":"dear","new":false,"pre":"“","post":" "},
+        {"text":"ragazza","lang":"it","lemma":"ragazzo","meaning":"girl","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "Luca is like me.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "He has fallen in love, and he’s afraid.",
+     "tokens": [
+        {"text":"Si","lang":"it","lemma":"si","meaning":"himself","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"innamorato","lang":"it","lemma":"innamorarsi","meaning":"in love","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"phrase":"ha paura: is afraid (he or she “has fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"ha paura: is afraid (he or she “has fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "translation": "And you’ve fallen in love too, and you’re afraid too.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"ti","lang":"it","lemma":"ti","meaning":"you","new":false,"post":" "},
+        {"text":"sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"innamorata","lang":"it","lemma":"innamorarsi","meaning":"in love","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"tu","lang":"it","lemma":"tu","meaning":"you","new":false,"post":" "},
+        {"text":"hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"hai paura: you’re afraid (you “have fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "translation": "If nobody speaks, somebody finds a letter in sixty years.",
+     "tokens": [
+        {"text":"Se","lang":"it","lemma":"se","meaning":"if","new":false,"post":" "},
+        {"text":"nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":", "},
+        {"text":"somebody finds a letter in sixty years","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s20",
+     "translation": "Don’t be like me.",
+     "tokens": [
+        {"text":"Don’t be like me","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s21",
+     "translation": "For me it’s late.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"me","lang":"it","lemma":"mi","meaning":"me","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s22",
+     "translation": "For you two it isn’t late.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s23",
+     "translation": "Courage, Tess!",
+     "tokens": [
+        {"text":"Coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":false,"post":", "},
+        {"text":"Tess","lang":"name","post":"!"}
+       ]
+    },
+    {
+     "id": "p4s24",
+     "translation": "Another bit of courage.”",
+     "check": "Is the second half natural?",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"po’","lang":"it","lemma":"poco","meaning":"bit","new":false,"extra":true,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "When Tess gets home it’s late. She is quiet on the stairs, but Aunt Rosa doesn’t wake up. You can hear the rain.\nShe sits down at the window. On the table there is a small green notebook, and in it, somewhere near the middle, there are nine words that she has never been able to read.\n“Read it when you know enough,” he said.\nTess opens the notebook.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "When Tess gets home it’s late.",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"torna","lang":"it","lemma":"tornare","meaning":"comes back","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "She is quiet on the stairs, but Aunt Rosa doesn’t wake up.",
+     "tokens": [
+        {"text":"She is quiet on the stairs","lang":"en","post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si sveglia: wakes up","post":" "},
+        {"text":"sveglia","lang":"it","lemma":"svegliarsi","meaning":"wakes up","new":false,"phrase":"si sveglia: wakes up","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "You can hear the rain.",
+     "tokens": [
+        {"text":"Si","lang":"it","lemma":"si","meaning":"himself","new":false,"post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pioggia","lang":"it","lemma":"pioggia","meaning":"rain","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "She sits down at the window.",
+     "tokens": [
+        {"text":"Si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"siede","lang":"it","lemma":"sedersi","meaning":"sits down","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "On the table there is a small green notebook, and in it, somewhere near the middle, there are nine words that she has never been able to read.",
+     "tokens": [
+        {"text":"On the table there is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"piccolo","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"verde","lang":"it","lemma":"verde","meaning":"green","new":false,"post":", "},
+        {"text":"and in it, somewhere near the middle, there are nine words that she has never been able to read","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "“Read it when you know enough,” he said.",
+     "tokens": [
+        {"text":"Read it when you know enough,” he said","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "Tess opens the notebook.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"apre","lang":"it","lemma":"aprire","meaning":"opens","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Doing it to yourself",
+  "body": "Some verbs carry a small word that points back to the person: *mi siedo* (I sit down), *ti siedi* (you sit down), *si siede* (he or she sits down). Their base form ends in *-si*: *sedersi*, *fermarsi*, *svegliarsi*.",
+  "examples": [
+   {
+    "sentence": "p1s4",
+    "translation": "Tess sits down near Piero."
+   },
+   {
+    "sentence": "p2s9",
+    "translation": "When you laugh, I stop."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "it",
+   "prompt": "Chi legge la lettera?",
+   "options": [
+    "Piero",
+    "Tess",
+    "Zia Rosa"
+   ],
+   "answer": 1,
+   "promptEn": "Who reads the letter?",
+   "optionsEn": [
+    "Piero",
+    "Tess",
+    "Aunt Rosa"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Cosa voleva Piero?",
+   "options": [
+    "Restare con Elena",
+    "Vendere la barca",
+    "Partire"
+   ],
+   "answer": 0,
+   "promptEn": "What did Piero want?",
+   "optionsEn": [
+    "To stay with Elena",
+    "To sell the boat",
+    "To leave"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Cosa ha fatto Elena quando è tornata?",
+   "options": [
+    "Ha chiamato Piero",
+    "Ha pianto al porto",
+    "Ha comprato una casa"
+   ],
+   "answer": 1,
+   "promptEn": "What did Elena do when she came back?",
+   "optionsEn": [
+    "She called Piero",
+    "She cried at the harbour",
+    "She bought a house"
+   ]
+  }
+ ],
+ "hook": "“Don’t be like me,” Piero says. And Tess reaches for her notebook.",
+ "teaser": "Tomorrow: Tess reads Luca’s sentence. So can you."
+}

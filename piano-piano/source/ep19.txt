@@ -1,0 +1,48 @@
+it: Prima della festa
+en: Before the Festival
+new: festa; paese; preparare; vendere; nessuno; pronto; settimana; contento; mentre; più
+grammar: What's happening right now
+body: For something that is going on at this moment, use *stare* and a word ending in *-ando* or *-endo*: *sto cercando* (I'm looking for), *stai facendo* (you're doing). It's close to the English "-ing".
+hook: There's an envelope on the boatyard door. Someone is buying the yard.
+teaser: Tomorrow: the night of the shooting stars.
+---
+[Questa settimana tutto il paese è in strada]<This week the whole town is out in the street>. [C'è la festa del mare, e nessuno è pronto]<It's the festival of the sea, and nobody is ready>. [Gli uomini portano i tavoli in piazza]<The men are carrying the tables to the square>. [Mentre zia Rosa prepara la cena per tutti]<While Aunt Rosa is preparing dinner for everyone>, the thin orange cat is stealing the fish.
+"§[Noi stiamo preparando la festa]<We're preparing the festival>," shouts Sofia, from the top of a ladder. "[Prepariamo tutto noi]<We're preparing everything ourselves>! [E tu stai guardando il mare! Aiuti o no]<And you're looking at the sea! Are you helping or not>?"
+[Anche Piero aiuta]<Piero is helping too>. [È a casa da una settimana]<He has been home for a week>. [Per il medico è ancora malato, ma è molto contento]<For the doctor he's still ill, but he's very happy>. [Dal suo tavolo chiama tutto il paese]<From his table he calls the whole town>, and gives orders.
+
+[La sera Tess e Luca cercano la lettera]<In the evening Tess and Luca look for the letter>. [Cercano dentro la barca con una piccola luce]<They look inside the boat with a small light>. They find a coin from 1961, and a toy soldier with no head. [Una settimana, e nessuna lettera]<One week, and no letter>.
+"§[Cosa stai facendo]<What are you doing>?" says his voice in the dark.
+"[Sto cercando]<I'm looking>! [E tu]<And you>?"
+"[Io sto pensando{thinking}]<I'm thinking>," says Luca. "[È un lavoro{lavoro:job} anche questo]<That's a job too>."
+It is strange. [Più cercano, più parlano]<The more they search, the more they talk>. [E più parlano, più è facile]<And the more they talk, the easier it is>. [Ma nessuno dei due parla di quella notte in cucina]<But neither of them talks about that night in the kitchen>. [Mi piaci]<I like you> is somewhere in the boat with them, like the letter. They both know that it's there.
+
+"[Alla festa]<To the festival>," Luca says one evening. He says it to a piece of wood. "Are you going with someone?"
+"[Davide invita sempre tutti]<Davide always invites everyone>."
+"[Io non invito nessuno]<I don't invite anyone>." He turns the wood over. "[Ma questa volta]<But this time>... [ti invito io]<I'm inviting you>. [Alla festa. Con me]<To the festival. With me>. [Così]."
+"[Sì]," says Tess, before he has finished.
+"[Sei pronta]<Are you ready>?"
+"[Sono pronta da una settimana]<I've been ready for a week>."
+[Il suo cuore balla]<Her heart is dancing>. It dances much better than Luca does. [Anche lei è contenta]<She's happy too>, all the way down to her blue shoes.
+"[Sei contento]<Are you happy>?" she asks him.
+"[Quasi contento]<Almost happy>," says Luca. But he is smiling at the wood [mentre lavora]<while he works>, and he sands it for twenty minutes, and there is nothing wrong with it.
+
+[Il giorno prima{primo:before} della festa c'è il sole, c'è poco vento, il cielo è blu, e il paese è quasi pronto]<The day before the festival it's sunny, there's little wind, the sky is blue, and the town is almost ready>. [Mentre zia Rosa prepara il pane]<While Aunt Rosa is preparing the bread>, there's singing in the street. [Mentre Tess e Luca vanno al lavoro{lavoro:work}, lei]<While Tess and Luca are walking to work, she> is singing.
+[Poi vedono una lettera, sulla porta]<Then they see a letter, on the door>.
+For one second they both think the same impossible thing. [Ma non è una vecchia lettera]<But it isn't an old letter>. [È nuova e bianca]<It's new and white>.
+[Luca apre la lettera e legge]<Luca opens the letter and reads>. [Poi legge ancora una volta]<Then he reads it one more time>. [Silenzio]. [Tess sente le onde]<Tess hears the waves>.
+"[Vendono]<They're selling>," he says at last. "The land isn't ours. [È del paese, e il paese vende]<It belongs to the town, and the town is selling>."
+"[Perché vendono]<Why are they selling>? [A chi]<To whom>?"
+"[Non c'è un nome]<There's no name>. Someone with [molti soldi]<a lot of money>. We have [tre{three} settimane]<three weeks>. Until the end of August."
+[Ha paura]<He's afraid>. She can hear it. She puts her hand on his arm.
+"[Cosa vendono]<What are they selling>?" she says. "All of it? This whole..." She doesn't even know what to call it. All summer she has called it by an English name.
+"[Tutto]," says Luca. "[Tutto il cantiere. Tutta la mia vita]<The whole boatyard. My whole life>."
+
+[Cantiere].
+"What did you say?" says Tess.
+"[Il cantiere]<The boatyard>." He opens his arms, at the stone walls, at the tools, at the old blue boat. "This. [Questo è il cantiere]<This is the boatyard>. Why?"
+She knows that word. [Lo{lo:it} ricorda]<She remembers it>. She remembers four pages, and a coffee stain, and a small pencil question mark. *Building site*, she wrote.
+[C'è ancora il sole, ma Tess non lo{lo:it} sente più]<The sun is still out, but Tess doesn't feel it any more>.
+---
+QI: Cosa cercano Tess e Luca nella barca? | *La lettera | I soldi | Il pane || What are Tess and Luca looking for in the boat? | The letter | The money | The bread
+QI: Chi invita Tess alla festa? | Davide | *Luca | Piero || Who invites Tess to the festival? | Davide | Luca | Piero
+QI: Cosa capisce Tess alla porta? | Che Luca ha soldi | Che la festa è finita | *Cosa è un cantiere || What does Tess understand at the door? | That Luca has money | That the festival is over | What a "cantiere" is

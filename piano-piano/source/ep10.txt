@@ -1,0 +1,47 @@
+it: Domenica
+en: Sunday
+new: mio; tuo; suo; famiglia; domenica; mangiare; pane; vino; madre; lei; poi
+grammar: Mine, yours, his, hers
+body: *Mio*, *tuo* and *suo* match the thing you own, not the owner: *il mio vino*, *la mia casa*. *Suo* means both "his" and "her". With one close relative, leave out the article: *mia madre*, *tuo fratello*.
+hook: The bread falls from his hands. "Elena?"
+teaser: Tomorrow: the summer of 1965.
+---
+[È domenica]<It's Sunday>. [La domenica]<On Sundays> [zia Rosa non lavora]<Aunt Rosa doesn't work>, and the whole of Porto Sereno smells of tomatoes. Tess is wearing her [verde] dress, because the white one is now two colours.
+"[Dove mangi oggi{today}]<Where are you eating today>?" asks Rosa.
+"[A casa di Luca]<At Luca's house>. He has [un nonno]<a grandfather>."
+"[Sì]. [So chi è suo nonno]<I know who his grandfather is>." Rosa puts a bottle of [vino] into her [mani]. She doesn't let go of it at once. "[Mangia bene]<Eat well>," she says. "[E poi]<And then>... [poi] come home, and we'll talk."
+
+The house is behind the church. [È una casa vecchia, con molti fiori]<It's an old house, with a lot of flowers>. Sofia opens the door before Tess can knock.
+"[Amica mia]<My friend>! [Come stai]<How are you>? [Questa è la mia famiglia]<This is my family>!"
+[La famiglia]<The family> is Luca, in an apron. [Lui]<He> is standing over four pans, and he looks like a man who has been told not to look nervous.
+"[E tua madre]<And your mother>?" Tess asks.
+"[Mia madre lavora a Bari]<My mother works in Bari>," says Sofia. "[Lei mangia a casa]<She eats at home> one [domenica] a month. So [la domenica siamo io, mio fratello e mio nonno]<on Sundays it's me, my brother and my grandfather>. [Il nonno è con i suoi fiori]<Grandpa is with his flowers>. [Ha]<He's> eighty-two [anni], and he never comes when you call. First [mangiamo]."
+
+Luca takes the bottle and reads it.
+"[È il vino di tua zia]<It's your aunt's wine>," he says. "[È buono]<It's good>. [Il vino di tua zia è sempre{always} buono]<Your aunt's wine is always good>." He waits a moment. "[Ma il tuo caffè]<But your coffee>..."
+"[Il mio caffè è molto buono]<My coffee is very good> now!"
+"[Poco{a little} sale]<A little salt>," says Luca, [e poi]<and then> he turns back to his pans. Tess can see from his shoulders that he is pleased with himself.
+
+[Mangiano]<They eat>. [C'è il pane. C'è il vino]<There's bread. There's wine>. There is pasta like small ears, [poi] there is fish, [e poi]<and then> there is more pasta, in case anybody is worried. "[Mangia, mangia]<Eat, eat>!" says Sofia. Luca says nothing. But every time Tess's plate is empty, it is full again.
+"Now, like at school, [in italiano]<in Italian>," Sofia orders. "Tell us who you are!"
+Tess stands up with a piece of [pane] in her [mano]. "§[Il mio nome è Tess]<My name is Tess>. §[Mia madre è in Australia]<My mother is in Australia>. [Mia sorella è]<My sister is>... very tall."
+They clap. Luca says something quickly to Sofia.
+"What did he say?"
+"[Mio fratello]<My brother> says that you have [occhi molto belli]<very beautiful eyes>."
+"[Non è vero]<That's not true>!" says Luca at once.
+Sofia puts down her [vino]. "Interesting," she says. "[Mio fratello non parla inglese]<My brother doesn't speak English>. [Ma lui]<But he> understood that."
+[Luca mangia il suo pane]<Luca eats his bread>. [Lui]<He> eats it with great attention, and his ears are red.
+
+[La famiglia di Tess]<Tess's family> eats in front of the news. Nobody shouts, and nobody steals food from your plate. [Sua madre]<Her mother> puts the sauce in a special dish. [Qui la famiglia è piccola]<Here the family is small>, and it sounds like a football match. Tess is so happy that she almost forgets the [foto] in her bag. [Poi]<Then> she remembers it.
+
+[Poi]<Then> the garden door opens.
+[È un uomo vecchio e molto grande]<It's a very big old man>, with white hair, and the sun is behind him. [Nelle sue mani]<In his hands> he has [il pane]<the bread> for the table.
+"[Nonno]<Grandpa>!" says Sofia. "[Questa è la mia amica]<This is my friend>. [Lei è]<She is>..."
+[Ma lui guarda Tess]<But he is looking at Tess>. The light is on her face, and her hair has come loose. [Lui guarda i suoi occhi, il suo sorriso]<He looks at her eyes, her smile>. Slowly, she stops smiling.
+[Il pane]<The bread> falls from [le sue mani]<his hands> and rolls away under the table. Nobody moves.
+The old man reaches for the back of a chair. For a moment he looks [giovane], and terrified. [Lui guarda lei, e lei guarda lui]<He looks at her, and she looks at him>.
+"Elena?" he says.
+---
+Q: What is Luca doing when Tess arrives? | *Cooking lunch | Painting | Sleeping in the garden
+Q: How does Sofia know that Luca understands English? | He reads English books | *He answers before she translates | Piero told her
+Q: Why does the old man drop the bread? | It's too hot | He's angry with Luca | *He thinks Tess is Elena

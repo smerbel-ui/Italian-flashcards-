@@ -1,0 +1,64 @@
+it: La notte
+en: The Night
+new: sentire; dormire; aprire; finire; notte; stella; cuore; voce; niente; silenzio; così
+grammar: Verbs in -ire
+body: Verbs in *-ire* take *-o*, *-i*, *-e*, like the *-ere* verbs: *sento, senti, sente*. Some of them add *-isc-* in the middle: *capisco, capisci, capisce*, and *finisco, finisci, finisce*.
+hook: He leans closer. Then a searchlight hits them both.
+teaser: Tomorrow: dinner with the hero of the week.
+---
+[È notte. Non c'è vento, non ci sono onde]<It's night. There's no wind, there are no waves>. [Nel cielo ci sono le stelle, molte stelle]<In the sky there are stars, so many stars>, more than Tess has ever seen.
+"[Così]," says Tess.
+"[Così]," says Luca.
+[Silenzio].
+"[Dove siamo]<Where are we>? [Chi sa che siamo qui]<Who knows that we're here>?"
+"[Tua zia]<Your aunt>. [Lei sa sempre tutto]<She always knows everything>."
+He gives her his jacket. "[E tu]<And you>?" she asks.
+"[Non fa niente]<It doesn't matter>." But she can hear his teeth. So Tess moves next to him. [Adesso sono vicini, molto vicini, e c'è una giacca per due]<Now they are close, very close, and there's one jacket for two>.
+
+In the pocket there are some biscuits. He had to [comprare] them [al mercato]<at the market> for Sofia.
+[Mangiano insieme, in silenzio]<They eat together, in silence>.
+"[È come la domenica in famiglia]<It's like Sunday with the family>," says Luca. "[Ma senza il pane e il vino]<But without the bread and the wine>."
+[Poi guarda le stelle e racconta]<Then he looks at the stars and tells stories>. [C'è una storia per questa stella, e una storia per quella]<There's a story for this star, and a story for that one>. He uses the old words of the fishermen.
+"§[Non capisco niente]<I don't understand anything>," says Tess happily.
+
+In the dark it is easier to talk.
+"[Adesso fai una domanda]<Now ask a question>," says Luca. "[Una domanda vera]<A real question>."
+"[Perché sei ancora qui]<Why are you still here>? [Tua madre è a Bari. I tuoi amici sono lontani]<Your mother is in Bari. Your friends are far away>."
+He is quiet for so long that she thinks he hasn't understood.
+"[Ricordo un'estate]<I remember one summer>," he says. [Apre e chiude la mano]<He opens and closes his hand>. Then he goes on, in English. "My father sold his boat, and he went to Germany. [Mia madre]<My mother> cried for a week. I think she cried for the boat. So I thought, somebody should stay. Somebody should look after one thing, and not go [lontano]."
+Tess turns her head very slowly.
+"Luca. You speak English."
+"[No]."
+"You speak *very good* English!"
+"I worked in Dublin for one year. You never asked."
+"It was the first thing I asked you! [La prima{primo:first} volta]<The first time>!"
+"[Sì]," he says. "[Ma quando tu parli italiano, io sento]<But when you speak Italian, I hear>..." [E non finisce]<And he doesn't finish>.
+"[Finisci]<Finish>!"
+"[Io non finisco sempre le mie storie]<I don't always finish my stories>," says Luca.
+
+[Tess sente la sua voce, e sente il mare]<Tess hears his voice, and she hears the sea>.
+"[E tu]<And you>?" he says. "[Di cosa hai paura]<What are you afraid of>?"
+"There's a job waiting for me, in September. [La mia famiglia]<My family> is so happy about it. [E io non sento niente]<And I feel nothing>." She has never said the next part aloud, in any language. "I don't want it."
+[Le stelle sono ancora nel cielo]<The stars are still in the sky>.
+"[Vedi]<You see>?" says Luca gently. "[Non è niente]<It's nothing>. [Oggi hai paura, domani{tomorrow} c'è il sole]<Today you're afraid, tomorrow the sun is out>."
+"[Senti il mio cuore]<Can you hear my heart>?" says Tess. "[Io sento il mio cuore]<I can hear my heart>."
+"[Il cuore fa così%%Meant to be a little poetic. Does it sound right?%%]<The heart does that>," says Luca, "[quando apri una porta]<when you open a door>."
+
+[La notte è grande. Loro sono piccoli]<The night is big. They are small>.
+"[Dormi]<Are you asleep>?" she whispers.
+"[Sì]. [Dormo molto bene]<I'm sleeping very well>."
+"[Io non dormo]<I'm not sleeping>."
+"[No, tu non dormi]<No, you're not sleeping>. §[Sento la tua voce]<I hear your voice>. [Mi{mi:to me} piace{piacere:is pleasing} la tua voce nel silenzio]<I like your voice in the silence>."
+She laughs. He turns to look at her, and he is so close that she can feel the warmth of his face.
+"[Apri la mano]<Open your hand>," he says.
+[Tess apre la mano]<Tess opens her hand>, and he puts the last biscuit in it. She doesn't eat it. She doesn't move at all. [Nel silenzio della notte Tess sente un cuore, ma non sa di chi è]<In the silence of the night Tess hears a heart, but she doesn't know whose it is>.
+"Tess," he says. [È una domanda]<It's a question>.
+[Sì], she thinks. [Sì].
+
+And then everything is white. [La notte finisce così]<The night ends like this>, in one second, in a huge hard light.
+[Una voce]<A voice> comes across the water, cheerful and wide awake, in perfect English.
+"Good evening!" calls Davide. "Does anybody need a lift?"
+---
+Q: What does Tess find out about Luca? | He can't swim | *He speaks very good English | He is moving to Milan
+Q: Why did Luca stay in Porto Sereno? | *He thought somebody should stay | He hates cities | Piero made him promise
+Q: What does Tess say aloud for the first time? | That she misses home | That she's in love | *That she doesn't want the job

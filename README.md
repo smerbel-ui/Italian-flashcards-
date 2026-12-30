@@ -8,6 +8,10 @@ A small, offline-friendly study site for two Italian learners:
 | **Mazzo A1** (`#a1`) | A1 | 130 cards: greetings, courtesy, survival phrases, question words, numbers, time, family, food, places, first verbs, adjectives & colours. |
 | **La mia grammatica** (`#grammatica`) | A1 | A pocket grammar book in 11 chapters: pronunciation, pronouns & *tu/Lei*, *essere* & *avere*, regular verbs, 12 key irregular verbs, reflexives, *piacere*, negation & questions, articles, a first look at the *passato prossimo*, and a conjugation drill. |
 
+## Piano Piano
+
+[**Piano Piano**](piano-piano/README.md) is a separate app in this repository: a 30-episode love story that teaches Italian from zero. Its guide covers running it, putting it online and adding it to a phone.
+
 ## Using it
 
 Open `index.html` in any browser (no build step needed).

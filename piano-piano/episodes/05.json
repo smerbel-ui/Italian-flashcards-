@@ -1,0 +1,1160 @@
+{
+ "schemaVersion": 1,
+ "episode": 5,
+ "title": {
+  "it": "Piano piano",
+  "en": "Little by Little"
+ },
+ "newWords": [
+  {
+   "lemma": "non",
+   "pos": "word",
+   "meaning": "not"
+  },
+  {
+   "lemma": "capire",
+   "pos": "verb",
+   "meaning": "to understand"
+  },
+  {
+   "lemma": "io",
+   "pos": "word",
+   "meaning": "I"
+  },
+  {
+   "lemma": "tu",
+   "pos": "word",
+   "meaning": "you"
+  },
+  {
+   "lemma": "parlare",
+   "pos": "verb",
+   "meaning": "to speak"
+  },
+  {
+   "lemma": "italiano",
+   "pos": "noun",
+   "meaning": "Italian"
+  },
+  {
+   "lemma": "inglese",
+   "pos": "noun",
+   "meaning": "English"
+  },
+  {
+   "lemma": "parola",
+   "pos": "noun",
+   "meaning": "word"
+  },
+  {
+   "lemma": "piano",
+   "pos": "word",
+   "meaning": "slowly, softly"
+  },
+  {
+   "lemma": "qui",
+   "pos": "word",
+   "meaning": "here"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "“Take him a coffee,” says Aunt Rosa on Friday. “And a croissant. And the face of a person who is sorry.”\n“I’ve said sorry a hundred times.”\n“You haven’t said it with food.” Rosa puts a little paper packet on the tray. “Look. Sugar. I tried it myself. Twice.”",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "“Take him a coffee,” says Aunt Rosa on Friday.",
+     "tokens": [
+        {"text":"Take him","lang":"en","pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"on Friday","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "“And a croissant.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "And the face of a person who is sorry.”",
+     "tokens": [
+        {"text":"And the face of a person who is sorry","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“I’ve said sorry a hundred times.”",
+     "tokens": [
+        {"text":"I’ve said","lang":"en","pre":"“","post":" "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":" "},
+        {"text":"a hundred times","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“You haven’t said it with food.”",
+     "tokens": [
+        {"text":"You haven’t said it with food","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "Rosa puts a little paper packet on the tray.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"puts a little paper packet on the tray","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "translation": "“Look.",
+     "tokens": [
+        {"text":"Look","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "Sugar.",
+     "tokens": [
+        {"text":"Zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "I tried it myself.",
+     "tokens": [
+        {"text":"I tried it myself","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "Twice.”",
+     "tokens": [
+        {"text":"Twice","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "The boatyard is a long stone shed at the end of the harbour, open to the sea on one side. Luca is on his knees beside the blue boat.\n“Good morning,” says Tess. She holds out the tray. “Please. A coffee and a croissant. It isn’t salt.”\nHe looks at the cup for quite a long time. He opens the packet, and he puts one finger in the sugar and tries it. Only then does he drink.\n“It isn’t salt,” he agrees. “It’s good. Thank you.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "The boatyard is a long stone shed at the end of the harbour, open to the sea on one side.",
+     "tokens": [
+        {"text":"The boatyard is a long stone shed at the end of","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":", "},
+        {"text":"open to the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"on one side","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Luca is on his knees beside the blue boat.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"is on his knees beside","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Good morning,” says Tess.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "She holds out the tray.",
+     "tokens": [
+        {"text":"She holds out the tray","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "“Please.",
+     "tokens": [
+        {"text":"Per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "A coffee and a croissant.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "It isn’t salt.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":true,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "newLine": true,
+     "translation": "He looks at the cup for quite a long time.",
+     "tokens": [
+        {"text":"He looks at the cup for quite a long time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "He opens the packet, and he puts one finger in the sugar and tries it.",
+     "tokens": [
+        {"text":"He opens the packet, and he puts one finger in","lang":"en","post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"zucchero","lang":"it","lemma":"zucchero","meaning":"sugar","new":false,"post":" "},
+        {"text":"and tries it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "Only then does he drink.",
+     "tokens": [
+        {"text":"Only then does he drink","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "“It isn’t salt,” he agrees.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":",” "},
+        {"text":"he agrees","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "“It’s good.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "Thank you.”",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "After that there is a silence, with waves in it.\n“Do you speak English?” asks Tess.\n“No. I speak Italian. You speak English.”\n“Yes, yes. I don’t speak Italian.”\n“You speak Italian,” says Luca. “You speak… a little.”\n“I? No!” She holds up six fingers. “I have… six words.”\nHe seems to think about this. Then he puts down the cup and points.\n“Boat,” he says.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "After that there is a silence, with waves in it.",
+     "tokens": [
+        {"text":"After that there is a silence, with waves in it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "“Do you speak English?” asks Tess.",
+     "tokens": [
+        {"text":"Parli","lang":"it","lemma":"parlare","meaning":"you speak","new":true,"pre":"“","post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":true,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "newLine": true,
+     "translation": "“No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "I speak Italian.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":true,"post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "You speak English.”",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":true,"post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“Yes, yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "I don’t speak Italian.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "“You speak Italian,” says Luca.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "“You speak… a little.”",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":"… "},
+        {"text":"a little","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "newLine": true,
+     "translation": "“I?",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "No!”",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "She holds up six fingers.",
+     "tokens": [
+        {"text":"She holds up six fingers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "“I have… six words.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":"… "},
+        {"text":"six","lang":"en","post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "newLine": true,
+     "translation": "He seems to think about this.",
+     "tokens": [
+        {"text":"He seems to think about this","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "Then he puts down the cup and points.",
+     "tokens": [
+        {"text":"Then he puts down the cup and points","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "newLine": true,
+     "translation": "“Boat,” he says.",
+     "tokens": [
+        {"text":"Barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "So it becomes a game. A word for a word. Boat, boat. He says it like “bot”.\n“Is that English?” asks Tess.\n“It’s English,” says Luca calmly. “Bot.”\nWater, water. Sea, sea. House, house. Friend, friend. Sister, sister. He makes a face at that one. Neither of them says salt.\nHe learns fast. He learns very fast, thinks Tess, for a man who doesn’t speak English.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "So it becomes a game.",
+     "tokens": [
+        {"text":"So it becomes a game","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "A word for a word.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"for","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "Boat, boat.",
+     "tokens": [
+        {"text":"Barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"boat","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "He says it like “bot”.",
+     "tokens": [
+        {"text":"He says it like “bot","lang":"en","post":"”."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "newLine": true,
+     "translation": "“Is that English?” asks Tess.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is it","new":false,"pre":"“","post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "“It’s English,” says Luca calmly.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"calmly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "“Bot.”",
+     "tokens": [
+        {"text":"Bot","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "Water, water.",
+     "tokens": [
+        {"text":"Acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":", "},
+        {"text":"water","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "Sea, sea.",
+     "tokens": [
+        {"text":"Mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":", "},
+        {"text":"sea","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "House, house.",
+     "tokens": [
+        {"text":"Casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":", "},
+        {"text":"house","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "Friend, friend.",
+     "tokens": [
+        {"text":"Amico","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":", "},
+        {"text":"friend","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "Sister, sister.",
+     "tokens": [
+        {"text":"Sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":", "},
+        {"text":"sister","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "He makes a face at that one.",
+     "tokens": [
+        {"text":"He makes a face at that one","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "Neither of them says salt.",
+     "tokens": [
+        {"text":"Neither of them says","lang":"en","post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "newLine": true,
+     "translation": "He learns fast.",
+     "tokens": [
+        {"text":"He learns fast","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "He learns very fast, thinks Tess, for a man who doesn’t speak English.",
+     "tokens": [
+        {"text":"He learns very fast, thinks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"for a man who","lang":"en","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Then he says something long.\n“I don’t understand,” says Tess.\n“You don’t understand?”\n“No, sorry. I don’t understand. You need to to speak… slow.”\nHe tries again, with his hands. The boat. The pale shape in the paint. Tess. He rubs his fingers together. Boat, paint, money. Oh.\nHer heart sinks. “I understand. But I don’t have…” She turns out her pockets. There is a hair clip and half a croissant. “I have a croissant.”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Then he says something long.",
+     "tokens": [
+        {"text":"Then he says something long","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "newLine": true,
+     "translation": "“I don’t understand,” says Tess.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":true,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "newLine": true,
+     "translation": "“You don’t understand?”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"capisci","lang":"it","lemma":"capire","meaning":"you understand","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“No, sorry.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "I don’t understand.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "You need to to speak… slow.”",
+     "tokens": [
+        {"text":"You need to","lang":"en","post":" "},
+        {"text":"parlare","lang":"it","lemma":"parlare","meaning":"to speak","new":false,"post":"… "},
+        {"text":"slow","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "He tries again, with his hands.",
+     "tokens": [
+        {"text":"He tries again, with his hands","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "The boat.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "The pale shape in the paint.",
+     "tokens": [
+        {"text":"The pale shape in the paint","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "Tess.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "He rubs his fingers together.",
+     "tokens": [
+        {"text":"He rubs his fingers together","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "Boat, paint, money.",
+     "tokens": [
+        {"text":"Boat, paint, money","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "Oh.",
+     "tokens": [
+        {"text":"Oh","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "newLine": true,
+     "translation": "Her heart sinks.",
+     "tokens": [
+        {"text":"Her heart sinks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "“I understand.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "But I don’t have…”",
+     "tokens": [
+        {"text":"But","lang":"en","post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "translation": "She turns out her pockets.",
+     "tokens": [
+        {"text":"She turns out her pockets","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s18",
+     "translation": "There is a hair clip and half a croissant.",
+     "tokens": [
+        {"text":"There is a hair clip and half","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s19",
+     "translation": "“I have a croissant.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Luca studies the half Italian croissant. Then he puts a square of sandpaper in her hand.\n“You,” he says. “Here.” He points at the side of the boat.\n“I? Here?”\n“You, here.”\nAll right. Tess thinks of a desk and a plastic name badge, and she attacks. Dust flies. After one minute Luca makes the noise of a man in pain.\n“No, no, no! Slowly!”\n“Piano? Like the music? I don’t understand.”",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Luca studies the half Italian croissant.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"studies the half","lang":"en","post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "Then he puts a square of sandpaper in her hand.",
+     "tokens": [
+        {"text":"Then he puts a square of sandpaper in her hand","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "newLine": true,
+     "translation": "“You,” he says.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "“Here.”",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":true,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "He points at the side of the boat.",
+     "tokens": [
+        {"text":"He points at the side of","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“I?",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "Here?”",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "“You, here.”",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":", "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "newLine": true,
+     "translation": "All right.",
+     "tokens": [
+        {"text":"All right","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "Tess thinks of a desk and a plastic name badge, and she attacks.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"thinks of a desk and a plastic name badge, and she attacks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "translation": "Dust flies.",
+     "tokens": [
+        {"text":"Dust flies","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "After one minute Luca makes the noise of a man in pain.",
+     "tokens": [
+        {"text":"After one minute","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"makes the noise of a man in pain","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“No, no, no!",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":", "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "translation": "Slowly!”",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":true,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "newLine": true,
+     "translation": "“Piano?",
+     "tokens": [
+        {"text":"Piano","lang":"en","pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "translation": "Like the music?",
+     "tokens": [
+        {"text":"Like the music","lang":"en","post":"?"}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "translation": "I don’t understand.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "He puts his hand flat on top of hers. It is warm, and rough, and quite blue. He moves her hand along the wood, slowly, the way you would stroke a cat that might change its mind.\n“Slowly,” he says. “Slowly, little by little.”\nOh. Slowly. It means slowly. It means gently. Something in her shoulders that has been tight since Perth begins to let go.\nHe takes his hand away, one second later than he needs to.",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "He puts his hand flat on top of hers.",
+     "tokens": [
+        {"text":"He puts his hand flat on top of hers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "It is warm, and rough, and quite blue.",
+     "tokens": [
+        {"text":"It is warm, and rough, and quite","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "translation": "He moves her hand along the wood, slowly, the way you would stroke a cat that might change its mind.",
+     "tokens": [
+        {"text":"He moves her hand along the wood, slowly, the way you would stroke a cat that might change its mind","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "newLine": true,
+     "translation": "“Slowly,” he says.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "“Slowly, little by little.”",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","pre":"“","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":".”"}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "newLine": true,
+     "translation": "Oh.",
+     "tokens": [
+        {"text":"Oh","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "translation": "Slowly.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "translation": "It means slowly.",
+     "tokens": [
+        {"text":"It means slowly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "translation": "It means gently.",
+     "tokens": [
+        {"text":"It means gently","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s10",
+     "translation": "Something in her shoulders that has been tight since Perth begins to let go.",
+     "tokens": [
+        {"text":"Something in her shoulders that has been tight since","lang":"en","post":" "},
+        {"text":"Perth","lang":"name","post":" "},
+        {"text":"begins to let go","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s11",
+     "newLine": true,
+     "translation": "He takes his hand away, one second later than he needs to.",
+     "tokens": [
+        {"text":"He takes his hand away, one second later than he needs to","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "They work. The light moves across the sea. Little by little, a small patch of wood appears, as smooth as the inside of a shell.\n“Very good,” says Luca, and he doesn’t even look up. Tess is ridiculously proud.\nWhen the church bell rings, he takes back the sandpaper. He holds up one finger and points at the clock. One hour. He points at the floor. “Here.” Then he draws a circle in the air, like the sun going round, and another one.\n“One hour a day,” says Tess slowly. “Until I have paid for the paint.”\n“I don’t understand,” says Luca. “I speak Italian. I don’t speak English.”\nBut he has turned back to the boat a little too quickly, and she is almost sure that he understood every word.",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "They work.",
+     "tokens": [
+        {"text":"They work","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "The light moves across the sea.",
+     "tokens": [
+        {"text":"The light moves across the","lang":"en","post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "translation": "Little by little, a small patch of wood appears, as smooth as the inside of a shell.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":", "},
+        {"text":"a small patch of wood appears, as smooth as the inside of a shell","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "newLine": true,
+     "translation": "“Very good,” says Luca, and he doesn’t even look up.",
+     "tokens": [
+        {"text":"Molto","lang":"it","lemma":"molto","meaning":"very","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"and he doesn’t even look up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "translation": "Tess is ridiculously proud.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is ridiculously proud","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "newLine": true,
+     "translation": "When the church bell rings, he takes back the sandpaper.",
+     "tokens": [
+        {"text":"When the church bell rings, he takes back the sandpaper","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "translation": "He holds up one finger and points at the clock.",
+     "tokens": [
+        {"text":"He holds up one finger and points at the clock","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "translation": "One hour.",
+     "tokens": [
+        {"text":"One hour","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s9",
+     "translation": "He points at the floor.",
+     "tokens": [
+        {"text":"He points at the floor","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s10",
+     "translation": "“Here.”",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s11",
+     "translation": "Then he draws a circle in the air, like the sun going round, and another one.",
+     "tokens": [
+        {"text":"Then he draws a circle in the air, like the sun going round, and another one","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s12",
+     "newLine": true,
+     "translation": "“One hour a day,” says Tess slowly.",
+     "tokens": [
+        {"text":"One hour a day,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"slowly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s13",
+     "translation": "“Until I have paid for the paint.”",
+     "tokens": [
+        {"text":"Until I have paid for the paint","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s14",
+     "newLine": true,
+     "translation": "“I don’t understand,” says Luca.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p8s15",
+     "translation": "“I speak Italian.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s16",
+     "translation": "I don’t speak English.”",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p8s17",
+     "newLine": true,
+     "translation": "But he has turned back to the boat a little too quickly, and she is almost sure that he understood every word.",
+     "tokens": [
+        {"text":"But he has turned back to","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"a little too quickly, and she is almost sure that he understood every","lang":"en","post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Saying no with non",
+  "body": "To make a sentence negative, put *non* in front of the verb. There is no “do” or “does” to worry about: *parlo* is “I speak”, *non parlo* is “I don’t speak”. You only need *io* and *tu* when you want to stress who.",
+  "examples": [
+   {
+    "sentence": "p3s7",
+    "translation": "I don’t speak Italian.”"
+   },
+   {
+    "sentence": "p5s2",
+    "translation": "“I don’t understand,” says Tess."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What does Luca do before he drinks the coffee?",
+   "options": [
+    "He smells it",
+    "He tastes the sugar",
+    "He gives it to a cat"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does “piano” mean when Luca says it?",
+   "options": [
+    "A musical instrument",
+    "Louder",
+    "Slowly, gently"
+   ],
+   "answer": 2
+  },
+  {
+   "lang": "en",
+   "prompt": "How will Tess pay for the paint?",
+   "options": [
+    "By working one hour a day",
+    "With her plane ticket",
+    "With free coffee"
+   ],
+   "answer": 0
+  }
+ ],
+ "hook": "One hour a day, until the paint is paid for. And he understood every word she said.",
+ "teaser": "Tomorrow: sore hands, old paint, and something hidden underneath it."
+}

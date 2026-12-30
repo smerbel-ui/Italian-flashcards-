@@ -1,0 +1,44 @@
+it: Partito
+en: Gone
+new: venire; tornare; arrivare; uscire; partire; triste; piangere; senza; colpa; solo
+grammar: The past with essere
+body: Verbs of coming and going make their past with *essere*, not *avere*: *è partito*, *sono venuta*. The ending matches the person: *Luca è partito*, but *Tess è partita*.
+hook: There's a knock at the door. It isn't Luca.
+teaser: Tomorrow: Tess is angry in perfect Italian, and Sofia brings a key.
+---
+§[Luca è partito]<Luca has left>.
+[È partito di notte, senza una parola]<He left at night, without a word>. [È andato a lavorare in un altro porto]<He has gone to work in another harbour>. [Tess chiama, chiama ancora]<Tess calls, and calls again>, but his phone is off. [Alle sette la porta del bar resta{stays} chiusa]<At seven the café door stays closed>. Tess makes a [caffè] for nobody, and then she drinks it herself, [senza zucchero]<without sugar>.
+She used up a wish on it last night. [Un desiderio piccolo: torna]<A small wish: come back>.
+"[Quando torna]<When is he coming back>?" she asks. "[Domani? O mai]<Tomorrow? Or never>?"
+"[Non lo{lo:it} so]<I don't know>," says Sofia. She puts down the cups as if they were stones.
+"Sofia, [io]<I>..."
+"[Non oggi]<Not today>. [Ho creduto in te]<I believed in you>."
+
+[Di chi è la colpa? Il paese è piccolo, e tutti sanno tutto]<Whose fault is it? The town is small, and everybody knows everything>. [Il bar è triste. Quasi nessuno viene]<The café is sad. Almost nobody comes>. The man with the hat [è arrivato, ha mangiato il suo cornetto e poi è uscito senza un sorriso]<arrived, ate his croissant, and then went out without a smile>. That is the worst one.
+[Tess va in cucina e piange]<Tess goes into the kitchen and cries>. [Piange come la pioggia, senza musica]<She cries like the rain, with no music>, into the washing-up.
+"[È colpa mia, zia]<It's my fault, Aunt Rosa>."
+"[Sì. È colpa tua]<Yes. It's your fault>," says Rosa. "[Ma non è solo colpa tua]<But it isn't only your fault>." She turns the sign on the door. [Il bar è chiuso]<The café is closed>. In twenty-six years, [non è mai chiuso]<it's never closed>.
+
+"[Ti invito a cena]<I'm inviting you to dinner>," she says. [Porta{portare:brings} il pane al tavolo, vicino alla finestra]<She brings the bread to the table, near the window>. [E poi racconta]<And then she tells a story>.
+"§[Sono venuta per un'estate]<I came for one summer>," she says. "[Sono arrivata sola, come te]<I arrived alone, like you>. [Poi ho trovato un uomo con una barca]<Then I found a man with a boat>. It's always a man with a boat. I stayed for him. [Dopo due anni un bacio, ed è uscito a comprare il pane. Non è più tornato]<After two years, a kiss, and he went out to buy bread. He never came back>."
+"[Davvero, zia]<Really, Aunt Rosa>? [E tu]<And you>?"
+"[Io ho pianto per una settimana]<I cried for a week>. [Poi sono quasi partita]<Then I almost left>. [Sono uscita sulla strada]<I went out onto the road>, with my suitcase. And I looked back, and I saw this place, with its broken [finestra]. [E ho capito una cosa]<And I understood something>. [Non ero triste per lui]<I wasn't sad about him>. I was sad because I wanted to mend that window. [E sono ancora qui. È la mia vita, e mi piace]<And I'm still here. It's my life, and I like it>."
+She pushes the [pane] across the table.
+"I stayed for a man. Then I stayed for me. [Solo una]<Only one> of those was a good reason. [E tu, Tess? Parti? O resti? Cosa vuoi]<And you, Tess? Are you leaving? Or staying? What do you want>?"
+"[Non lo{lo:it} so]<I don't know>."
+"[Bene. Pensa]<Good. Think>," says Rosa. "[Non è facile, ma è il tuo lavoro{lavoro:job}]<It isn't easy, but it's your job>."
+
+They eat. After a while Rosa puts down her spoon. There is something else.
+"[Mia madre è tornata qui, una volta]<My mother came back here, once>," she says. "[È venuta con me]<She came with me>. [È arrivata al porto, ha guardato il mare]<She got to the harbour, she looked at the sea>, [e ha pianto]<and she cried>. [Io ho fatto molte domande. Lei non ha mai parlato]<I asked a lot of questions. She never spoke>. And at the end, [quando era malata, in ospedale]<when she was ill, in the hospital>, she forgot all her English. [Ha detto al medico]<She said to the doctor>: [la barca è blu]<the boat is blue>. She said it again and again. We thought it was the medicine."
+Tess can't speak.
+"So when you came home that day," says Rosa, "in that dress..."
+They sit there, [in silenzio, due donne tristi]<in silence, two sad women>. And Tess is still sad, [ma non è sola]<but she isn't alone>.
+
+[È notte]<It's night>. Then there are steps [sulla strada]<on the street>, and three knocks at the door.
+[È arrivato! È tornato]<He's here! He's back>! [Tess esce dalla cucina, quasi balla]<Tess goes out of the kitchen, she's almost dancing>. [Apre la porta]<She opens the door>.
+[Non è Luca]<It isn't Luca>.
+[È Davide]<It's Davide>. [È venuto solo, è triste, e per la prima{primo:first} volta è senza il suo sorriso]<He has come alone, he's sad, and for the first time he's without his smile>.
+---
+QI: Dov'è Luca? | In ospedale | *In un altro porto | Al bar || Where is Luca? | In hospital | In another harbour | At the café
+QI: Perché zia Rosa è ancora a Porto Sereno? | *Perché le piace la sua vita qui | Per un uomo | Per sua madre || Why is Aunt Rosa still in Porto Sereno? | Because she likes her life here | For a man | For her mother
+QI: Chi arriva di notte? | Luca | Sofia | *Davide || Who arrives at night? | Luca | Sofia | Davide

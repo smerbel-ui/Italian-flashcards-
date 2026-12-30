@@ -1,0 +1,1014 @@
+{
+ "schemaVersion": 1,
+ "episode": 15,
+ "title": {
+  "it": "La cena",
+  "en": "Dinner"
+ },
+ "newWords": [
+  {
+   "lemma": "da",
+   "pos": "word",
+   "meaning": "from, by"
+  },
+  {
+   "lemma": "su",
+   "pos": "word",
+   "meaning": "on"
+  },
+  {
+   "lemma": "piazza",
+   "pos": "noun",
+   "meaning": "square"
+  },
+  {
+   "lemma": "strada",
+   "pos": "noun",
+   "meaning": "street, road"
+  },
+  {
+   "lemma": "cena",
+   "pos": "noun",
+   "meaning": "dinner"
+  },
+  {
+   "lemma": "tavolo",
+   "pos": "noun",
+   "meaning": "table"
+  },
+  {
+   "lemma": "porta",
+   "pos": "noun",
+   "meaning": "door"
+  },
+  {
+   "lemma": "finestra",
+   "pos": "noun",
+   "meaning": "window"
+  },
+  {
+   "lemma": "dopo",
+   "pos": "word",
+   "meaning": "after, later"
+  },
+  {
+   "lemma": "invitare",
+   "pos": "verb",
+   "meaning": "to invite"
+  },
+  {
+   "lemma": "quello",
+   "pos": "word",
+   "meaning": "that"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "After that night everyone knows the story. On Sunday, in the café, Davide tells it. “Do you remember that night? Do you remember the waves?” There were no waves. But when Davide tells it, the waves are always big.\nAt seven Luca has his coffee, as always. He looks at the table. She looks at the window. They are very polite, like two people carrying something big through a small door.\n“That night,” says Tess, “I left my jacket on your boat.”\n“Yes,” says Luca. “After.” And he goes.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "After that night everyone knows the story.",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":true,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":true,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":" "},
+        {"text":"sanno","lang":"it","lemma":"sapere","meaning":"know","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"storia","lang":"it","lemma":"storia","meaning":"story","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "On Sunday, in the café, Davide tells it.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":", "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"bar","lang":"it","lemma":"bar","meaning":"café","new":false,"extra":true,"post":", "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "“Do you remember that night?",
+     "tokens": [
+        {"text":"Ricordate","lang":"it","lemma":"ricordare","meaning":"you remember","new":false,"pre":"“","post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "Do you remember the waves?”",
+     "tokens": [
+        {"text":"Ricordate","lang":"it","lemma":"ricordare","meaning":"you remember","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"onde","lang":"it","lemma":"onda","meaning":"waves","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "There were no waves.",
+     "tokens": [
+        {"text":"There were no waves","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "But when Davide tells it, the waves are always big.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"racconta","lang":"it","lemma":"raccontare","meaning":"tells","new":false,"post":", "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"onde","lang":"it","lemma":"onda","meaning":"waves","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "At seven Luca has his coffee, as always.",
+     "tokens": [
+        {"text":"At seven","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"has his","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":", "},
+        {"text":"as always","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "He looks at the table.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "She looks at the window.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "They are very polite, like two people carrying something big through a small door.",
+     "tokens": [
+        {"text":"They are very polite, like two people carrying something big through a small","lang":"en","post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "newLine": true,
+     "translation": "“That night,” says Tess, “I left my jacket on your boat.”",
+     "tokens": [
+        {"text":"Quella","lang":"it","lemma":"quello","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"I left my jacket on your boat","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "newLine": true,
+     "translation": "“Yes,” says Luca.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s13",
+     "translation": "“After.”",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s14",
+     "translation": "And he goes.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "After Luca there’s Davide. He has a flower for Aunt Rosa and a smile for everyone.\n“Tess, I’m inviting you to dinner,” he says. “Today, in the square. After a rescue there must be a dinner. It’s the law of the sea.”\nHe is funny. He is kind to old ladies. There is no reason in the world to say no.\n“Davide is inviting Tess to dinner,” Aunt Rosa tells the coffee machine, when he has gone. “That boy invites everyone. That boy has very clean shoes.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "After Luca there’s Davide.",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "He has a flower for Aunt Rosa and a smile for everyone.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Tess, I’m inviting you to dinner,” he says.",
+     "tokens": [
+        {"text":"Tess","lang":"name","pre":"“","post":", "},
+        {"text":"ti","lang":"it","lemma":"ti","meaning":"you","new":false,"extra":true,"post":" "},
+        {"text":"invito","lang":"it","lemma":"invitare","meaning":"I invite","new":true,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":true,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "“Today, in the square.",
+     "tokens": [
+        {"text":"Oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"pre":"“","post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "After a rescue there must be a dinner.",
+     "tokens": [
+        {"text":"After a rescue there must be","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "It’s the law of the sea.”",
+     "tokens": [
+        {"text":"It’s the law of the sea","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "newLine": true,
+     "translation": "He is funny.",
+     "tokens": [
+        {"text":"He is funny","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "He is kind to old ladies.",
+     "tokens": [
+        {"text":"He is kind to old ladies","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "There is no reason in the world to say no.",
+     "tokens": [
+        {"text":"There is no reason in the world to say no","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "“Davide is inviting Tess to dinner,” Aunt Rosa tells the coffee machine, when he has gone.",
+     "tokens": [
+        {"text":"Davide","lang":"name","pre":"“","post":" "},
+        {"text":"invita","lang":"it","lemma":"invitare","meaning":"invites","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":",” "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"tells the coffee machine, when he has gone","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "“That boy invites everyone.",
+     "tokens": [
+        {"text":"Quel","lang":"it","lemma":"quello","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"invita","lang":"it","lemma":"invitare","meaning":"invites","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "That boy has very clean shoes.”",
+     "tokens": [
+        {"text":"Quel","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"ragazzo","lang":"it","lemma":"ragazzo","meaning":"boy","new":false,"post":" "},
+        {"text":"has very clean shoes","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "In the evening the square is beautiful. There are families eating together, and tables all over the square. From a window comes a voice, singing badly. There’s a glass door, and Davide opens the door for her. The table is near the window. On the table there’s a white flower.\n“We’re a simple family,” he says. “My father builds hotels. My mother buys lamps. I I invite people to dinner.”\nTess laughs. “And you in Australia?” he asks. “What do you eat?” He asks a lot of questions, and he listens to the answers. Then he reads the menu and orders for both of them, in quick, beautiful Italian. She had practised that sentence all the way from Aunt Rosa’s house to the square. It doesn’t matter. It’s kind of him.\nThe wine is good. The two of them laugh. It’s like a road that only goes down. And then she has the thought: easy isn’t the same as happy.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "In the evening the square is beautiful.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "There are families eating together, and tables all over the square.",
+     "tokens": [
+        {"text":"Ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"famiglie","lang":"it","lemma":"famiglia","meaning":"families","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"mangiano","lang":"it","lemma":"mangiare","meaning":"eat","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tavoli","lang":"it","lemma":"tavolo","meaning":"tables","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "From a window comes a voice, singing badly.",
+     "tokens": [
+        {"text":"Da","lang":"it","lemma":"da","meaning":"from","new":true,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":" "},
+        {"text":"viene","lang":"it","lemma":"venire","meaning":"comes","new":false,"extra":true,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":", "},
+        {"text":"singing badly","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "There’s a glass door, and Davide opens the door for her.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"vetro","lang":"it","lemma":"vetro","meaning":"glass","new":false,"extra":true,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"apre","lang":"it","lemma":"aprire","meaning":"opens","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "The table is near the window.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "On the table there’s a white flower.",
+     "tokens": [
+        {"text":"Sul","lang":"it","lemma":"su","meaning":"on the","new":true,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“We’re a simple family,” he says.",
+     "tokens": [
+        {"text":"Noi","lang":"it","lemma":"noi","meaning":"we","new":false,"pre":"“","post":" "},
+        {"text":"siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"semplice","lang":"it","lemma":"semplice","meaning":"simple","new":false,"extra":true,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "“My father builds hotels.",
+     "tokens": [
+        {"text":"My father builds hotels","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "My mother buys lamps.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"buys lamps","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "I I invite people to dinner.”",
+     "tokens": [
+        {"text":"I","lang":"en","post":" "},
+        {"text":"invito","lang":"it","lemma":"invitare","meaning":"I invite","new":false,"post":" "},
+        {"text":"people","lang":"en","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "newLine": true,
+     "translation": "Tess laughs.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"laughs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "“And you in Australia?” he asks.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"voi","lang":"it","lemma":"voi","meaning":"you (more than one person)","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"Australia","lang":"name","post":"?” "},
+        {"text":"he asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "“What do you eat?”",
+     "tokens": [
+        {"text":"Cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"pre":"“","post":" "},
+        {"text":"mangiate","lang":"it","lemma":"mangiare","meaning":"eat","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "He asks a lot of questions, and he listens to the answers.",
+     "tokens": [
+        {"text":"Fa","lang":"it","lemma":"fare","meaning":"does","new":false,"post":" "},
+        {"text":"molte","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"domande","lang":"it","lemma":"domanda","meaning":"questions","new":false,"post":", "},
+        {"text":"and he listens to the answers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s15",
+     "translation": "Then he reads the menu and orders for both of them, in quick, beautiful Italian.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"menu","lang":"it","lemma":"menu","meaning":"menu","new":false,"extra":true,"post":" "},
+        {"text":"and orders for both of them, in quick, beautiful Italian","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s16",
+     "translation": "She had practised that sentence all the way from Aunt Rosa’s house to the square.",
+     "tokens": [
+        {"text":"She had practised that sentence all the way","lang":"en","post":" "},
+        {"text":"dalla","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s17",
+     "translation": "It doesn’t matter.",
+     "tokens": [
+        {"text":"It doesn’t matter","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s18",
+     "translation": "It’s kind of him.",
+     "tokens": [
+        {"text":"It’s kind of him","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s19",
+     "newLine": true,
+     "translation": "The wine is good.",
+     "tokens": [
+        {"text":"The","lang":"en","post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":" "},
+        {"text":"is good","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s20",
+     "translation": "The two of them laugh.",
+     "tokens": [
+        {"text":"Loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"ridono","lang":"it","lemma":"ridere","meaning":"laugh","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s21",
+     "translation": "It’s like a road that only goes down.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"strada","lang":"it","lemma":"strada","meaning":"street","new":true,"post":" "},
+        {"text":"that only goes down","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s22",
+     "translation": "And then she has the thought: easy isn’t the same as happy.",
+     "tokens": [
+        {"text":"And then she has the thought: easy isn’t the same as happy","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "From the window Tess sees the street. On the street there’s a man.\nIt’s Luca. He has combed his hair. He has something in his hand, folded very neatly, and it takes her a moment to see what it is.\nIt’s her jacket. Luca is coming from the harbour and going to Aunt Rosa’s. He is going there to see her. He has *combed his hair*.\nThen Luca looks at the window. He sees the table, he sees the flower, he sees Davide taking Tess’s hand, to look at the blue under her nails.\nTess tries to stand up. For a second nobody moves. Then Luca puts the jacket on a table, in the square. He does it gently, as if it is asleep. And he goes far from that window.\n“Is something wrong?” asks Davide.\n“Nothing,” says Tess.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "From the window Tess sees the street.",
+     "tokens": [
+        {"text":"Dalla","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"strada","lang":"it","lemma":"strada","meaning":"street","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "On the street there’s a man.",
+     "tokens": [
+        {"text":"Sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"strada","lang":"it","lemma":"strada","meaning":"street","new":false,"post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "It’s Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "He has combed his hair.",
+     "tokens": [
+        {"text":"He has combed his hair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "He has something in his hand, folded very neatly, and it takes her a moment to see what it is.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":", "},
+        {"text":"folded very neatly, and it takes her a moment to see what it is","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "newLine": true,
+     "translation": "It’s her jacket.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"giacca","lang":"it","lemma":"giacca","meaning":"jacket","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "Luca is coming from the harbour and going to Aunt Rosa’s.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"viene","lang":"it","lemma":"venire","meaning":"comes","new":false,"extra":true,"post":" "},
+        {"text":"dal","lang":"it","lemma":"da","meaning":"from the","new":false,"post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":" "},
+        {"text":"da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "He is going there to see her.",
+     "tokens": [
+        {"text":"He is going there to see her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "He has *combed his hair*.",
+     "tokens": [
+        {"text":"He has *combed his hair","lang":"en","post":"*."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "Then Luca looks at the window.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "He sees the table, he sees the flower, he sees Davide taking Tess’s hand, to look at the blue under her nails.",
+     "tokens": [
+        {"text":"Vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":", "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":", "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"prende","lang":"it","lemma":"prendere","meaning":"takes","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"to look at the","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"under her nails","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "newLine": true,
+     "translation": "Tess tries to stand up.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"tries to stand up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "For a second nobody moves.",
+     "tokens": [
+        {"text":"For a second nobody moves","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "Then Luca puts the jacket on a table, in the square.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"mette","lang":"it","lemma":"mettere","meaning":"puts","new":false,"extra":true,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"giacca","lang":"it","lemma":"giacca","meaning":"jacket","new":false,"extra":true,"post":" "},
+        {"text":"su","lang":"it","lemma":"su","meaning":"on","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":", "},
+        {"text":"nella","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"piazza","lang":"it","lemma":"piazza","meaning":"square","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "He does it gently, as if it is asleep.",
+     "tokens": [
+        {"text":"He does it gently, as if it is asleep","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "And he goes far from that window.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":" "},
+        {"text":"lontano","lang":"it","lemma":"lontano","meaning":"far","new":false,"post":" "},
+        {"text":"da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "newLine": true,
+     "translation": "“Is something wrong?” asks Davide.",
+     "tokens": [
+        {"text":"Is something wrong?” asks","lang":"en","pre":"“","post":" "},
+        {"text":"Davide","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "newLine": true,
+     "translation": "“Nothing,” says Tess.",
+     "tokens": [
+        {"text":"Niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "After dinner Davide walks her home.\n“You’re good with words,” he says at the door. “You choose them as if they cost money. I may have some work for you.”\nAunt Rosa is still in the kitchen.\n“Is it love?” she asks, not turning round.\n“No, Aunt Rosa. It’s a dinner.”\nTess has her jacket. In the pocket there is a piece of paper. It isn’t a letter, there are no words. Luca doesn’t write. He draws. Two stars, very close together. She puts them in the notebook.\nShe opens the window and looks down. There’s nothing on the street.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "After dinner Davide walks her home.",
+     "tokens": [
+        {"text":"Dopo","lang":"it","lemma":"dopo","meaning":"after","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"walks her home","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "newLine": true,
+     "translation": "“You’re good with words,” he says at the door.",
+     "tokens": [
+        {"text":"You’re good with words,” he says","lang":"en","pre":"“","post":" "},
+        {"text":"sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "“You choose them as if they cost money.",
+     "tokens": [
+        {"text":"You choose them as if they cost money","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "I may have some work for you.”",
+     "tokens": [
+        {"text":"I may have some work for you","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "Aunt Rosa is still in the kitchen.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"phrase":"in cucina: in the kitchen","post":" "},
+        {"text":"cucina","lang":"it","lemma":"cucina","meaning":"kitchen","new":false,"extra":true,"phrase":"in cucina: in the kitchen","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "“Is it love?” she asks, not turning round.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"amore","lang":"it","lemma":"amore","meaning":"love","new":false,"post":"?” "},
+        {"text":"she asks, not turning round","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "“No, Aunt Rosa.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":", "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "It’s a dinner.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"cena","lang":"it","lemma":"cena","meaning":"dinner","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "Tess has her jacket.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"giacca","lang":"it","lemma":"giacca","meaning":"jacket","new":false,"extra":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "In the pocket there is a piece of paper.",
+     "tokens": [
+        {"text":"In the pocket there is a piece of paper","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "translation": "It isn’t a letter, there are no words.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":", "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "Luca doesn’t write.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "He draws.",
+     "tokens": [
+        {"text":"He draws","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "Two stars, very close together.",
+     "tokens": [
+        {"text":"Due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"stelle","lang":"it","lemma":"stella","meaning":"stars","new":false,"post":", "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vicine","lang":"it","lemma":"vicino","meaning":"close","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "She puts them in the notebook.",
+     "tokens": [
+        {"text":"She puts them","lang":"en","post":" "},
+        {"text":"nel","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "newLine": true,
+     "translation": "She opens the window and looks down.",
+     "tokens": [
+        {"text":"She opens","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"finestra","lang":"it","lemma":"finestra","meaning":"window","new":false,"post":" "},
+        {"text":"and looks down","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "translation": "There’s nothing on the street.",
+     "tokens": [
+        {"text":"Sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"strada","lang":"it","lemma":"strada","meaning":"street","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false,"phrase":"non c’è: isn’t there"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Joined-up words",
+  "body": "Small words like *a*, *di*, *da*, *in* and *su* join up with “the”: *a + il* is *al*, *di + il* is *del*, *in + la* is *nella*, *su + il* is *sul*. You have been reading them since the market.",
+  "examples": [
+   {
+    "sentence": "p3s6",
+    "translation": "On the table there’s a white flower."
+   },
+   {
+    "sentence": "p4s1",
+    "translation": "From the window Tess sees the street."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What did Davide do on the night at sea?",
+   "options": [
+    "He rescued them",
+    "He lost his boat",
+    "He slept"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess think during dinner?",
+   "options": [
+    "That the food is bad",
+    "That easy isn’t the same as happy",
+    "That Davide is lying"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Luca leave for her?",
+   "options": [
+    "A letter",
+    "A flower",
+    "Her jacket, with a drawing in the pocket"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "Luca looks at the two of them through the glass. Then he walks away.",
+ "teaser": "Tomorrow: a job that Tess loves, and one word she doesn’t know."
+}

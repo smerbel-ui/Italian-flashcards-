@@ -1,0 +1,42 @@
+it: La cena
+en: Dinner
+new: da; su; piazza; strada; cena; tavolo; porta; finestra; dopo; invitare; quello
+grammar: Joined-up words
+body: Small words like *a*, *di*, *da*, *in* and *su* join up with "the": *a + il* is *al*, *di + il* is *del*, *in + la* is *nella*, *su + il* is *sul*. You have been reading them since the market.
+hook: Luca looks at the two of them through the glass. Then he walks away.
+teaser: Tomorrow: a job that Tess loves, and one word she doesn't know.
+---
+[Dopo quella notte tutti sanno la storia]<After that night everyone knows the story>. [La domenica, al bar, Davide racconta]<On Sunday, in the café, Davide tells it>. "[Ricordate quella notte? Ricordate le onde]<Do you remember that night? Do you remember the waves>?" There were no waves. [Ma quando Davide racconta, le onde sono sempre grandi]<But when Davide tells it, the waves are always big>.
+At seven Luca has his [caffè], as always. [Lui guarda il tavolo. Lei guarda la finestra]<He looks at the table. She looks at the window>. They are very polite, like two people carrying something big through a small [porta].
+"[Quella notte]<That night>," says Tess, "I left my jacket on your boat."
+"[Sì]," says Luca. "[Dopo]." [E va]<And he goes>.
+
+[Dopo Luca c'è Davide]<After Luca there's Davide>. [Ha un fiore per zia Rosa e un sorriso per tutti]<He has a flower for Aunt Rosa and a smile for everyone>.
+"Tess, [ti invito a cena]<I'm inviting you to dinner>," he says. "[Oggi, in piazza]<Today, in the square>. After a rescue there must be [una cena]<a dinner>. It's the law of the sea."
+He is funny. He is kind to old ladies. There is no reason in the world to say no.
+"[Davide invita Tess a cena]<Davide is inviting Tess to dinner>," [zia Rosa]<Aunt Rosa> tells the coffee machine, when he has gone. "[Quel ragazzo invita tutti]<That boy invites everyone>. [Quel ragazzo]<That boy> has very clean shoes."
+
+[La sera la piazza è bella]<In the evening the square is beautiful>. [Ci sono famiglie che mangiano insieme, e tavoli in tutta la piazza]<There are families eating together, and tables all over the square>. [Da una finestra viene una voce]<From a window comes a voice>, singing badly. [C'è una porta di vetro{glass}, e Davide apre la porta per lei]<There's a glass door, and Davide opens the door for her>. [Il tavolo è vicino alla finestra]<The table is near the window>. §[Sul tavolo c'è un fiore bianco]<On the table there's a white flower>.
+"[Noi siamo una famiglia semplice{simple}]<We're a simple family>," he says. "My father builds hotels. [Mia madre]<My mother> buys lamps. I [invito] people [a cena]<to dinner>."
+Tess laughs. "[E voi in Australia]<And you in Australia>?" he asks. "[Cosa mangiate]<What do you eat>?" [Fa molte domande]<He asks a lot of questions>, and he listens to the answers. [Poi legge il menu{menu}]<Then he reads the menu> and orders for both of them, in quick, beautiful Italian. She had practised that sentence all the way [dalla casa di zia Rosa alla piazza]<from Aunt Rosa's house to the square>. It doesn't matter. It's kind of him.
+The [vino] is good. [Loro due ridono{ridere:laugh}]<The two of them laugh>. [È come una strada]<It's like a road> that only goes down. And then she has the thought: easy isn't the same as happy.
+
+§[Dalla finestra Tess vede la strada]<From the window Tess sees the street>. [Sulla strada c'è un uomo]<On the street there's a man>.
+[È Luca]<It's Luca>. He has combed his hair. [Ha una cosa in mano]<He has something in his hand>, folded very neatly, and it takes her a moment to see what it is.
+[È la sua giacca]<It's her jacket>. [Luca viene dal porto e va da zia Rosa]<Luca is coming from the harbour and going to Aunt Rosa's>. He is going there to see her. He has *combed his hair*.
+[Poi Luca guarda la finestra]<Then Luca looks at the window>. [Vede il tavolo, vede il fiore, vede Davide che prende la mano di Tess]<He sees the table, he sees the flower, he sees Davide taking Tess's hand>, to look at the [blu] under her nails.
+Tess tries to stand up. For a second nobody moves. [Poi Luca mette{puts} la giacca su un tavolo, nella piazza]<Then Luca puts the jacket on a table, in the square>. He does it gently, as if it is asleep. [E va lontano da quella finestra]<And he goes far from that window>.
+"Is something wrong?" asks Davide.
+"[Niente]," says Tess.
+
+[Dopo la cena]<After dinner> Davide walks her home.
+"You're good with words," he says [sulla porta]<at the door>. "You choose them as if they cost money. I may have some work for you."
+[Zia Rosa è ancora in cucina{kitchen}]<Aunt Rosa is still in the kitchen>.
+"[È amore]<Is it love>?" she asks, not turning round.
+"[No, zia. È una cena]<No, Aunt Rosa. It's a dinner>."
+[Tess ha la sua giacca]<Tess has her jacket>. In the pocket there is a piece of paper. [Non è una lettera, non ci sono parole]<It isn't a letter, there are no words>. [Luca non scrive]<Luca doesn't write>. He draws. [Due stelle, molto vicine]<Two stars, very close together>. She puts them [nel quaderno]<in the notebook>.
+She opens [la finestra]<the window> and looks down. [Sulla strada non c'è niente]<There's nothing on the street>.
+---
+Q: What did Davide do on the night at sea? | *He rescued them | He lost his boat | He slept
+Q: What does Tess think during dinner? | That the food is bad | *That easy isn't the same as happy | That Davide is lying
+Q: What does Luca leave for her? | A letter | A flower | *Her jacket, with a drawing in the pocket

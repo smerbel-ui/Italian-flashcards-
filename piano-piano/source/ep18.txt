@@ -1,0 +1,42 @@
+it: La verità di Piero
+en: Piero's Truth
+new: lo; ospedale; medico; chiamare; malato; forte; portare; vita; cercare; dentro; altro
+grammar: Him, her, it
+body: To say "him" or "it", put *lo* before the verb. For "her" or a feminine "it", use *la*. So *cerco la lettera* becomes *la cerco*, and *chiamo Piero* becomes *lo chiamo*.
+hook: "I never gave Elena the letter. I hid it. It's still in the boat."
+teaser: Tomorrow: lanterns, fried fish, and an envelope on the boatyard door.
+---
+[L'ospedale è grande e bianco]<The hospital is big and white>. [È notte, ma dentro l'ospedale c'è sempre luce]<It's night, but inside the hospital there's always light>.
+[Il medico è una donna giovane]<The doctor is a young woman>.
+"[Chiamate vostra{your} madre]<Call your mother>," she says. "[Il nonno è molto malato]<Your grandfather is very ill>. [È il cuore. È vecchio, ma è forte]<It's his heart. It's old, but it's strong>. [Domani lo{lo:him} potete vedere]<Tomorrow you can see him>."
+"[Chiamo mia madre]<I'll call my mother>," says Sofia. "[La{lo:her} chiamo adesso]<I'll call her now>." [E va lontano dalla porta]<And she goes away from the door>, so that nobody can see her cry.
+[Luca non chiama, non parla]<Luca doesn't call, he doesn't speak>. [Cerca il medico, cerca un altro medico, cerca una cosa da fare con le mani, e non la{lo:it} trova]<He looks for the doctor, he looks for another doctor, he looks for something to do with his hands, and he can't find it>.
+
+[Tess porta{portare:brings} un caffè dell'ospedale]<Tess brings a hospital coffee>. [Lui lo{lo:it} prende]<He takes it>, and he makes a face.
+"[Il tuo è buono]<Yours is good>," he says. "[Anche con il sale]<Even with the salt>."
+[Poi racconta]<Then he talks>. "[Lui mi porta{portare:takes} al mare]<He takes me to the sea>. [Lui mi porta{portare:takes} al cantiere]<He takes me to the boatyard>." He opens his [mani] and looks at them. "Everything I have in these, he put there. [È tutta la mia vita]<He's my whole life>."
+She could say *it will be fine*. People say it all the time. But she doesn't know if it's true, and she thinks he would hear that. [Così non parla]<So she doesn't speak>. She puts her [mano dentro la sua mano%%"Nella sua mano" is more usual. "Dentro" is one of the episode's new words.%%]<hand inside his hand>, and she leaves it there.
+Nobody mentions what he said in the [cucina]. It sits with them all night, [come un'altra persona]<like another person>, on the empty chair.
+[Dopo molte ore Tess dorme]<After many hours Tess is asleep>, with her head on his shoulder. [Dalla finestra Luca vede il primo sole]<From the window Luca sees the first sun>. He doesn't move his arm. He can't feel his arm.
+
+[Oggi Piero sta bene]<Today Piero is all right>. In fact, he is angry about his breakfast.
+"[Questo non è pane]<This isn't bread>!" he says. "[E questo ospedale non è]<And this hospital isn't> a place for a man like me! [Per il medico sono malato]<For the doctor I'm ill>. [Non sono malato. Sono vecchio. È un'altra cosa]<I'm not ill. I'm old. It's a different thing>."
+"[È forte]<He's strong>," says Luca. "[Non è malato]<He isn't ill>." And for the first time in twelve hours he breathes out.
+[Piero guarda loro due, guarda le loro mani]<Piero looks at the two of them, he looks at their hands>. The hands are not touching now, but they have clearly only just stopped.
+"[Voglio parlare con Tess]<I want to talk to Tess>," he says. "[Luca, cerca un altro caffè]<Luca, look for another coffee>. [Lontano]."
+
+[Adesso Piero è piccolo, in quel letto grande]<Now Piero is small, in that big bed>.
+"[Nella vita]<In my life>," he says, "I have told one big lie. [Una, in tutta la vita]<One, in my whole life>. I told it to you."
+Tess pulls her chair close.
+"[La lettera a Elena]<The letter to Elena>," he says. "[È vero, lei non scrive]<It's true, she doesn't write>. She never answered, because she never knew. [Dentro c'è tutto il mio amore]<All my love is inside it>. [Io scrivo la lettera, vado al porto, vedo la sua famiglia]<I write the letter, I go to the harbour, I see her family>... [e ho paura]<and I'm afraid>." His fingers open and close on the sheet. "If you ask, a person can say no. If you don't ask, [non finisce]<it doesn't end>."
+"[E lei non legge la lettera]<And she doesn't read the letter>," whispers Tess. "[In tutta la vita, lei non la{lo:it} legge]<In her whole life, she doesn't read it>."
+"She was waiting for me to say it. I could see her waiting. [E io, il ragazzo forte, il ragazzo che ride sempre]<And I, the strong boy, the boy who's always laughing>, I said, have a good journey."
+[Silenzio]. In the corridor somebody is pushing a trolley with one bad wheel.
+[Tess apre il suo quaderno]<Tess opens her notebook>, because she needs to hold something.
+"[Dov'è adesso la lettera]<Where is the letter now>?" she asks. "§[La{lo:it} cerco io]<I'll look for it>. §[La{lo:it} cerco e la{lo:it} porto{portare:bring} qui]<I'll look for it and I'll bring it here>."
+Piero takes her wrist. [La sua mano è ancora forte]<His hand is still strong>.
+"I hid it," he says, "in the only place that was hers. [Cerca dentro la barca]<Look inside the boat>."
+---
+Q: What does the doctor say about Piero? | He can go home at once | *His heart is old but strong | He won't get better
+Q: Why did Elena never answer the letter? | *Piero never gave it to her | She was too angry | It was lost at sea
+QI: Dov'è la lettera di Piero? | In ospedale | *Dentro la barca | A casa di Elena || Where is Piero's letter? | In the hospital | Inside the boat | At Elena's house

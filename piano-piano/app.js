@@ -205,10 +205,12 @@ function tokenHTML(t, si, ti, opt) {
     : `<span class="${cls.join(" ")}" lang="it" role="button" tabindex="0" data-w="${si}.${ti}">${esc(t.text)}</span>`;
   return esc(t.pre || "") + word + gloss + esc(t.post || "");
 }
+// *word* in the story text means emphasis
+const stress = (html) => html.replace(/\*([^*]+)\*/g, "<em>$1</em>");
 function sentenceHTML(s, opt = {}) {
   const si = shown.push(s) - 1;
   const has = s.tokens.some((t) => t.lang === "it");
-  return `<span class="sent" data-s="${si}">${s.tokens.map((t, i) => tokenHTML(t, si, i, opt)).join("")}</span>` +
+  return `<span class="sent" data-s="${si}">${stress(s.tokens.map((t, i) => tokenHTML(t, si, i, opt)).join(""))}</span>` +
     (has && !opt.dead && canSpeak() !== "no" ? `<button class="say" data-say="${si}" aria-label="Hear the Italian">${icon("say")}</button>` : "");
 }
 // A sentence shown on its own shouldn't open a quotation that never closes.
@@ -223,7 +225,7 @@ function passageHTML(p) {
   for (const s of p.sentences) { if (s.newLine) lines.push([]); lines.at(-1).push(s); }
   const has = p.sentences.some((s) => s.tokens.some((t) => t.lang === "it"));
   return `<section class="passage" id="${p.id}">${lines.map((l) => `<p class="line">${l.map((s) => sentenceHTML(s)).join(" ")}</p>`).join("")}${
-    has && S.settings.support !== "less" ? `<button class="en-toggle" aria-expanded="false" data-en>${icon("go")}In English</button><p class="trans" hidden>${esc(p.translation)}</p>` : ""}</section>`;
+    has && S.settings.support !== "less" ? `<button class="en-toggle" aria-expanded="false" data-en>${icon("go")}In English</button><p class="trans" hidden>${stress(esc(p.translation))}</p>` : ""}</section>`;
 }
 
 /* ---------- word sheet ---------- */
@@ -262,7 +264,7 @@ function openListWord(l, from) {
     <button class="btn quiet" data-known="${esc(l)}">${p?.known ? "Practise this one more" : "I know this one"}</button>`, from);
   const refs = w.refs.filter((r) => isDone(+r.split(":")[0]));
   if (refs.length) findSentence(refs[refs.length - 1]).then((s) => {
-    const box = $("#where"); if (box && s) box.innerHTML = `<p class="more">${sentenceHTML(s, { plain: true, dead: true, target: l })}</p><p class="more">${esc(s.translation)}</p>`;
+    const box = $("#where"); if (box && s) box.innerHTML = `<p class="more">${sentenceHTML(s, { plain: true, dead: true, target: l })}</p><p class="more">${stress(esc(s.translation))}</p>`;
   }).catch(() => {});
 }
 async function findSentence(ref) {
@@ -398,7 +400,7 @@ async function drawWarmup(n) {
     shown = [];
     view.innerHTML = `${barHTML("warmup")}<div class="step"><h1>Do you remember?</h1><p class="soft">Word ${i + 1} of ${list.length}</p>
       <button class="card" id="flip"><p class="story">${sentenceHTML(s, { plain: true, dead: true, target: l })}</p><p class="soft" id="cue" style="margin-top:1rem">Tap to see what it means</p>
-      <div class="reveal" id="answer" hidden><strong><span lang="it">${esc(l)}</span>: ${esc(w.meaning)}</strong><p class="soft" style="margin-top:.4rem">${esc(s.translation)}</p></div></button>
+      <div class="reveal" id="answer" hidden><strong><span lang="it">${esc(l)}</span>: ${esc(w.meaning)}</strong><p class="soft" style="margin-top:.4rem">${stress(esc(s.translation))}</p></div></button>
       <div class="pair" id="marks" hidden><button class="btn quiet" data-mark="0">Not yet</button><button class="btn" data-mark="1">Knew it</button></div></div>`;
     setBar("warmup", i / list.length);
     const say = italianText(s);
@@ -444,7 +446,7 @@ async function drawRead(n) {
 
 function grammarHTML(ep) {
   const find = (id) => ep.paragraphs.flatMap((p) => p.sentences).find((s) => s.id === id);
-  return `<div class="card"><h2>${esc(ep.grammar.title)}</h2><p style="margin-top:.6rem">${esc(ep.grammar.body).replace(/\*(.+?)\*/g, '<i lang="it">$1</i>')}</p><div class="reveal">${ep.grammar.examples.map((x) => `<div class="example"><p class="story">${sentenceHTML(alone(find(x.sentence)), { plain: true })}</p><p>${esc(alone(find(x.sentence)).translation)}</p></div>`).join("")}</div></div>`;
+  return `<div class="card"><h2>${esc(ep.grammar.title)}</h2><p style="margin-top:.6rem">${esc(ep.grammar.body).replace(/\*(.+?)\*/g, '<i lang="it">$1</i>')}</p><div class="reveal">${ep.grammar.examples.map((x) => `<div class="example"><p class="story">${sentenceHTML(alone(find(x.sentence)), { plain: true })}</p><p>${stress(esc(alone(find(x.sentence)).translation))}</p></div>`).join("")}</div></div>`;
 }
 async function drawNotice(n) {
   const ep = await episode(n);

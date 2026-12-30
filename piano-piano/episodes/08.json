@@ -1,0 +1,989 @@
+{
+ "schemaVersion": 1,
+ "episode": 8,
+ "title": {
+  "it": "Due limoni",
+  "en": "Two Lemons"
+ },
+ "newWords": [
+  {
+   "lemma": "mercato",
+   "pos": "noun",
+   "meaning": "market"
+  },
+  {
+   "lemma": "limone",
+   "pos": "noun",
+   "meaning": "lemon"
+  },
+  {
+   "lemma": "fiore",
+   "pos": "noun",
+   "meaning": "flower"
+  },
+  {
+   "lemma": "occhio",
+   "pos": "noun",
+   "meaning": "eye"
+  },
+  {
+   "lemma": "verde",
+   "pos": "adjective",
+   "meaning": "green"
+  },
+  {
+   "lemma": "sorriso",
+   "pos": "noun",
+   "meaning": "smile"
+  },
+  {
+   "lemma": "comprare",
+   "pos": "verb",
+   "meaning": "to buy"
+  },
+  {
+   "lemma": "due",
+   "pos": "word",
+   "meaning": "two"
+  },
+  {
+   "lemma": "tutto",
+   "pos": "word",
+   "meaning": "all, everything"
+  },
+  {
+   "lemma": "a",
+   "pos": "word",
+   "meaning": "to, at"
+  },
+  {
+   "lemma": "ci",
+   "pos": "word",
+   "meaning": "there"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "On Saturday there is a market, and the whole town goes to the market. The market is big, and loud, and it smells of peaches. There are flowers. There are lemons. There are cheeses like car wheels. There’s a man with nine hats on his head, and there’s a very old woman who sells garlic and only garlic.\n“Look, Tess,” says Sofia. “There’s everything here.”",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "On Saturday there is a market, and the whole town goes to the market.",
+     "tokens": [
+        {"text":"On Saturday there is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":true,"post":", "},
+        {"text":"and the whole town goes","lang":"en","post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":true,"post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "The market is big, and loud, and it smells of peaches.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":", "},
+        {"text":"and loud, and it smells of peaches","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "There are flowers.",
+     "tokens": [
+        {"text":"Ci","lang":"it","lemma":"ci","meaning":"there","new":true,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"fiori","lang":"it","lemma":"fiore","meaning":"flowers","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "There are lemons.",
+     "tokens": [
+        {"text":"Ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "translation": "There are cheeses like car wheels.",
+     "tokens": [
+        {"text":"There are cheeses like car wheels","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "There’s a man with nine hats on his head, and there’s a very old woman who sells garlic and only garlic.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"with nine hats on his head, and","lang":"en","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"who sells garlic and only garlic","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“Look, Tess,” says Sofia.",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"look","new":false,"pre":"“","post":", "},
+        {"text":"Tess","lang":"name","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "“There’s everything here.”",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"pre":"“","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":true,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "Aunt Rosa has given them a list. They must to buy tomatoes, bread, fish, two lemons and a flower.\n“Why only one flower?” asks Tess.\n“For the bar. Rosa says that a café without a flower is a garage.” Sofia stops at a stall. “The flowers are beautiful! Let’s buy this one? This white one?”\n“Yes. It’s beautiful.”\n“Good morning, beautiful girls!” a man shouts at them. “Buy the lemons! Big lemons, good lemons!”\nSofia looks bored, which is part of the game. “Two lemons, please,” she says. “Small price.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "Aunt Rosa has given them a list.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"has given them a list","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "They must to buy tomatoes, bread, fish, two lemons and a flower.",
+     "tokens": [
+        {"text":"They must","lang":"en","post":" "},
+        {"text":"comprare","lang":"it","lemma":"comprare","meaning":"to buy","new":true,"post":" "},
+        {"text":"tomatoes, bread, fish","lang":"en","post":", "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":true,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "newLine": true,
+     "translation": "“Why only one flower?” asks Tess.",
+     "tokens": [
+        {"text":"Why only","lang":"en","pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“For the bar.",
+     "tokens": [
+        {"text":"For the bar","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "Rosa says that a café without a flower is a garage.”",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"says that a café without","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":" "},
+        {"text":"is a garage","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "Sofia stops at a stall.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"stops at a stall","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "“The flowers are beautiful!",
+     "tokens": [
+        {"text":"I","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"fiori","lang":"it","lemma":"fiore","meaning":"flowers","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"belli","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "Let’s buy this one?",
+     "tokens": [
+        {"text":"Compriamo","lang":"it","lemma":"comprare","meaning":"we buy","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "This white one?”",
+     "tokens": [
+        {"text":"Questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"bianco","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "It’s beautiful.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "newLine": true,
+     "translation": "“Good morning, beautiful girls!” a man shouts at them.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":", "},
+        {"text":"belle","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":"!” "},
+        {"text":"a man shouts at them","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "“Buy the lemons!",
+     "tokens": [
+        {"text":"Comprate","lang":"it","lemma":"comprare","meaning":"buy","new":false,"pre":"“","post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "Big lemons, good lemons!”",
+     "tokens": [
+        {"text":"Limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":" "},
+        {"text":"grandi","lang":"it","lemma":"grande","meaning":"big","new":false,"post":", "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":" "},
+        {"text":"buoni","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "newLine": true,
+     "translation": "Sofia looks bored, which is part of the game.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"looks bored, which is part of the game","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "“Two lemons, please,” she says.",
+     "tokens": [
+        {"text":"Due","lang":"it","lemma":"due","meaning":"two","new":false,"pre":"“","post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "translation": "“Small price.”",
+     "tokens": [
+        {"text":"Small price","lang":"en","pre":"“","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "In her bag, inside a Italian croissant packet, Tess has the photo. It has been there for two days. She hasn’t shown it to Aunt Rosa. She hasn’t shown it to Sofia. Twice, at the boatyard, she has opened her mouth to tell Luca, and closed it again.\n“Are you all right?” asks Sofia.\n“Yes, yes. Everything’s fine.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "In her bag, inside a Italian croissant packet, Tess has the photo.",
+     "tokens": [
+        {"text":"In her bag, inside a","lang":"en","post":" "},
+        {"text":"cornetto","lang":"it","lemma":"cornetto","meaning":"Italian croissant","new":false,"post":" "},
+        {"text":"packet","lang":"en","post":", "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has the","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "It has been there for two days.",
+     "tokens": [
+        {"text":"It has been there for","lang":"en","post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"giorni","lang":"it","lemma":"giorno","meaning":"days","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "She hasn’t shown it to Aunt Rosa.",
+     "tokens": [
+        {"text":"She hasn’t shown it","lang":"en","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "She hasn’t shown it to Sofia.",
+     "tokens": [
+        {"text":"She hasn’t shown it","lang":"en","post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "Twice, at the boatyard, she has opened her mouth to tell Luca, and closed it again.",
+     "tokens": [
+        {"text":"Twice, at the boatyard, she has opened her mouth to tell","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"and closed it again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“Are you all right?” asks Sofia.",
+     "tokens": [
+        {"text":"Stai","lang":"it","lemma":"stare","meaning":"you are","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“Yes, yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":", "},
+        {"text":"sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "Everything’s fine.”",
+     "tokens": [
+        {"text":"Tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"phrase":"tutto bene: all good, everything’s fine","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"phrase":"tutto bene: all good, everything’s fine","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Then somebody laughs. It is a good laugh, low and surprised, like a door that isn’t opened very often. Tess looks for it between the hats and the flowers, and she finds it, and it belongs to Luca.\nHe is with a small old woman with green eyes. She is holding up two tomatoes, and she has a lot to say about them. And Luca has a smile. It’s a big smile. It goes all the way up to his eyes, and it changes all.\n“Who is *that*?” says Tess.\n“That is my brother. You work with him.”\n“No. The man I know doesn’t have a smile.”\n“Ah,” says Sofia. “There are two Lucas. One Luca works. One Luca buys tomatoes.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Then somebody laughs.",
+     "tokens": [
+        {"text":"Then somebody laughs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "It is a good laugh, low and surprised, like a door that isn’t opened very often.",
+     "tokens": [
+        {"text":"It is a good laugh, low and surprised, like a door that isn’t opened very often","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "Tess looks for it between the hats and the flowers, and she finds it, and it belongs to Luca.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"looks for it between the hats and","lang":"en","post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"fiori","lang":"it","lemma":"fiore","meaning":"flowers","new":false,"post":", "},
+        {"text":"and she finds it, and it belongs to","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "He is with a small old woman with green eyes.",
+     "tokens": [
+        {"text":"He is with","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":true,"post":" "},
+        {"text":"verdi","lang":"it","lemma":"verde","meaning":"green","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "She is holding up two tomatoes, and she has a lot to say about them.",
+     "tokens": [
+        {"text":"She is holding up","lang":"en","post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"tomatoes, and she has a lot to say about them","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "And Luca has a smile.",
+     "tokens": [
+        {"text":"And","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "It’s a big smile.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "It goes all the way up to his eyes, and it changes all.",
+     "tokens": [
+        {"text":"It goes all the way up","lang":"en","post":" "},
+        {"text":"agli","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":", "},
+        {"text":"and it changes","lang":"en","post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "“Who is *that*?” says Tess.",
+     "tokens": [
+        {"text":"Who is *that*?” says","lang":"en","pre":"“","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "“That is my brother.",
+     "tokens": [
+        {"text":"That is my","lang":"en","pre":"“","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "You work with him.”",
+     "tokens": [
+        {"text":"You","lang":"en","post":" "},
+        {"text":"lavori","lang":"it","lemma":"lavorare","meaning":"you work","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"him","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "newLine": true,
+     "translation": "“No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "The man I know doesn’t have a smile.”",
+     "tokens": [
+        {"text":"The man I know doesn’t have","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "“Ah,” says Sofia.",
+     "tokens": [
+        {"text":"Ah,” says","lang":"en","pre":"“","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "“There are two Lucas.",
+     "tokens": [
+        {"text":"Ci","lang":"it","lemma":"ci","meaning":"there","new":false,"pre":"“","post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "One Luca works.",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"lavora","lang":"it","lemma":"lavorare","meaning":"works","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "One Luca buys tomatoes.”",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"compra","lang":"it","lemma":"comprare","meaning":"buys","new":false,"post":" "},
+        {"text":"tomatoes","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "He looks up. Across a table of fish, his eyes find Tess. The smile does not go away as fast as it should.\nTess lifts a hand. She also takes one step back, for no reason that she can explain later, and there is a table exactly there.\nLemons. Lemons, lemons, lemons. They roll under the fish. They roll between people’s feet, and past the woman with the garlic, and away down the hill towards the harbour. A child cheers.\n“Sorry!” Tess is on her hands and knees. “Sorry! I’ll buy everything! I’ll buy all the lemons!”\nThe lemon man has a hand over his eyes.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "He looks up.",
+     "tokens": [
+        {"text":"He looks up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "Across a table of fish, his eyes find Tess.",
+     "tokens": [
+        {"text":"Across a table of fish, his","lang":"en","post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"find","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "The smile does not go away as fast as it should.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"does not go away as fast as it should","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "Tess lifts a hand.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"lifts","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "She also takes one step back, for no reason that she can explain later, and there is a table exactly there.",
+     "tokens": [
+        {"text":"She also takes one step back, for no reason that she can explain later, and there is a table exactly there","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "Lemons.",
+     "tokens": [
+        {"text":"Limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "Lemons, lemons, lemons.",
+     "tokens": [
+        {"text":"Limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":", "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":", "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "They roll under the fish.",
+     "tokens": [
+        {"text":"They roll under the fish","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "They roll between people’s feet, and past the woman with the garlic, and away down the hill towards the harbour.",
+     "tokens": [
+        {"text":"They roll between people’s feet, and past","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"with the garlic, and away down the hill towards the","lang":"en","post":" "},
+        {"text":"porto","lang":"it","lemma":"porto","meaning":"harbour","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "A child cheers.",
+     "tokens": [
+        {"text":"A child cheers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "newLine": true,
+     "translation": "“Sorry!”",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "translation": "Tess is on her hands and knees.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is on her","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"and knees","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "“Sorry!",
+     "tokens": [
+        {"text":"Scusa","lang":"it","lemma":"scusa","meaning":"sorry","new":false,"pre":"“","post":"!"}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "I’ll buy everything!",
+     "tokens": [
+        {"text":"Compro","lang":"it","lemma":"comprare","meaning":"I buy","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":"!"}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "I’ll buy all the lemons!”",
+     "tokens": [
+        {"text":"Compro","lang":"it","lemma":"comprare","meaning":"I buy","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "newLine": true,
+     "translation": "The lemon man has a hand over his eyes.",
+     "tokens": [
+        {"text":"L’","lang":"it","lemma":"il","meaning":"the","new":false},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"dei","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":" "},
+        {"text":"has","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"over his","lang":"en","post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Then there are shoes in front of her. They are very clean shoes. Above them is a white shirt, and above that is a smile. It’s a very beautiful smile, and it knows it.\n“The last two,” he says, in perfect English, and he holds them out. “The others are free now. Let them go.”\nHe helps her up. He has green eyes, green like the sea close to the wall. He says a few quiet words to the lemon man, and gives him some money, and the shouting stops.\n“Thank you,” says Tess. “You didn’t have to do that.”\n“I wanted to meet you.”\nIn his hand there are two lemons. He gives her one, like a flower.\n“I’m Davide,” he says. “And you must be the girl who sat on the boat.”\nTess laughs. Then she looks past his white shirt, across the market, to the table with the tomatoes. The woman with the green eyes is there.\nLuca isn’t there.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Then there are shoes in front of her.",
+     "tokens": [
+        {"text":"Then there are shoes in front of her","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "They are very clean shoes.",
+     "tokens": [
+        {"text":"They are very clean shoes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "Above them is a white shirt, and above that is a smile.",
+     "tokens": [
+        {"text":"Above them is a","lang":"en","post":" "},
+        {"text":"bianca","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"shirt, and above that is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "It’s a very beautiful smile, and it knows it.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"bello","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":", "},
+        {"text":"and it knows it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "newLine": true,
+     "translation": "“The last two,” he says, in perfect English, and he holds them out.",
+     "tokens": [
+        {"text":"The last two,” he says, in perfect English, and he holds them out","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "“The others are free now.",
+     "tokens": [
+        {"text":"The others are free now","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "Let them go.”",
+     "tokens": [
+        {"text":"Let them go","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "He helps her up.",
+     "tokens": [
+        {"text":"He helps her up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "He has green eyes, green like the sea close to the wall.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"verdi","lang":"it","lemma":"verde","meaning":"green","new":false,"post":", "},
+        {"text":"verdi","lang":"it","lemma":"verde","meaning":"green","new":false,"post":" "},
+        {"text":"come","lang":"it","lemma":"come","meaning":"how","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"close to the wall","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "He says a few quiet words to the lemon man, and gives him some money, and the shouting stops.",
+     "tokens": [
+        {"text":"He says a few quiet words","lang":"en","post":" "},
+        {"text":"all’","lang":"it","lemma":"a","meaning":"to the","new":false},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"dei","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":", "},
+        {"text":"and gives him some money, and the shouting stops","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "“Thank you,” says Tess.",
+     "tokens": [
+        {"text":"Grazie","lang":"it","lemma":"grazie","meaning":"thank you","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "“You didn’t have to do that.”",
+     "tokens": [
+        {"text":"You didn’t have to do that","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“I wanted to meet you.”",
+     "tokens": [
+        {"text":"I wanted to meet you","lang":"en","pre":"“","post":".”"}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "newLine": true,
+     "translation": "In his hand there are two lemons.",
+     "tokens": [
+        {"text":"In his hand","lang":"en","post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"limoni","lang":"it","lemma":"limone","meaning":"lemons","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "translation": "He gives her one, like a flower.",
+     "tokens": [
+        {"text":"He gives her one, like","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"fiore","lang":"it","lemma":"fiore","meaning":"flower","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "newLine": true,
+     "translation": "“I’m Davide,” he says.",
+     "tokens": [
+        {"text":"I’m","lang":"en","pre":"“","post":" "},
+        {"text":"Davide","lang":"name","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "translation": "“And you must be the girl who sat on the boat.”",
+     "tokens": [
+        {"text":"And you must be the girl who sat on","lang":"en","pre":"“","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s18",
+     "newLine": true,
+     "translation": "Tess laughs.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"laughs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s19",
+     "translation": "Then she looks past his white shirt, across the market, to the table with the tomatoes.",
+     "tokens": [
+        {"text":"Then she looks past his","lang":"en","post":" "},
+        {"text":"bianca","lang":"it","lemma":"bianco","meaning":"white","new":false,"post":" "},
+        {"text":"shirt, across the","lang":"en","post":" "},
+        {"text":"mercato","lang":"it","lemma":"mercato","meaning":"market","new":false,"post":", "},
+        {"text":"to the table with the tomatoes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s20",
+     "translation": "The woman with the green eyes is there.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"verdi","lang":"it","lemma":"verde","meaning":"green","new":false,"post":" "},
+        {"text":"is there","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s21",
+     "newLine": true,
+     "translation": "Luca isn’t there.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"phrase":"non c’è: isn’t there","post":" "},
+        {"text":"c’","lang":"it","lemma":"ci","meaning":"there","new":false,"phrase":"non c’è: isn’t there"},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"phrase":"non c’è: isn’t there","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "More than one, and c’è",
+  "body": "To make a plural, *-o* becomes *-i*, *-a* becomes *-e*, and *-e* becomes *-i*: *occhi*, *barche*, *limoni*, *fiori*. To say “there is”, use *c’è*. For “there are”, use *ci sono*.",
+  "examples": [
+   {
+    "sentence": "p2s7",
+    "translation": "“The flowers are beautiful!"
+   },
+   {
+    "sentence": "p6s14",
+    "translation": "In his hand there are two lemons."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What has Tess not told anyone about?",
+   "options": [
+    "The lemons",
+    "The photo",
+    "Her job"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What does Tess see Luca do for the first time?",
+   "options": [
+    "Laugh",
+    "Shout",
+    "Buy flowers"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "Who helps Tess with the lemons?",
+   "options": [
+    "Luca",
+    "The old man with the hat",
+    "A stranger called Davide"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "“I’m Davide. You must be the girl who sat on the boat.”",
+ "teaser": "Tomorrow: a list of questions, and one that Luca won’t answer."
+}

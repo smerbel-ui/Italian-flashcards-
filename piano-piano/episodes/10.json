@@ -1,0 +1,997 @@
+{
+ "schemaVersion": 1,
+ "episode": 10,
+ "title": {
+  "it": "Domenica",
+  "en": "Sunday"
+ },
+ "newWords": [
+  {
+   "lemma": "mio",
+   "pos": "word",
+   "meaning": "my"
+  },
+  {
+   "lemma": "tuo",
+   "pos": "word",
+   "meaning": "your"
+  },
+  {
+   "lemma": "suo",
+   "pos": "word",
+   "meaning": "his, her"
+  },
+  {
+   "lemma": "famiglia",
+   "pos": "noun",
+   "meaning": "family"
+  },
+  {
+   "lemma": "domenica",
+   "pos": "noun",
+   "meaning": "Sunday"
+  },
+  {
+   "lemma": "mangiare",
+   "pos": "verb",
+   "meaning": "to eat"
+  },
+  {
+   "lemma": "pane",
+   "pos": "noun",
+   "meaning": "bread"
+  },
+  {
+   "lemma": "vino",
+   "pos": "noun",
+   "meaning": "wine"
+  },
+  {
+   "lemma": "madre",
+   "pos": "noun",
+   "meaning": "mother"
+  },
+  {
+   "lemma": "lei",
+   "pos": "word",
+   "meaning": "she, her"
+  },
+  {
+   "lemma": "poi",
+   "pos": "word",
+   "meaning": "then"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "It’s Sunday. On Sundays Aunt Rosa doesn’t work, and the whole of Porto Sereno smells of tomatoes. Tess is wearing her green dress, because the white one is now two colours.\n“Where are you eating today?” asks Rosa.\n“At Luca’s house. He has a grandfather.”\n“Yes. I know who his grandfather is.” Rosa puts a bottle of wine into her hands. She doesn’t let go of it at once. “Eat well,” she says. “And then… then come home, and we’ll talk.”",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "It’s Sunday.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "On Sundays Aunt Rosa doesn’t work, and the whole of Porto Sereno smells of tomatoes.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"lavora","lang":"it","lemma":"lavorare","meaning":"works","new":false,"post":", "},
+        {"text":"and the whole of","lang":"en","post":" "},
+        {"text":"Porto Sereno","lang":"name","post":" "},
+        {"text":"smells of tomatoes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "Tess is wearing her green dress, because the white one is now two colours.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is wearing her","lang":"en","post":" "},
+        {"text":"verde","lang":"it","lemma":"verde","meaning":"green","new":false,"post":" "},
+        {"text":"dress, because the white one is now two colours","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“Where are you eating today?” asks Rosa.",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“","post":" "},
+        {"text":"mangi","lang":"it","lemma":"mangiare","meaning":"you eat","new":true,"post":" "},
+        {"text":"oggi","lang":"it","lemma":"oggi","meaning":"today","new":false,"extra":true,"post":"?” "},
+        {"text":"asks","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“At Luca’s house.",
+     "tokens": [
+        {"text":"A","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","pre":"“","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "He has a grandfather.”",
+     "tokens": [
+        {"text":"He has","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“Yes.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "translation": "I know who his grandfather is.”",
+     "tokens": [
+        {"text":"So","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":" "},
+        {"text":"chi","lang":"it","lemma":"chi","meaning":"who","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":true,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "translation": "Rosa puts a bottle of wine into her hands.",
+     "tokens": [
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"puts a bottle of","lang":"en","post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":true,"post":" "},
+        {"text":"into her","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "She doesn’t let go of it at once.",
+     "tokens": [
+        {"text":"She doesn’t let go of it at once","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s11",
+     "translation": "“Eat well,” she says.",
+     "tokens": [
+        {"text":"Mangia","lang":"it","lemma":"mangiare","meaning":"eats","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s12",
+     "translation": "“And then… then come home, and we’ll talk.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":true,"post":"… "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"come home, and we’ll talk","lang":"en","post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "The house is behind the church. It’s an old house, with a lot of flowers. Sofia opens the door before Tess can knock.\n“My friend! How are you? This is my family!”\nThe family is Luca, in an apron. He is standing over four pans, and he looks like a man who has been told not to look nervous.\n“And your mother?” Tess asks.\n“My mother works in Bari,” says Sofia. “She eats at home one Sunday a month. So on Sundays it’s me, my brother and my grandfather. Grandpa is with his flowers. He’s eighty-two years, and he never comes when you call. First we eat.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "The house is behind the church.",
+     "tokens": [
+        {"text":"The house is behind the church","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "It’s an old house, with a lot of flowers.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"post":" "},
+        {"text":"vecchia","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"molti","lang":"it","lemma":"molto","meaning":"many","new":false,"post":" "},
+        {"text":"fiori","lang":"it","lemma":"fiore","meaning":"flowers","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "Sofia opens the door before Tess can knock.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"opens the door before","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"can knock","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "newLine": true,
+     "translation": "“My friend!",
+     "tokens": [
+        {"text":"Amica","lang":"it","lemma":"amico","meaning":"friend","new":false,"pre":"“","post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":true,"post":"!"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "translation": "How are you?",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"phrase":"come stai: how are you?","post":" "},
+        {"text":"stai","lang":"it","lemma":"stare","meaning":"you are","new":false,"phrase":"come stai: how are you?","post":"?"}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "This is my family!”",
+     "tokens": [
+        {"text":"Questa","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":true,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "newLine": true,
+     "translation": "The family is Luca, in an apron.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"is","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"in an apron","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "He is standing over four pans, and he looks like a man who has been told not to look nervous.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"is standing over four pans, and he looks like a man who has been told not to look nervous","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "newLine": true,
+     "translation": "“And your mother?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":true,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":true,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "Tess asks.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"asks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "“My mother works in Bari,” says Sofia.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"pre":"“","post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"lavora","lang":"it","lemma":"lavorare","meaning":"works","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"Bari","lang":"name","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "“She eats at home one Sunday a month.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":true,"pre":"“","post":" "},
+        {"text":"mangia","lang":"it","lemma":"mangiare","meaning":"eats","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"casa","lang":"it","lemma":"casa","meaning":"house","new":false,"phrase":"a casa: home, at home","post":" "},
+        {"text":"one","lang":"en","post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"a month","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "So on Sundays it’s me, my brother and my grandfather.",
+     "tokens": [
+        {"text":"So","lang":"en","post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":", "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "translation": "Grandpa is with his flowers.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suoi","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"fiori","lang":"it","lemma":"fiore","meaning":"flowers","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "translation": "He’s eighty-two years, and he never comes when you call.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"eighty-two","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":", "},
+        {"text":"and he never comes when you call","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "First we eat.”",
+     "tokens": [
+        {"text":"First","lang":"en","post":" "},
+        {"text":"mangiamo","lang":"it","lemma":"mangiare","meaning":"we eat","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "Luca takes the bottle and reads it.\n“It’s your aunt’s wine,” he says. “It’s good. Your aunt’s wine is always good.” He waits a moment. “But your coffee…”\n“My coffee is very good now!”\n“A little salt,” says Luca, and then he turns back to his pans. Tess can see from his shoulders that he is pleased with himself.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "Luca takes the bottle and reads it.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"takes the bottle and reads it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "newLine": true,
+     "translation": "“It’s your aunt’s wine,” he says.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "“It’s good.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "Your aunt’s wine is always good.”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"sempre","lang":"it","lemma":"sempre","meaning":"always","new":false,"extra":true,"post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "He waits a moment.",
+     "tokens": [
+        {"text":"He waits a moment","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "“But your coffee…”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tuo","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "“My coffee is very good now!”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"buono","lang":"it","lemma":"buono","meaning":"good","new":false,"post":" "},
+        {"text":"now","lang":"en","post":"!”"}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "newLine": true,
+     "translation": "“A little salt,” says Luca, and then he turns back to his pans.",
+     "tokens": [
+        {"text":"Poco","lang":"it","lemma":"poco","meaning":"a little","new":false,"extra":true,"pre":"“","post":" "},
+        {"text":"sale","lang":"it","lemma":"sale","meaning":"salt","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"he turns back to his pans","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "translation": "Tess can see from his shoulders that he is pleased with himself.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"can see from his shoulders that he is pleased with himself","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "They eat. There’s bread. There’s wine. There is pasta like small ears, then there is fish, and then there is more pasta, in case anybody is worried. “Eat, eat!” says Sofia. Luca says nothing. But every time Tess’s plate is empty, it is full again.\n“Now, like at school, in Italian,” Sofia orders. “Tell us who you are!”\nTess stands up with a piece of bread in her hand. “My name is Tess. My mother is in Australia. My sister is… very tall.”\nThey clap. Luca says something quickly to Sofia.\n“What did he say?”\n“My brother says that you have very beautiful eyes.”\n“That’s not true!” says Luca at once.\nSofia puts down her wine. “Interesting,” she says. “My brother doesn’t speak English. But he understood that.”\nLuca eats his bread. He eats it with great attention, and his ears are red.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "They eat.",
+     "tokens": [
+        {"text":"Mangiano","lang":"it","lemma":"mangiare","meaning":"eat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "There’s bread.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "There’s wine.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "There is pasta like small ears, then there is fish, and then there is more pasta, in case anybody is worried.",
+     "tokens": [
+        {"text":"There is pasta like small ears","lang":"en","post":", "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"there is fish","lang":"en","post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"there is more pasta, in case anybody is worried","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "“Eat, eat!” says Sofia.",
+     "tokens": [
+        {"text":"Mangia","lang":"it","lemma":"mangiare","meaning":"eats","new":false,"pre":"“","post":", "},
+        {"text":"mangia","lang":"it","lemma":"mangiare","meaning":"eats","new":false,"post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "Luca says nothing.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"says nothing","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "But every time Tess’s plate is empty, it is full again.",
+     "tokens": [
+        {"text":"But every time","lang":"en","post":" "},
+        {"text":"Tess’s","lang":"name","post":" "},
+        {"text":"plate is empty, it is full again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "“Now, like at school, in Italian,” Sofia orders.",
+     "tokens": [
+        {"text":"Now, like at school","lang":"en","pre":"“","post":", "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"italiano","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":",” "},
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"orders","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "“Tell us who you are!”",
+     "tokens": [
+        {"text":"Tell us who you are","lang":"en","pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "newLine": true,
+     "translation": "Tess stands up with a piece of bread in her hand.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"stands up with a piece of","lang":"en","post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":" "},
+        {"text":"in her","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "translation": "“My name is Tess.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "My mother is in Australia.",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"Australia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "My sister is… very tall.”",
+     "tokens": [
+        {"text":"Mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"… "},
+        {"text":"very tall","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "newLine": true,
+     "translation": "They clap.",
+     "tokens": [
+        {"text":"They clap","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "Luca says something quickly to Sofia.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"says something quickly to","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "newLine": true,
+     "translation": "“What did he say?”",
+     "tokens": [
+        {"text":"What did he say","lang":"en","pre":"“","post":"?”"}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "newLine": true,
+     "translation": "“My brother says that you have very beautiful eyes.”",
+     "tokens": [
+        {"text":"Mio","lang":"it","lemma":"mio","meaning":"my","new":false,"pre":"“","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":" "},
+        {"text":"says that you have","lang":"en","post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"belli","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "newLine": true,
+     "translation": "“That’s not true!” says Luca at once.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"vero","lang":"it","lemma":"vero","meaning":"true","new":false,"post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"at once","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "newLine": true,
+     "translation": "Sofia puts down her wine.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"puts down her","lang":"en","post":" "},
+        {"text":"vino","lang":"it","lemma":"vino","meaning":"wine","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s20",
+     "translation": "“Interesting,” she says.",
+     "tokens": [
+        {"text":"Interesting,” she says","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p4s21",
+     "translation": "“My brother doesn’t speak English.",
+     "tokens": [
+        {"text":"Mio","lang":"it","lemma":"mio","meaning":"my","new":false,"pre":"“","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":" "},
+        {"text":"inglese","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s22",
+     "translation": "But he understood that.”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"understood that","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p4s23",
+     "newLine": true,
+     "translation": "Luca eats his bread.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"mangia","lang":"it","lemma":"mangiare","meaning":"eats","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s24",
+     "translation": "He eats it with great attention, and his ears are red.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"eats it with great attention, and his ears are red","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Tess’s family eats in front of the news. Nobody shouts, and nobody steals food from your plate. Her mother puts the sauce in a special dish. Here the family is small, and it sounds like a football match. Tess is so happy that she almost forgets the photo in her bag. Then she remembers it.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Tess’s family eats in front of the news.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"eats in front of the news","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "Nobody shouts, and nobody steals food from your plate.",
+     "tokens": [
+        {"text":"Nobody shouts, and nobody steals food from your plate","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "Her mother puts the sauce in a special dish.",
+     "tokens": [
+        {"text":"Sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"madre","lang":"it","lemma":"madre","meaning":"mother","new":false,"post":" "},
+        {"text":"puts the sauce in a special dish","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "translation": "Here the family is small, and it sounds like a football match.",
+     "tokens": [
+        {"text":"Qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"and it sounds like a football match","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "Tess is so happy that she almost forgets the photo in her bag.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"is so happy that she almost forgets the","lang":"en","post":" "},
+        {"text":"foto","lang":"it","lemma":"foto","meaning":"photo","new":false,"post":" "},
+        {"text":"in her bag","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "Then she remembers it.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"she remembers it","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Then the garden door opens.\nIt’s a very big old man, with white hair, and the sun is behind him. In his hands he has the bread for the table.\n“Grandpa!” says Sofia. “This is my friend. She is…”\nBut he is looking at Tess. The light is on her face, and her hair has come loose. He looks at her eyes, her smile. Slowly, she stops smiling.\nThe bread falls from his hands and rolls away under the table. Nobody moves.\nThe old man reaches for the back of a chair. For a moment he looks young, and terrified. He looks at her, and she looks at him.\n“Elena?” he says.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Then the garden door opens.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"the garden door opens","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "newLine": true,
+     "translation": "It’s a very big old man, with white hair, and the sun is behind him.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"uomo","lang":"it","lemma":"uomo","meaning":"man","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"grande","lang":"it","lemma":"grande","meaning":"big","new":false,"post":", "},
+        {"text":"with white hair, and the sun is behind him","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "In his hands he has the bread for the table.",
+     "tokens": [
+        {"text":"Nelle","lang":"it","lemma":"in","meaning":"in the","new":false,"post":" "},
+        {"text":"sue","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"he has","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":" "},
+        {"text":"for the table","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "newLine": true,
+     "translation": "“Grandpa!” says Sofia.",
+     "tokens": [
+        {"text":"Nonno","lang":"it","lemma":"nonna","meaning":"grandfather","new":false,"pre":"“","post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Sofia","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "“This is my friend.",
+     "tokens": [
+        {"text":"Questa","lang":"it","lemma":"questo","meaning":"this","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"amica","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "translation": "She is…”",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "newLine": true,
+     "translation": "But he is looking at Tess.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "translation": "The light is on her face, and her hair has come loose.",
+     "tokens": [
+        {"text":"The light is on her face, and her hair has come loose","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "He looks at her eyes, her smile.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suoi","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"sorriso","lang":"it","lemma":"sorriso","meaning":"smile","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "translation": "Slowly, she stops smiling.",
+     "tokens": [
+        {"text":"Slowly, she stops smiling","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "The bread falls from his hands and rolls away under the table.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"pane","lang":"it","lemma":"pane","meaning":"bread","new":false,"post":" "},
+        {"text":"falls from","lang":"en","post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sue","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"and rolls away under the table","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "Nobody moves.",
+     "tokens": [
+        {"text":"Nobody moves","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "The old man reaches for the back of a chair.",
+     "tokens": [
+        {"text":"The old man reaches for the back of a chair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "translation": "For a moment he looks young, and terrified.",
+     "tokens": [
+        {"text":"For a moment he looks","lang":"en","post":" "},
+        {"text":"giovane","lang":"it","lemma":"giovane","meaning":"young","new":false,"post":", "},
+        {"text":"and terrified","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "translation": "He looks at her, and she looks at him.",
+     "tokens": [
+        {"text":"Lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "newLine": true,
+     "translation": "“Elena?” he says.",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":"?” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Mine, yours, his, hers",
+  "body": "*Mio*, *tuo* and *suo* match the thing you own, not the owner: *il mio vino*, *la mia casa*. *Suo* means both “his” and “her”. With one close relative, leave out the article: *mia madre*, *tuo fratello*.",
+  "examples": [
+   {
+    "sentence": "p4s11",
+    "translation": "“My name is Tess."
+   },
+   {
+    "sentence": "p4s12",
+    "translation": "My mother is in Australia."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What is Luca doing when Tess arrives?",
+   "options": [
+    "Cooking lunch",
+    "Painting",
+    "Sleeping in the garden"
+   ],
+   "answer": 0
+  },
+  {
+   "lang": "en",
+   "prompt": "How does Sofia know that Luca understands English?",
+   "options": [
+    "He reads English books",
+    "He answers before she translates",
+    "Piero told her"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "Why does the old man drop the bread?",
+   "options": [
+    "It’s too hot",
+    "He’s angry with Luca",
+    "He thinks Tess is Elena"
+   ],
+   "answer": 2
+  }
+ ],
+ "hook": "The bread falls from his hands. “Elena?”",
+ "teaser": "Tomorrow: the summer of 1965."
+}

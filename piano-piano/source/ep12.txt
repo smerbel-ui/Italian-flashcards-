@@ -1,0 +1,52 @@
+it: Il quaderno
+en: The Notebook
+new: leggere; scrivere; vedere; prendere; lettera; quaderno; sera; sempre; ancora; vicino; anche
+grammar: Verbs in -ere
+body: Verbs in *-ere* take *-o* for "I", *-i* for "you" and *-e* for "he" or "she": *leggo, leggi, legge*. *Scrivere*, *vedere* and *prendere* work in the same way.
+hook: He writes one whole sentence and closes the cover. "Read it when you know enough."
+teaser: Tomorrow: a day off, a small motorboat, and nobody else for miles.
+---
+[Tess compra un quaderno]<Tess buys a notebook>. [È piccolo e verde]<It's small and green>. [In questo quaderno Tess scrive tutto]<In this notebook Tess writes everything>: the words she knows, the words she wants, [le parole nuove]<the new words>, [e anche le parole che non capisce]<and also the words that she doesn't understand>. [Scrive al bar{bar}]<She writes in the café>. She writes on the harbour wall. [Scrive sempre]<She is always writing>.
+"[Cosa scrivi]<What are you writing>?" asks Sofia.
+"[Scrivo le parole di tuo fratello]<I'm writing down your brother's words>."
+"Ah, [un quaderno piccolo]<a small notebook>," says Sofia.
+
+[La sera]<In the evening> the café is quiet. [Adesso{now} Luca prende il caffè anche la sera]<Now Luca has his coffee in the evening too>.
+§[Luca prende il quaderno e legge]<Luca takes the notebook and reads>. He has his pencil.
+"[Ancora]<Again>," he says.
+"[Ancora]<Again>? [Cosa trovi]<What do you find> wrong with it?"
+"[Vedi questa parola]<Do you see this word>? [Tu scrivi]<You write> *aqua*."
+"It's water!"
+"[Acqua]. With a C and a Q."
+"[Perché]?"
+"[Perché è italiano]<Because it's Italian>," says Luca.
+[Tess scrive ancora%%Means "writes it again". "La riscrive" would be more exact.%%]<Tess writes it again>. [Lui è vicino]<He is close>. [È molto vicino]<He's very close>. He smells of wood and salt, and she spells it wrong a second time.
+
+The corrections start to change.
+[Vicino alla parola limone]<Next to the word "limone"> there is now a lemon with an angry face. [Vicino alla parola bello c'è un fiore]<Next to the word "bello" there is a flower>. [Vicino alla parola sale]<Next to the word "sale"> he has drawn a small cup, with a skull on it. [Vicino alla parola nonna non c'è]<Next to the word "nonna" there is no> drawing. There is only a line under it, very straight, done with care. [Tess vede anche questo]<Tess sees this too>. She doesn't say anything.
+She has begun to look forward to her mistakes. Once or twice, she has made one on purpose.
+
+"§[Scrivi sempre la sera]<Do you always write in the evening>?" he asks her.
+"[Sì, sempre]<Yes, always>. [E tu]<And you>? [Leggi]<Do you read>? [Scrivi]<Do you write>?"
+"[Io leggo]<I read>. I don't write. [Mio nonno scrive]<My grandfather writes>." He turns the pencil over. "[Lui ha molte lettere a casa]<He has a lot of letters at home>. [Vecchie lettere di amici]<Old letters from friends>. [Ma non ha una lettera di Elena]<But he doesn't have a letter from Elena>."
+Tess has thought about this every night since Sunday.
+"[Mia nonna]<My grandmother> answered everything," she says. "She answered birthday cards. [È una donna che scrive sempre]<She's a woman who always writes>. [Una lettera d'amore]<A love letter>, and she doesn't answer? [Io non capisco]<I don't understand>."
+"[Anche io non capisco]<I don't understand either>," says Luca.
+
+One [sera], it gets late. The moths go round the lamp.
+"[Siete ancora qui, voi due]<Are you two still here>?" calls [zia Rosa]<Aunt Rosa> from the stairs. She doesn't sound sorry about it.
+Tess pushes [il quaderno]<the notebook> across the table. "[Scrivi anche tu]<You write too>," she says. "Go on. Something for me to read."
+[Luca prende il quaderno]<Luca takes the notebook>. [Guarda Tess]<He looks at Tess>. He looks out at the dark harbour, where [la barca]<the boat> is. [Poi scrive]<Then he writes>.
+He writes the way he works. He chooses one word, and looks at it, and fits it against the next one. It is one whole sentence. She counts nine [parole].
+
+"[Chi]... no. [Vedo la parola barca]<I can see the word "barca">," she says, trying to read it upside down. "Twice! [E vedo]<And I see>..."
+[Luca prende il quaderno]<Luca takes the notebook>, and he closes it.
+"[Non ancora]<Not yet>," he says.
+"[Quando]?"
+"[Quando]..." He puts [il quaderno]<the notebook> into her hands, and for a second he doesn't let go. "Read it when you know enough."
+He says it in English, slowly, and there is nothing wrong with it at all.
+[Poi]<Then> he takes his jacket and goes, and Tess sits there [con il quaderno]<with the notebook>. [È come una lettera]<It's like a letter>. [È una lettera di]<It's a letter of> nine [parole], [e lei non sa leggere]<and she can't read it>.
+---
+Q: What do Luca's corrections turn into? | *Little drawings | Long lessons | A letter to Rosa
+Q: What puzzles Tess about Piero's story? | The colour of the boat | *Her grandmother always answered letters | Piero's age
+Q: What does Luca write in the notebook? | A shopping list | *A sentence that she can't read yet | His phone number

@@ -1,0 +1,44 @@
+it: Per Elena
+en: For Elena
+new: si; sedersi; fermarsi; innamorarsi; svegliarsi; se; restare; coraggio; caro; tardi
+grammar: Doing it to yourself
+body: Some verbs carry a small word that points back to the person: *mi siedo* (I sit down), *ti siedi* (you sit down), *si siede* (he or she sits down). Their base form ends in *-si*: *sedersi*, *fermarsi*, *svegliarsi*.
+hook: "Don't be like me," Piero says. And Tess reaches for her notebook.
+teaser: Tomorrow: Tess reads Luca's sentence. So can you.
+---
+[Quando si sveglia, Tess è già alla porta]<When he wakes up, Tess is already at the door>.
+He sees what she has in her hand, [e si ferma]<and he stops>. "[Siediti, cara]<Sit down, my dear>," he says after a while.
+§[Tess si siede vicino a Piero]<Tess sits down near Piero>. [Mette la chiave e la lettera sul tavolo]<She puts the key and the letter on the table>. "[Era dentro la barca, sotto il nome]<It was inside the boat, under the name>." "[Caro Piero]<Dear Piero>," she says. "[Sei pronto]<Are you ready>?"
+"[Sono pronto da]<I've been ready for> sixty years," says the old man.
+"[I miei occhi sono vecchi]<My eyes are old>," he says. "[Leggi tu, per_favore]<You read it, please>."
+So she does. It is his own letter, sixty years late, in a foreign accent, [e lei capisce tutto]<and she understands everything>.
+
+[Cara Elena]<Dear Elena>,
+[è tardi, e tutto il paese dorme]<it's late, and the whole town is asleep>. [Io no]<Not me>.
+[Domani tu parti, e io non ho il coraggio di parlare. Così scrivo]<Tomorrow you're leaving, and I don't have the courage to speak. So I'm writing>.
+[Mi sono innamorato di te il primo giorno, quando hai comprato il pane]<I fell in love with you on the first day, when you bought the bread>. [Quando mi sveglio, penso a te. Ho un solo desiderio, e sei tu]<When I wake up, I think of you. I have only one wish, and it's you>. §[Quando tu ridi, io mi fermo]<When you laugh, I stop>.
+[Non ho soldi. Ho due mani forti, e una barca con il tuo nome]<I have no money. I have two strong hands, and a boat with your name>.
+[Se vuoi partire, parti. Io ti ricordo per tutta la vita]<If you want to leave, leave. I'll remember you all my life>. [Ma se vuoi restare, resta. Resta con me]<But if you want to stay, stay. Stay with me>.
+[Io sono qui. Sono sempre qui]<I'm here. I'm always here>. [Un bacio]<A kiss>.
+Piero
+
+[Tess si ferma]<Tess stops>. She has to wipe her face with her sleeve. [Mentre lei legge, lui guarda dalla finestra]<While she reads, he looks out of the window>, at the lemon tree and the [mare] behind it.
+"[Un bravo ragazzo]<A good boy>," says Piero softly. "[Ma senza coraggio]<But without courage>. [Ha portato la lettera al porto, e poi l'{lo:it} ha portata qui]<He took the letter to the harbour, and then he brought it back here>."
+"[Se lei]<If she>..." says Tess. "Would she have stayed? [Lei voleva restare]<Did she want to stay>?"
+"[Nessuno lo{lo:it} sa]<Nobody knows>. If she says no, [piangi]<you cry>, [e poi ti svegli e lavori]<and then you wake up and you work>. But "I don't know'..." He shakes his head. "[Quello non finisce mai]<That never ends>."
+
+There is one more thing, and it isn't Tess's to keep.
+"Piero," she says. "[Elena è tornata]<Elena came back>. [Una volta, con zia Rosa]<Once, with Aunt Rosa>. [Si è fermata al porto, e ha pianto]<She stopped at the harbour, and she cried>. [Anche lei si è innamorata]<She fell in love too>. I think it was the same day."
+[Il vecchio si siede]<The old man sits back down>, although he was already sitting. [Piange e ride insieme]<He's crying and laughing at once>.
+"[È tornata]<She came back>," he says. "[È venuta davvero]<She really came>. [Non sono triste, Tess. Non credo ai miei occhi]<I'm not sad, Tess. I don't believe my eyes>."
+[Poi prende le mani di Tess]<Then he takes Tess's hands>.
+"[Cara ragazza]<Dear girl>. [Luca è come me]<Luca is like me>. [Si è innamorato, e ha paura]<He has fallen in love, and he's afraid>. [E anche tu ti sei innamorata, e anche tu hai paura]<And you've fallen in love too, and you're afraid too>. [Se nessuno parla]<If nobody speaks>, somebody finds a letter in sixty years. Don't be like me. [Per me è tardi. Per voi non è tardi]<For me it's late. For you two it isn't late>. [Coraggio, Tess! Un altro po'{poco:bit} di coraggio%%Is the second half natural?%%]<Courage, Tess! Another bit of courage>."
+
+[Quando Tess torna a casa è tardi]<When Tess gets home it's late>. She is quiet on the stairs, [ma zia Rosa non si sveglia]<but Aunt Rosa doesn't wake up>. [Si sente la pioggia]<You can hear the rain>.
+[Si siede alla finestra]<She sits down at the window>. On the table there is [un piccolo quaderno verde]<a small green notebook>, and in it, somewhere near the middle, there are nine words that she has never been able to read.
+"Read it when you know enough," he said.
+[Tess apre il quaderno]<Tess opens the notebook>.
+---
+QI: Chi legge la lettera? | Piero | *Tess | Zia Rosa || Who reads the letter? | Piero | Tess | Aunt Rosa
+QI: Cosa voleva Piero? | *Restare con Elena | Vendere la barca | Partire || What did Piero want? | To stay with Elena | To sell the boat | To leave
+QI: Cosa ha fatto Elena quando è tornata? | Ha chiamato Piero | *Ha pianto al porto | Ha comprato una casa || What did Elena do when she came back? | She called Piero | She cried at the harbour | She bought a house

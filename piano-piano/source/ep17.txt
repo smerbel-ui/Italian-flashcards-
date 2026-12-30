@@ -1,0 +1,52 @@
+it: La pioggia
+en: Rain
+new: piacere; mi; ti; pioggia; cucina; musica; ballare; ridere; luce; quasi; primo
+grammar: Mi piace
+body: Italian doesn't say "I like the rain". It says "the rain is pleasing to me": *mi piace la pioggia*. For more than one thing, use *piacciono*: *ti piacciono i limoni?* And *mi piaci* means "I like you".
+hook: "Mi piaci," he says, very quietly. Then Sofia is at the door, soaked. "It's Grandpa."
+teaser: Tomorrow: a night in plastic chairs, and an old man's confession.
+---
+[È la prima{primo:first} pioggia dell'estate, e c'è un vento molto forte{strong}]<It's the first rain of the summer, and there's a very strong wind>. [Il cielo è quasi]<The sky is almost> black. [Oggi zia Rosa è a casa di un'amica]<Today Aunt Rosa is at a friend's house>, and Tess is closing the café when the door flies open.
+[È Luca]<It's Luca>. He looks like something the sea has sent back.
+"[Ho un problema al cantiere, e non posso andare a casa]<I have a problem at the yard, and I can't get home>," he says. "[La strada è un mare]<The street is a sea>."
+There is a bang like the end of the world, [e la luce va via]<and the light goes out>.
+"[La luce]<The light>," says Tess in the dark.
+"[Vedo%%A joke: the light has gone out and he answers "I see". Does it work in Italian?%%]<I see>," says Luca. [Ma non vede quasi niente]<But he can see almost nothing>, and he walks into a table.
+[E Tess ride. Ride, ride, ride]<And Tess laughs. She laughs and laughs>. After a week of [buongiorno] and [ho molto lavoro{lavoro:work}]<I have a lot of work>, it's like taking off tight shoes.
+
+[In cucina]<In the kitchen> there are candles. [È una luce piccola, ma bella]<It's a small light, but a beautiful one>.
+"[Ti piace il pane]<Do you like bread>?" she asks. "§[Ti piacciono i limoni]<Do you like lemons>? [O vuoi mangiare un limone]<Or do you want to eat a lemon>?"
+"[Mi piace tutto]<I like everything>," says Luca. "[Quasi tutto]<Almost everything>. [Il sale nel caffè non mi piace]<I don't like salt in my coffee>."
+[Ridono insieme]<They laugh together>. She has waited all summer to ask.
+"[La prima{primo:first} volta]<The first time>. You drank it. [Perché]? [Racconta]<Tell me>."
+[Adesso Luca non ride]<Now Luca isn't laughing>. He looks into the pan.
+"[Ricordo le tue mani]<I remember your hands>," he says. "You were holding the spoon [con due mani]<with two hands>."
+Tess finds that she has to look for the garlic. It is in her hand.
+
+[Zia Rosa ha una vecchia radio{radio}]<Aunt Rosa has an old radio>, with batteries. [Tess cerca{looks for} musica]<Tess looks for some music>. [Prima{primo:first} c'è]<First there's> a noise like frying, [e poi c'è musica, una vecchia storia d'amore]<and then there's music, an old love story>.
+"[Ti piace questa musica? Ti piace ballare]<Do you like this music? Do you like dancing>?" she asks.
+"[Io non ballo]<I don't dance>," says Luca. "I stand."
+[Ma ballano]<But they dance>. [Ballano in cucina, con la musica e la pioggia]<They dance in the kitchen, with the music and the rain>. [Luca balla come una sedia{chair}]<Luca dances like a chair>. He counts under his breath, and he looks at the floor.
+"[Noi balliamo]<We're dancing>," says Tess. "[Devi guardare me]<You have to look at me>."
+[Lui guarda lei]<He looks at her>.
+That is a mistake. Nobody is counting now. [La musica finisce, ma loro no]<The music finishes, but they don't>. [Sentono la pioggia sulla finestra, e il vento]<They hear the rain on the window, and the wind>.
+
+"§[Mi piace la pioggia]<I like the rain>," says Tess. Her voice comes out smaller than she meant.
+"[Mi piace questa cucina]<I like this kitchen>," says Luca.
+"[Quella sera, in piazza]<That evening, in the square>. It was only a dinner."
+"[So]<I know>."
+"And thank you [per le stelle]<for the stars>. [Mi piacciono molto]<I like them very much>."
+He nods. He still has one [mano] on her back, and he seems to have forgotten that it's his.
+"[Mi piace]<I like>..." he says, and he stops. He tries again, the way he tries a new piece of wood, turning it round to find the side that fits. [È quasi senza{without} voce]<He almost has no voice>.
+"[Mi piaci]<I like you>," he says.
+Two words. In English you could say them to your dentist. [Ma in italiano, in quella cucina, in quella luce, non sono parole piccole]<But in Italian, in that kitchen, in that light, they aren't small words>.
+
+[Tess sa cosa vuole dire{to say}]<Tess knows what she wants to say>. She has known for weeks. She even knows the grammar.
+"[Anche tu mi]<You also>..."
+[E la luce ritorna]<And the light comes back>, hard and white. [La porta è aperta]<The door is open>.
+[È Sofia]<It's Sofia>. The rain is running down her face, or something is. [Per la prima{primo:first} volta, Sofia non ride]<For the first time, Sofia isn't laughing>.
+"Luca," she says. "[Il nonno]<It's Grandpa>."
+---
+Q: Why does Luca stay at the café? | *The storm has flooded the street | He's hungry | Rosa invited him
+Q: Why did he drink the salty coffee? | He was thirsty | *He saw how nervous Tess was | He lost a bet
+QI: Cosa dice Luca a Tess? | Non parlo inglese | *Mi piaci | Vai a casa || What does Luca say to Tess? | I don't speak English | I like you | Go home

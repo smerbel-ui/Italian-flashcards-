@@ -1,0 +1,68 @@
+it: Piano piano
+en: Little by Little
+new: scendere; amare; baciare; vestito; cominciare; fine; sorpresa; perfetto
+grammar: Yesterday, today, tomorrow
+body: You can now say when things happen: how they were (*avevo paura*), what happened (*ho letto*), how they are (*sono felice*) and what will come (*cominceremo*). Thirty evenings ago you knew the word *no*.
+hook: The end. And the beginning.
+teaser: The story is finished, and it's yours to read again whenever you like.
+---
+[Tess apre la lettera]<Tess opens the letter>. [Il blu è ancora sulla carta]<The blue is still on the paper>.
+
+[Cara Tess]<Dear Tess>,
+[ho solo tre minuti, e non sono bravo con le parole. Tu sì]<I only have three minutes, and I'm not good with words. You are>.
+[Mio nonno ha scritto una lettera come questa, e poi ha avuto paura. Anche io ho paura]<My grandfather wrote a letter like this one, and then he was afraid. I'm afraid too>. [Ma ho fiducia in te, e questa lettera arriva]<But I trust you, and this letter is arriving>.
+[Prima di te ogni giorno era lo stesso. Ora ogni giorno è diverso]<Before you every day was the same. Now every day is different>. [Mi sveglio, e il mondo comincia con te]<I wake up, and the world begins with you>.
+[Ti ho promesso di non chiedere. Ho sbagliato, e ora chiedo la cosa più importante: vuoi restare]<I promised you I wouldn't ask. I was wrong, and now I'm asking the most important thing: do you want to stay>?
+[Sei libera. Ma ti amo, e mi manchi già]<You're free. But I love you, and I miss you already>.
+[Firmo con la mano blu]<I'm signing with my blue hand>.
+Luca
+
+"[Devo scendere! Voglio scendere]<I have to get off! I want to get off>!" shouts Tess.
+"[Qui]<Here>?" says the driver.
+"[Sì! Subito]<Yes! Right away>!"
+The bus stops. [Tess scende, e corre verso di lui]<Tess gets off, and runs towards him>.
+Luca is still standing in the road, where she left him, trying to breathe. He has got the last word ready.
+"[Sei scesa]<You got off>," he says. "[Speravo solo]<I only hoped>..."
+"Luca," says Tess. "[Dove va questo autobus]<Where does this bus go>?"
+[Luca guarda l'autobus per molto tempo]<Luca looks at the bus for a long time>.
+"[In città]<To the city>," he says. "[A Bari]<To Bari>."
+"[E dove torna questa sera]<And where does it come back to this evening>?"
+[Silenzio].
+"[Qui]<Here>," says Luca.
+[E Tess comincia a ridere]<And Tess starts to laugh>. She laughs until she has to hold on to his sleeve. "[Ho cambiato vita! A settembre comincio a studiare]<I've changed my life! In September I start studying>! [Ho deciso per me]<I decided for myself>. [Torno presto, Luca. Torno per cena]<I'll be back soon, Luca. I'll be back for dinner>!"
+"[Ma la valigia]<But the suitcase>... [Il biglietto]<The ticket>..."
+"[Nella valigia c'è il pane]<There's bread in the suitcase>."
+"[Zia Rosa lo{lo:it} sapeva]<Did Aunt Rosa know>?"
+"[Zia Rosa sa sempre tutto]<Aunt Rosa always knows everything>."
+"[Che sorpresa]<What a surprise>," says Luca weakly, and he sits down in the road. "[È una bella sorpresa. È una grande sorpresa. Un'altra sorpresa così, e finisco in ospedale]<It's a lovely surprise. It's a big surprise. One more surprise like that, and I'll end up in hospital>."
+"[Mi perdoni]<Do you forgive me>?"
+"[Ti perdono]<I forgive you>." [E comincia a ridere anche lui]<And he starts to laugh too>.
+
+[Lei si siede vicino a lui, e finalmente lo{lo:him} abbraccia]<She sits down next to him, and at last she hugs him>.
+"§[Ieri avevo paura, oggi sono felice]<Yesterday I was afraid, today I'm happy>," he says into her hair.
+"[Sì]," says Tess.
+"[Sì cosa]<Yes what>?"
+"[Hai fatto la domanda. E io rispondo: sì, voglio restare]<You asked the question. And I'm answering: yes, I want to stay>." She has the grammar, this time. She has all of it. "[Ti amo. Ti amo anche io]<I love you. I love you too>."
+[Lui guarda Tess come il primo giorno, quando ha preso il caffè con il sale]<He looks at Tess the way he did on the first day, when he drank the coffee with the salt>.
+"[Ti posso baciare]<Can I kiss you>?" he asks.
+"[È la domanda meno difficile dell'estate]<It's the least difficult question of the summer>," says Tess.
+[E si baciano]<And they kiss>. [Non è un bacio perfetto]<It isn't a perfect kiss>. [Lei ride, e tutta la gente dell'autobus guarda, con il telefono in mano]<She's laughing, and everyone on the bus is watching, phone in hand>. [È meglio di un bacio perfetto. È dolce, è lungo, è giusto]<It's better than a perfect kiss. It's sweet, it's long, it's right>. [Lui la{lo:her} bacia ancora, e lei bacia lui]<He kisses her again, and she kisses him>.
+"[Continuate]<Keep going>!" [dice qualcuno sull'autobus]<says someone on the bus>.
+
+[Poi Tess guarda il suo vestito, il vestito di Elena]<Then Tess looks at her dress, Elena's dress>. [Sul vestito c'è una mano blu]<On the dress there's a blue hand>.
+"[Scusa]<Sorry>," says Luca. "[Il tuo vestito]<Your dress>..."
+"[No]," says Tess. "[Prima era bello. Ora è perfetto]<Before, it was beautiful. Now it's perfect>."
+"[Perfetto]<Perfect>?"
+"[Elena amava il blu]<Elena loved blue>."
+[L'autobus parte, e lei deve salire]<The bus is leaving, and she has to get on>. [Ma lui non lascia la sua mano]<But he doesn't let go of her hand>. [Un ultimo bacio. Poi un altro ultimo bacio]<One last kiss. Then another last kiss>.
+"[È la fine dell'estate]<It's the end of the summer>," he says.
+"[È la fine di una pagina]<It's the end of a page>. [Non è la fine della storia. Non ha una fine, questa%%The word order is meant to sound spoken.%%]<It isn't the end of the story. This one doesn't have an end>. §[Domani cominceremo insieme]<Tomorrow we'll begin together>."
+"[Cominciare cosa]<Begin what>?"
+"[Tutto]<Everything>."
+"[E come si fa]<And how do you do that>?" says Luca. [Non ha paura. È una domanda vera]<He isn't afraid. It's a real question>.
+Tess has a lot of words now. [Ma due sono abbastanza]<But two are enough>.
+"[Piano piano]<Little by little>," she says.
+---
+QI: Cosa chiede Luca nella lettera? | *Se Tess vuole restare | Se Tess ha il biglietto | Dove va l'autobus || What does Luca ask in the letter? | If Tess wants to stay | If Tess has the ticket | Where the bus is going
+QI: Perché ride Tess? | La lettera è sbagliata | *L'autobus va solo a Bari, e torna la sera | Luca non può correre || Why is Tess laughing? | The letter is wrong | The bus only goes to Bari, and comes back in the evening | Luca can't run
+QI: Cosa c'è sul vestito di Tess? | Il caffè | Un fiore | *Una mano blu || What is on Tess's dress? | Coffee | A flower | A blue hand

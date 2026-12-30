@@ -1,0 +1,43 @@
+it: La chiave
+en: The Key
+new: dire; mettere; chiave; chiudere; rispondere; padre; arrabbiato; sotto; carta; momento
+grammar: Short past forms
+body: Some very common verbs have a short past form that you simply learn: *dire* becomes *detto*, *fare* becomes *fatto*, *scrivere* becomes *scritto*, *mettere* becomes *messo*, *vedere* becomes *visto* and *chiudere* becomes *chiuso*.
+hook: Behind a loose board is an envelope, yellow with age. "Per Elena."
+teaser: Tomorrow: a letter arrives, sixty years late.
+---
+"[Un momento]<One moment>," says Davide. "[Solo un momento]<Only a moment>."
+Tess doesn't let him in. [Ma non chiude la porta]<But she doesn't close the door>.
+"[Perché sei venuto]<Why have you come>?"
+"[Posso parlare]<Can I speak>? [Ho parlato con mio padre]<I've spoken to my father>," he says. "[Non è contento. È arrabbiato con me]<He isn't pleased. He's angry with me>."
+"[Tu hai visto la parola]<You saw the word>," says Tess. "[Cantiere]. §[Hai detto la verità]<Did you tell the truth>? [No, non hai detto niente! E io ho creduto a te]<No, you didn't say anything! And I believed you>!"
+[Davide non risponde]<Davide doesn't answer>.
+"[Rispondi]<Answer me>!"
+"I thought you knew," he says. "[Poi ho visto che non sapevi]<Then I saw that you didn't know>. [Mio padre era{was} molto contento]<My father was very pleased>. And I thought, I'll say something [in un altro momento]<at another moment>. [È stato facile non dire niente]<It was easy not to say anything>."
+Tess understands that. She understands it much too well, [e per questo è più arrabbiata]<and that makes her angrier>.
+"[Luca è partito per colpa mia, e per colpa tua]<Luca left because of me, and because of you>! You don't lie, Davide. [Tu chiudi gli occhi]<You close your eyes>. [Con te tutto è facile, e quando c'è un problema, tu hai un bel sorriso]<With you everything is easy, and when there's a problem, you have a beautiful smile>! [Lui sa cosa vuole. E tu? Tu cosa vuoi]<He knows what he wants. And you? What do you want>?"
+It is only when she stops that she notices. She didn't look up one word.
+[Davide guarda le sue scarpe bianche. È triste davvero]<Davide looks at his white shoes. He really is sad>.
+"[Mio padre non lo{lo:it} sa, ma mi piace la musica]<My father doesn't know it, but I like music>," he says at last, very quietly. "[Mio padre compra e vende]<My father buys and sells>. "He has never asked me that." [Mette i soldi sul tavolo del bar]<He puts the money on the café table>, although she shakes her head. [Poi esce, senza il suo sorriso]<Then he goes out, without his smile>.
+
+[Zia Rosa sta preparando il caffè]<Aunt Rosa is making coffee> when Sofia comes in out of the rain. She is still angry.
+"[Sono arrabbiata con te]<I'm angry with you>," she says. "[E sono arrabbiata con mio fratello]<And I'm angry with my brother>. §[Ho scritto a Luca, e lui non ha risposto]<I wrote to Luca, and he didn't answer>."
+"[Ieri ho scritto anche io]<Yesterday I wrote too>," says Tess.
+"[E]<And>?"
+"[Niente]. [Non risponde]<He doesn't answer>."
+Sofia looks at her for a long time. [Poi mette una chiave sul tavolo]<Then she puts a key on the table>. It is as long as her hand.
+"[Prendi questa chiave]<Take this key>. [È la chiave del cantiere]<It's the key to the boatyard>. In the [ospedale] Grandpa made me promise. [Tu devi cercare ancora]<You have to keep looking>." She is already at the door. "[Ho detto che sono arrabbiata]<I said that I'm angry>," she says. "[Non ho detto che non ti aiuto]<I didn't say that I won't help you>."
+
+[È notte. Tess apre il cantiere con la chiave, e chiude la porta]<It's night. Tess opens the boatyard with the key, and closes the door>. Without Luca it is much too big. [Mette la luce sul tavolo]<She puts the light on the table>.
+[Cerca sotto la barca, sotto il tavolo, dentro la barca]<She looks under the boat, under the table, inside the boat>. [Mentre cerca, sente la pioggia]<While she looks, she hears the rain>. [Un'ora, due ore. Niente]<One hour, two hours. Nothing>.
+[È quasi domani]<It's almost tomorrow>. She sits back on her heels. She is tired, and her light is dying. [Non con gli occhi]<Not with your eyes>, says a voice in her head, from June. [Trovi tutto con la mano]<You find everything with your hand>.
+[Tess chiude gli occhi]<Tess closes her eyes>.
+[Mette un'altra volta la mano sulla barca]<She puts her hand on the boat once more>. [Piano piano, la sua mano va sul legno{wood}]<Little by little, her hand goes over the wood>. [Va dove c'è il nome, ma dentro, sotto le lettere]<It goes to where the name is, but inside, under the letters>. Smooth. Smooth. [E poi, un momento]<And then, wait a moment>...
+One board is moving.
+[Sotto c'è una carta%%For a sealed envelope. "Una busta" would be more exact.%%]<Under it there's a paper>. [Tess prende la carta]<Tess takes the paper>. [È una carta vecchia]<It's an old paper>, as soft as cloth and as yellow as [un limone]<a lemon>. No one has ever opened it.
+[Sulla carta ci sono solo due parole]<On the paper there are only two words>.
+[Per]<For> Elena.
+---
+QI: Cosa ha sbagliato Davide? | *Ha visto la parola e non ha detto niente | Ha preso la lettera | Ha venduto il bar || What did Davide do wrong? | He saw the word and said nothing | He took the letter | He sold the café
+QI: Cosa porta Sofia? | Una lettera di Luca | *Una chiave | Il pane || What does Sofia bring? | A letter from Luca | A key | Bread
+QI: Come trova la lettera Tess? | Chiede a Piero | Con la luce | *Con la mano || How does Tess find the letter? | She asks Piero | With the light | With her hand

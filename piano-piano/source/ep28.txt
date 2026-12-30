@@ -1,0 +1,41 @@
+it: Elena in mare
+en: Elena at Sea
+new: lasciare; valigia; libero; ultimo; abbracciare; finalmente; promettere; chiedere
+grammar: Wishes
+body: To say what you would like, or what someone could do, use *vorrei* (I would like) and *potresti* (you could). They are softer than *voglio* and *puoi*, and very useful in cafés.
+hook: "I won't ask you to stay," he says. She waits for the rest. There isn't any.
+teaser: Tomorrow: the first of September, and a bus.
+---
+[È l'ultimo giorno dell'estate. Domani è settembre]<It's the last day of the summer. Tomorrow is September>. [Ieri tutti hanno deciso, tutti hanno firmato, e finalmente il cantiere è del paese]<Yesterday everyone decided, everyone signed, and finally the boatyard belongs to the town>.
+[L'ultimo nome sulla carta è quello di Davide]<The last name on the paper is Davide's>.
+"[Mio padre è arrabbiato, e non parla con me]<My father is angry, and he isn't speaking to me>," he tells Tess. He looks tired, and his shoes are dirty. "[Ma sono libero]<But I'm free>. [Voglio studiare musica, in città]<I want to study music, in the city>. [È un vecchio sogno]<It's an old dream>."
+"[È una buona idea]<That's a good idea>," says Tess, and she means it. "[È difficile, essere libero]<It's difficult, being free>."
+"[Sì]. [Ma è meglio]<But it's better>."
+
+[Tutta la gente del paese è al porto]<All the people of the town are at the harbour>. [Ogni bambino ha un gelato, e tutti hanno il telefono in mano]<Every child has an ice cream, and everyone has their phone in their hand>. [Piero è già seduto dentro la barca]<Piero is already sitting inside the boat>, at the very front, in a tie.
+"[Nonno, hai promesso]<Grandpa, you promised>!" shouts Sofia. "[Hai promesso al medico di non ballare]<You promised the doctor that you wouldn't dance>!"
+"[Io prometto molte cose]<I promise a lot of things>," says Piero. [Poi mette la mano sul nome blu]<Then he puts his hand on the blue name>. "[Ho fiducia in questa barca]<I trust this boat>. [È la prima{primo:first} e l'ultima barca che ho fatto per amore]<It's the first and last boat that I made for love>. [Lasciate la barca]<Let the boat go>!"
+[Gli uomini lasciano la barca]<The men let the boat go>. For a moment nobody breathes. The old boat slides, and groans, and touches the water...
+[Ed è libera]<And it's free>.
+[Finalmente, dopo molti anni,]<Finally, after many years,> the *Elena* is dancing.
+
+[Tutti sono felici, tutti piangono, tutti si abbracciano]<Everyone is happy, everyone is crying, everyone hugs each other>. [Zia Rosa piange più forte di tutti]<Aunt Rosa cries louder than anyone>. [Un uomo che non parla mai abbraccia il medico]<A man who never speaks hugs the doctor>. [Sofia abbraccia Davide, poi lascia Davide, poi è molto arrabbiata]<Sofia hugs Davide, then she lets go of Davide, then she's very angry>.
+Only Piero isn't crying. [Ha una vecchia lettera in mano]<He has an old letter in his hand>, and he is looking far out. [È lo stesso mare, è lo stesso porto]<It's the same sea, it's the same harbour>.
+"[Finalmente]<At last>," he says. "[Finalmente, Elena]<At last, Elena>."
+
+[Tess e Luca sono vicini, sul porto]<Tess and Luca are close together, on the harbour>. Their boat is in the sea, and their hands have nothing left to do.
+[Luca pensa a una valigia e a un biglietto]<Luca is thinking about a suitcase and a ticket>. [Una valigia aperta, una valigia grande]<An open suitcase, a big suitcase>.
+"[Domani parto presto]<Tomorrow I'm leaving early>," says Tess.
+[È la verità, ma non è tutta la verità]<It's the truth, but it isn't the whole truth>. She could say the rest now. It's one sentence. [Ma prima{prima:first} vorrebbe una domanda]<But first she would like a question>. A woman in her family has already left this harbour without one.
+"[Lo{lo:it} so]<I know>," says Luca. [Non dice niente della valigia]<He says nothing about the suitcase>.
+[Chiedi, pensa Tess. Chiedi, e io ti rispondo]<Ask, thinks Tess. Ask, and I'll answer you>.
+[Coraggio, pensa Luca. Cerca le parole giuste, prova, sceglie]<Courage, thinks Luca. He looks for the right words, he tries, he chooses>. "§[Vorrei]<I would like>..." he says.
+[Lei si ferma. Si ferma anche il vento]<She stops. Even the wind stops>.
+"§[Vorrei un'altra estate]<I'd like another summer>," says Luca. [La sua voce è dolce e triste]<His voice is gentle and sad>. "[Ma il tempo cambia]<But time changes things>. [Tu sei libera, e io ti prometto una cosa]<You're free, and I promise you one thing>. [Non ti chiedo di restare]<I won't ask you to stay>."
+[Tess ascolta, e spera]<Tess listens, and hopes>. [Chiedi]<Ask>! [C'è ancora una parola? C'è un ma, un se%%"Un ma, un se" as nouns: natural?%%]<Is there one more word? Is there a but, an if>?
+[No. Era l'ultima]<No. That was the last one>.
+[Lui la{lo:her} abbraccia per un momento lungo. Poi la{lo:her} lascia]<He hugs her for a long moment. Then he lets her go>.
+---
+QI: Di chi è il cantiere adesso? | Del padre di Davide | *Di tutto il paese | Degli inglesi || Whose is the boatyard now? | Davide's father's | The whole town's | The English people's
+QI: Cosa vuole Tess da Luca? | *Una domanda | Una valigia | I soldi || What does Tess want from Luca? | A question | A suitcase | The money
+QI: Cosa non dice Tess? | Che parte presto | Che la barca è bella | *Che non parte davvero || What does Tess not say? | That she's leaving early | That the boat is beautiful | That she isn't really leaving

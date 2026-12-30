@@ -1,0 +1,52 @@
+it: Una parola
+en: One Word
+new: potere; volere; dovere; aiutare; lavoro; soldi; problema; facile; domani; cantiere; o
+grammar: Can, want to, must
+body: *Posso* (I can), *voglio* (I want) and *devo* (I have to) go in front of a second verb, which stays in its base form: *posso aiutare*, *voglio finire*, *devo lavorare*.
+hook: There's one word she doesn't know. She means to look it up tomorrow.
+teaser: Tomorrow: a storm, a kitchen with no lights, and two very short words.
+---
+"[Luca, voglio parlare con te]<Luca, I want to talk to you>," says Tess at the boatyard.
+"[Oggi non posso]<Today I can't>," says Luca. "§[Devo lavorare]<I have to work>."
+"[E domani]<And tomorrow>?"
+"[Domani devo lavorare]<Tomorrow I have to work>."
+"[E domenica]<And Sunday>?"
+He thinks about it. "[La domenica mangio con la famiglia]<On Sundays I eat with my family>."
+He is sanding a place that is already as smooth as glass.
+"It was only [una cena]<a dinner>, Luca."
+"[Puoi mangiare con chi vuoi]<You can eat with whoever you want>," he says. "[Non è un problema]<It's not a problem>."
+He says it the way other people say *the ship is sinking*.
+
+So Tess is ready for an easier conversation, [e con Davide è facile]<and with Davide it's easy>. [È al tavolo grande con una lettera]<He's at the big table with a letter>, and he looks tragic.
+"§[Posso aiutare]<Can I help>?" she asks.
+"[Sì! Tu puoi aiutare la mia famiglia]<Yes! You can help my family>," says Davide. "[Mia madre e mio padre{father} hanno amici inglesi, e questa è la lettera]<My mother and father have some English friends, and this is the letter>. My English is good for jokes, but not for business. [È un lavoro{lavoro:job} per te]<It's a job for you>. [E ci sono i soldi]<And there's money>."
+"[Non voglio soldi]<I don't want money>. [Voglio aiutare]<I want to help>. [Mi{mi:to me} piace{piacere:is pleasing} aiutare]<I like helping>."
+"[Devi prendere i soldi]<You must take the money>, [o per me è un problema]<or for me it's a problem>. [È un lavoro{lavoro:job} vero]<It's a real job>."
+[Un lavoro{lavoro:job}]<A job>. Nobody has ever called it that before.
+
+[La sera Tess lavora in cucina{kitchen}, con il quaderno verde]<In the evening Tess works in the kitchen, with the green notebook>. [Legge, scrive, legge ancora]<She reads, she writes, she reads again>.
+[Non è facile]<It isn't easy>. [Una parola italiana può essere due parole inglesi, o niente]<One Italian word can be two English words, or nothing>. *Old*, she writes. She looks at it. *Old, or ancient, or historic*? [O questa o quella]<This one or that one>. You have to hold each word up to the light. And when you find the one that fits, there is a small click that only you can hear.
+[Dopo due ore Tess sente una voce]<After two hours Tess hears a voice>, humming. It is hers.
+"[Siete ancora insieme, tu e quella lettera]<Are you still together, you and that letter>?" says [zia Rosa]<Aunt Rosa>. "[Devi dormire]<You have to sleep>."
+"[Domani dormo]<Tomorrow I'll sleep>. [Zia, a me{me} piace{is pleasing} questo lavoro{lavoro:work}]<Aunt Rosa, I like this work>."
+"[Per i soldi]<For the money>?"
+"[No, non per i soldi]<No, not for the money>. I think I'm good at it."
+[Zia Rosa guarda lei, guarda il quaderno]<Aunt Rosa looks at her, she looks at the notebook>, and she kisses the top of her head.
+
+At midnight there is only one line that she doesn't like. [È facile, ma c'è una parola che Tess non ricorda]<It's easy, but there's one word that Tess doesn't remember>. *The purchase and development of the [cantiere]*.
+[Cantiere]. [Nel quaderno non c'è]<It isn't in the notebook>. The old dictionary says *building site*. It also gives a second meaning, but there is a coffee stain on it.
+Davide's father builds hotels. [Un cantiere può essere questo, forse]<A "cantiere" can be that, maybe>. [Ma non è una parola facile]<But it isn't an easy word>, and there wasn't a click.
+[Posso fare una domanda a Luca]<I can ask Luca a question>, she thinks. [Domani]. She writes *building site*, and beside [cantiere] she puts a tiny pencil question mark.
+
+[Ma il giorno dopo Davide è qui]<But the next day Davide is here>, at ten to seven.
+"[Noi due]<The two of us>," he says, reading it standing up, "we are a very good team!" [Poi vede la parola cantiere]<Then he sees the word "cantiere">, and the little question mark.
+"I wasn't sure about that one," says Tess. "[È un problema]<Is it a problem>?"
+Davide looks at the page a little longer than he needs to.
+"[Un problema? No]<A problem? No>," he says. "They'll understand." [E mette{puts} i soldi sul tavolo]<And he puts the money on the table>.
+The door opens. [Luca vede i soldi. Vede lui, vede lei, insieme]<Luca sees the money. He sees him, he sees her, together>.
+"[Buongiorno a voi]<Good morning to you both>," he says. [E chiude{closes} la porta]<And he closes the door>, from the outside.
+Tess forgets all about the question mark.
+---
+Q: What does Tess discover about herself? | She can't type | *She loves this kind of work | She wants to build hotels
+Q: What does her old dictionary say about "cantiere"? | *Building site | Boatyard | Nothing at all
+QI: Cosa fa Tess per Davide? | *Un lavoro con le parole | Una cena | Un caffè || What does Tess do for Davide? | A job with words | A dinner | A coffee

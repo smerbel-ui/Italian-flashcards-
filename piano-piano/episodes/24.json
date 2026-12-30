@@ -1,0 +1,1004 @@
+{
+ "schemaVersion": 1,
+ "episode": 24,
+ "title": {
+  "it": "Solo una barca",
+  "en": "Only a Boat"
+ },
+ "newWords": [
+  {
+   "lemma": "prima",
+   "pos": "word",
+   "meaning": "before"
+  },
+  {
+   "lemma": "bambino",
+   "pos": "noun",
+   "meaning": "child"
+  },
+  {
+   "lemma": "sogno",
+   "pos": "noun",
+   "meaning": "dream"
+  },
+  {
+   "lemma": "felice",
+   "pos": "adjective",
+   "meaning": "happy"
+  },
+  {
+   "lemma": "diverso",
+   "pos": "adjective",
+   "meaning": "different"
+  },
+  {
+   "lemma": "stesso",
+   "pos": "adjective",
+   "meaning": "same"
+  },
+  {
+   "lemma": "mondo",
+   "pos": "noun",
+   "meaning": "world"
+  },
+  {
+   "lemma": "scegliere",
+   "pos": "verb",
+   "meaning": "to choose"
+  },
+  {
+   "lemma": "allora",
+   "pos": "word",
+   "meaning": "then, so"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "It’s late, and the whole town is asleep. In June, Tess looked at this page and understood one word. Now she reads slowly, without a dictionary.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "It’s late, and the whole town is asleep.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"dorme","lang":"it","lemma":"dormire","meaning":"sleeps","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "In June, Tess looked at this page and understood one word.",
+     "tokens": [
+        {"text":"In June","lang":"en","post":", "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"looked at this page and understood one word","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "Now she reads slowly, without a dictionary.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"post":", "},
+        {"text":"senza","lang":"it","lemma":"senza","meaning":"without","new":false,"post":" "},
+        {"text":"dizionario","lang":"it","lemma":"dizionario","meaning":"dictionary","new":false,"extra":true,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "When you arrived, the boat was only a boat.",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "When you arrived, the boat was only a boat.",
+     "tokens": [
+        {"text":"Quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"sei","lang":"it","lemma":"essere","meaning":"you are","new":false,"post":" "},
+        {"text":"arrivata","lang":"it","lemma":"arrivare","meaning":"arrived","new":false,"post":", "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "The same words, and another world. Tess reads it one more time. Her heart is going fast. Then she cries, and while she cries, she laughs.\nHe wrote it in June. Before that night on the sea. Before the festival. Before everything.\nSo he already knew, she thinks. And I didn’t.",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "The same words, and another world.",
+     "tokens": [
+        {"text":"Le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stesse","lang":"it","lemma":"stesso","meaning":"same","new":true,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Tess reads it one more time.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"legge","lang":"it","lemma":"leggere","meaning":"reads","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"phrase":"una volta: once","post":" "},
+        {"text":"volta","lang":"it","lemma":"volta","meaning":"time (one time","new":false,"phrase":"una volta: once","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "Her heart is going fast.",
+     "check": "Meant as \"her heart is racing\". \"Batte forte\" is safer.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"suo","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"cuore","lang":"it","lemma":"cuore","meaning":"heart","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"post":" "},
+        {"text":"forte","lang":"it","lemma":"forte","meaning":"strong","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "translation": "Then she cries, and while she cries, she laughs.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"piange","lang":"it","lemma":"piangere","meaning":"cries","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"mentre","lang":"it","lemma":"mentre","meaning":"while","new":false,"post":" "},
+        {"text":"piange","lang":"it","lemma":"piangere","meaning":"cries","new":false,"post":", "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "newLine": true,
+     "translation": "He wrote it in June.",
+     "tokens": [
+        {"text":"He wrote it in June","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "Before that night on the sea.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":true,"phrase":"prima di: before","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"phrase":"prima di: before","post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"notte","lang":"it","lemma":"notte","meaning":"night","new":false,"post":" "},
+        {"text":"sul","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "Before the festival.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"festa","lang":"it","lemma":"festa","meaning":"festival","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "Before everything.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"phrase":"prima di: before","post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"phrase":"prima di: before","post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "So he already knew, she thinks.",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":true,"post":" "},
+        {"text":"lui","lang":"it","lemma":"lui","meaning":"he","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"sapeva","lang":"it","lemma":"sapere","meaning":"knew","new":false,"post":" "},
+        {"text":"già","lang":"it","lemma":"già","meaning":"already","new":false,"post":", "},
+        {"text":"she thinks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "And I didn’t.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"no","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "She thinks about the girl in June. She came here for one summer, and for no one.\nBefore the summer Tess was different. She had a job ready, a life ready. She wasn’t sad. But she wasn’t happy, and she didn’t tell anyone. Did she really want that life? No.\nShe picks up the pen. She writes under Luca’s words.\nAs a child I had a dream. I wanted to understand all the words in the world.\nThat child had a notebook, a red one, full of words from maps and cereal boxes. For her a different word was a different world. She was a happy child. Then someone said: a dream isn’t a job. And the child believed everyone, and closed the notebook.\nTess looks at the green notebook. It’s the same dream. The dream was here. The sea is the same, the sky is the same, but she is different.\n“I was happy then, and I didn’t know it,” she says to the lamp. “Now I’m happy, and I’m afraid. I’ve fallen in love.”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "She thinks about the girl in June.",
+     "tokens": [
+        {"text":"She thinks about the girl in June","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "She came here for one summer, and for no one.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"venuta","lang":"it","lemma":"venire","meaning":"came","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "Before the summer Tess was different.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"post":" "},
+        {"text":"dell’","lang":"it","lemma":"di","meaning":"of the","new":false},
+        {"text":"estate","lang":"it","lemma":"estate","meaning":"summer","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"diversa","lang":"it","lemma":"diverso","meaning":"different","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "She had a job ready, a life ready.",
+     "tokens": [
+        {"text":"Aveva","lang":"it","lemma":"avere","meaning":"had","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"job","new":false,"post":" "},
+        {"text":"pronto","lang":"it","lemma":"pronto","meaning":"ready","new":false,"post":", "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":" "},
+        {"text":"pronta","lang":"it","lemma":"pronto","meaning":"ready","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "She wasn’t sad.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"triste","lang":"it","lemma":"triste","meaning":"sad","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "But she wasn’t happy, and she didn’t tell anyone.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"felice","lang":"it","lemma":"felice","meaning":"happy","new":true,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"diceva","lang":"it","lemma":"dire","meaning":"was saying","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "translation": "Did she really want that life?",
+     "tokens": [
+        {"text":"Voleva","lang":"it","lemma":"volere","meaning":"wanted","new":false,"post":" "},
+        {"text":"davvero","lang":"it","lemma":"davvero","meaning":"really","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"vita","lang":"it","lemma":"vita","meaning":"life","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "translation": "No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "newLine": true,
+     "translation": "She picks up the pen.",
+     "tokens": [
+        {"text":"She picks up the pen","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "She writes under Luca’s words.",
+     "tokens": [
+        {"text":"Scrive","lang":"it","lemma":"scrivere","meaning":"writes","new":false,"post":" "},
+        {"text":"sotto","lang":"it","lemma":"sotto","meaning":"under","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "As a child I had a dream.",
+     "tokens": [
+        {"text":"Da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"bambina","lang":"it","lemma":"bambino","meaning":"child","new":true,"post":" "},
+        {"text":"avevo","lang":"it","lemma":"avere","meaning":"I had","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sogno","lang":"it","lemma":"sogno","meaning":"dream","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "I wanted to understand all the words in the world.",
+     "tokens": [
+        {"text":"Volevo","lang":"it","lemma":"volere","meaning":"I wanted","new":false,"post":" "},
+        {"text":"capire","lang":"it","lemma":"capire","meaning":"to understand","new":false,"post":" "},
+        {"text":"tutte","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"del","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "newLine": true,
+     "translation": "That child had a notebook, a red one, full of words from maps and cereal boxes.",
+     "tokens": [
+        {"text":"Quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"bambina","lang":"it","lemma":"bambino","meaning":"child","new":false,"post":" "},
+        {"text":"aveva","lang":"it","lemma":"avere","meaning":"had","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":", "},
+        {"text":"a red one, full of words from maps and cereal boxes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "For her a different word was a different world.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"diversa","lang":"it","lemma":"diverso","meaning":"different","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":false,"post":" "},
+        {"text":"diverso","lang":"it","lemma":"diverso","meaning":"different","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "She was a happy child.",
+     "tokens": [
+        {"text":"Era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bambina","lang":"it","lemma":"bambino","meaning":"child","new":false,"post":" "},
+        {"text":"felice","lang":"it","lemma":"felice","meaning":"happy","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s16",
+     "translation": "Then someone said: a dream isn’t a job.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":false,"extra":true,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"detto","lang":"it","lemma":"dire","meaning":"said","new":false,"post":": "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sogno","lang":"it","lemma":"sogno","meaning":"dream","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavoro","meaning":"job","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s17",
+     "translation": "And the child believed everyone, and closed the notebook.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"bambina","lang":"it","lemma":"bambino","meaning":"child","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"creduto","lang":"it","lemma":"credere","meaning":"believed","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"chiuso","lang":"it","lemma":"chiudere","meaning":"closed","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s18",
+     "newLine": true,
+     "translation": "Tess looks at the green notebook.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"verde","lang":"it","lemma":"verde","meaning":"green","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s19",
+     "translation": "It’s the same dream.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stesso","lang":"it","lemma":"stesso","meaning":"same","new":false,"post":" "},
+        {"text":"sogno","lang":"it","lemma":"sogno","meaning":"dream","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s20",
+     "translation": "The dream was here.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sogno","lang":"it","lemma":"sogno","meaning":"dream","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s21",
+     "translation": "The sea is the same, the sky is the same, but she is different.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mare","lang":"it","lemma":"mare","meaning":"sea","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stesso","lang":"it","lemma":"stesso","meaning":"same","new":false,"post":", "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cielo","lang":"it","lemma":"cielo","meaning":"sky","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"stesso","lang":"it","lemma":"stesso","meaning":"same","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"diversa","lang":"it","lemma":"diverso","meaning":"different","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s22",
+     "newLine": true,
+     "translation": "“I was happy then, and I didn’t know it,” she says to the lamp.",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":false,"pre":"“","post":" "},
+        {"text":"ero","lang":"it","lemma":"essere","meaning":"I was","new":false,"post":" "},
+        {"text":"felice","lang":"it","lemma":"felice","meaning":"happy","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"sapevo","lang":"it","lemma":"sapere","meaning":"I knew","new":false,"post":",” "},
+        {"text":"she says to the lamp","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s23",
+     "translation": "“Now I’m happy, and I’m afraid.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"pre":"“","post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"felice","lang":"it","lemma":"felice","meaning":"happy","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":" "},
+        {"text":"paura","lang":"it","lemma":"paura","meaning":"fear","new":false,"phrase":"ho paura: I’m afraid (I “have fear”)","post":"."}
+       ]
+    },
+    {
+     "id": "p4s24",
+     "translation": "I’ve fallen in love.”",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"innamorata","lang":"it","lemma":"innamorarsi","meaning":"in love","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "“I woke up,” says Aunt Rosa from the stairs. “There was a voice.” She sees the paper, she sees Tess’s eyes, and she asks nothing.\n“Aunt Rosa, have they already sold the boatyard?”\n“At the festival that’s what they said. But the papers are for the thirty-first. Before that, they’re only words. The town is selling, and the town chooses.”\nOnly words, thinks Tess. But words are my world.\n“Then the town can choose someone else,” she says.\n“You’re brave, my dear,” says Rosa. She has to look out of the window for a moment. “In the hospital, your grandmother talked only about that boat. Then…” And she ties her dressing gown like a soldier. “I’ll make the coffee.”",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "“I woke up,” says Aunt Rosa from the stairs.",
+     "tokens": [
+        {"text":"Mi","lang":"it","lemma":"mi","meaning":"me","new":false,"pre":"“","post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"svegliata","lang":"it","lemma":"svegliarsi","meaning":"woke up","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"from the stairs","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "“There was a voice.”",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false,"pre":"“"},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "She sees the paper, she sees Tess’s eyes, and she asks nothing.",
+     "tokens": [
+        {"text":"Vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"carta","lang":"it","lemma":"carta","meaning":"paper","new":false,"post":", "},
+        {"text":"vede","lang":"it","lemma":"vedere","meaning":"sees","new":false,"post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"and she asks nothing","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“Aunt Rosa, have they already sold the boatyard?”",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"pre":"“","post":", "},
+        {"text":"hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"già","lang":"it","lemma":"già","meaning":"already","new":false,"post":" "},
+        {"text":"venduto","lang":"it","lemma":"vendere","meaning":"sold","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "newLine": true,
+     "translation": "“At the festival that’s what they said.",
+     "tokens": [
+        {"text":"Alla","lang":"it","lemma":"a","meaning":"to the","new":false,"pre":"“","post":" "},
+        {"text":"festa","lang":"it","lemma":"festa","meaning":"festival","new":false,"post":" "},
+        {"text":"hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"detto","lang":"it","lemma":"dire","meaning":"said","new":false,"post":" "},
+        {"text":"così","lang":"it","lemma":"così","meaning":"so","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "But the papers are for the thirty-first.",
+     "tokens": [
+        {"text":"But the papers are for the thirty-first","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "translation": "Before that, they’re only words.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"post":", "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "The town is selling, and the town chooses.”",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"vende","lang":"it","lemma":"vendere","meaning":"sells","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"sceglie","lang":"it","lemma":"scegliere","meaning":"chooses","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "newLine": true,
+     "translation": "Only words, thinks Tess.",
+     "tokens": [
+        {"text":"Solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":", "},
+        {"text":"thinks","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "But words are my world.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mio","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "newLine": true,
+     "translation": "“Then the town can choose someone else,” she says.",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"scegliere","lang":"it","lemma":"scegliere","meaning":"to choose","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s12",
+     "newLine": true,
+     "translation": "“You’re brave, my dear,” says Rosa.",
+     "tokens": [
+        {"text":"Hai","lang":"it","lemma":"avere","meaning":"you have","new":false,"pre":"“","post":" "},
+        {"text":"coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":false,"post":", "},
+        {"text":"cara","lang":"it","lemma":"caro","meaning":"dear","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s13",
+     "translation": "She has to look out of the window for a moment.",
+     "tokens": [
+        {"text":"She has to look out of the window for a moment","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s14",
+     "translation": "“In the hospital, your grandmother talked only about that boat.",
+     "tokens": [
+        {"text":"In","lang":"it","lemma":"in","meaning":"in","new":false,"pre":"“","post":" "},
+        {"text":"ospedale","lang":"it","lemma":"ospedale","meaning":"hospital","new":false,"post":", "},
+        {"text":"tua","lang":"it","lemma":"tuo","meaning":"your","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"parlava","lang":"it","lemma":"parlare","meaning":"was speaking","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s15",
+     "translation": "Then…”",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p5s16",
+     "translation": "And she ties her dressing gown like a soldier.",
+     "tokens": [
+        {"text":"And she ties her dressing gown like a soldier","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s17",
+     "translation": "“I’ll make the coffee.”",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":false,"pre":"“","post":" "},
+        {"text":"io","lang":"it","lemma":"io","meaning":"I","new":false,"post":" "},
+        {"text":"preparo","lang":"it","lemma":"preparare","meaning":"I prepare","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "Tess can call Luca, or she can write another letter. But she can’t choose for Luca. She can only choose what she does herself.\nShe has a key, a notebook and a week. She turns the page and starts a list.\n“One. Write to the English people: I got one word wrong.\nTwo. Tell the truth to the whole town.\nThree. Find the money.”\nShe looks at number three for a while, and gives it two question marks.\n“And Luca?” says Rosa, who is reading over her shoulder.\n“First the boatyard,” says Tess. But when Rosa turns round to the coffee, she writes one more, very small.\n“Four. A kiss.”\nIt’s only a wish. She crosses it out. Not very hard.",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "Tess can call Luca, or she can write another letter.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"chiamare","lang":"it","lemma":"chiamare","meaning":"to call","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":", "},
+        {"text":"o","lang":"it","lemma":"o","meaning":"or","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"scrivere","lang":"it","lemma":"scrivere","meaning":"to write","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"altra","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"lettera","lang":"it","lemma":"lettera","meaning":"letter","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "translation": "But she can’t choose for Luca.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"scegliere","lang":"it","lemma":"scegliere","meaning":"to choose","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "She can only choose what she does herself.",
+     "tokens": [
+        {"text":"Può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"scegliere","lang":"it","lemma":"scegliere","meaning":"to choose","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"fare","lang":"it","lemma":"fare","meaning":"to do","new":false,"post":" "},
+        {"text":"lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "newLine": true,
+     "translation": "She has a key, a notebook and a week.",
+     "tokens": [
+        {"text":"Ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"chiave","lang":"it","lemma":"chiave","meaning":"key","new":false,"post":", "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"quaderno","lang":"it","lemma":"quaderno","meaning":"notebook","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"settimana","lang":"it","lemma":"settimana","meaning":"week","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "She turns the page and starts a list.",
+     "tokens": [
+        {"text":"She turns the page and starts a list","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“One.",
+     "tokens": [
+        {"text":"One","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "Write to the English people: I got one word wrong.",
+     "tokens": [
+        {"text":"Scrivere","lang":"it","lemma":"scrivere","meaning":"to write","new":false,"post":" "},
+        {"text":"agli","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"inglesi","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":": "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"sbagliato","lang":"it","lemma":"sbagliare","meaning":"made a mistake","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "Two.",
+     "tokens": [
+        {"text":"Two","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "Tell the truth to the whole town.",
+     "tokens": [
+        {"text":"Dire","lang":"it","lemma":"dire","meaning":"to say","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"verità","lang":"it","lemma":"verità","meaning":"truth","new":false,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "newLine": true,
+     "translation": "Three.",
+     "tokens": [
+        {"text":"Three","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "translation": "Find the money.”",
+     "tokens": [
+        {"text":"Trovare","lang":"it","lemma":"trovare","meaning":"to find","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "newLine": true,
+     "translation": "She looks at number three for a while, and gives it two question marks.",
+     "tokens": [
+        {"text":"She looks at number three for a while, and gives it two question marks","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“And Luca?” says Rosa, who is reading over her shoulder.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"Luca","lang":"name","post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"who is reading over her shoulder","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "newLine": true,
+     "translation": "“First the boatyard,” says Tess.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "translation": "But when Rosa turns round to the coffee, she writes one more, very small.",
+     "tokens": [
+        {"text":"But when","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"turns round to the coffee, she writes one more, very small","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "newLine": true,
+     "translation": "“Four.",
+     "tokens": [
+        {"text":"Four","lang":"en","pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s17",
+     "translation": "A kiss.”",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bacio","lang":"it","lemma":"bacio","meaning":"kiss","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s18",
+     "newLine": true,
+     "translation": "It’s only a wish.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"solo","lang":"it","lemma":"solo","meaning":"alone","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"desiderio","lang":"it","lemma":"desiderio","meaning":"wish","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s19",
+     "translation": "She crosses it out.",
+     "tokens": [
+        {"text":"She crosses it out","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s20",
+     "translation": "Not very hard.",
+     "tokens": [
+        {"text":"Not very hard","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "How things used to be",
+  "body": "For how things were, or what used to happen, Italian has a softer past: *ero* (I was), *era* (he, she or it was), *avevo* (I had), *volevo* (I wanted). It paints the background. It doesn’t say when something began or ended.",
+  "examples": [
+   {
+    "sentence": "p2s1",
+    "translation": "When you arrived, the boat was only a boat."
+   },
+   {
+    "sentence": "p4s11",
+    "translation": "As a child I had a dream."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "it",
+   "prompt": "Cosa dice Luca nel quaderno?",
+   "options": [
+    "La barca è vecchia",
+    "Prima di Tess, la barca era solo una barca",
+    "Vuole vendere la barca"
+   ],
+   "answer": 1,
+   "promptEn": "What does Luca say in the notebook?",
+   "optionsEn": [
+    "The boat is old",
+    "Before Tess, the boat was only a boat",
+    "He wants to sell the boat"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Qual è il vecchio sogno di Tess?",
+   "options": [
+    "Capire tutte le parole del mondo",
+    "Comprare una barca",
+    "Tornare in Australia"
+   ],
+   "answer": 0,
+   "promptEn": "What is Tess’s old dream?",
+   "optionsEn": [
+    "To understand all the words in the world",
+    "To buy a boat",
+    "To go back to Australia"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Chi può scegliere cosa fare con il cantiere?",
+   "options": [
+    "Davide",
+    "Zia Rosa",
+    "Il paese"
+   ],
+   "answer": 2,
+   "promptEn": "Who can choose what to do with the boatyard?",
+   "optionsEn": [
+    "Davide",
+    "Aunt Rosa",
+    "The town"
+   ]
+  }
+ ],
+ "hook": "She doesn’t call him. She picks up the pen and starts a list.",
+ "teaser": "Tomorrow: the whole town in one small café, and Tess on a chair."
+}

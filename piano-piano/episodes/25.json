@@ -1,0 +1,955 @@
+{
+ "schemaVersion": 1,
+ "episode": 25,
+ "title": {
+  "it": "Davanti a tutti",
+  "en": "In Front of Everyone"
+ },
+ "newWords": [
+  {
+   "lemma": "idea",
+   "pos": "noun",
+   "meaning": "idea"
+  },
+  {
+   "lemma": "ascoltare",
+   "pos": "verb",
+   "meaning": "to listen"
+  },
+  {
+   "lemma": "provare",
+   "pos": "verb",
+   "meaning": "to try"
+  },
+  {
+   "lemma": "firmare",
+   "pos": "verb",
+   "meaning": "to sign"
+  },
+  {
+   "lemma": "qualcuno",
+   "pos": "word",
+   "meaning": "someone"
+  },
+  {
+   "lemma": "ogni",
+   "pos": "word",
+   "meaning": "every"
+  },
+  {
+   "lemma": "abbastanza",
+   "pos": "word",
+   "meaning": "enough"
+  },
+  {
+   "lemma": "importante",
+   "pos": "adjective",
+   "meaning": "important"
+  },
+  {
+   "lemma": "gente",
+   "pos": "noun",
+   "meaning": "people"
+  },
+  {
+   "lemma": "continuare",
+   "pos": "verb",
+   "meaning": "to continue"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "On Sunday evening everyone has come. There are people at every table, and there are children under the tables. Aunt Rosa has made coffee for the whole town. Piero is sitting next to the doctor, who has a hand on his wrist.\nTess climbs onto a chair. She looks for her courage.\n“Dear friends, listen, please,” she says.\nNobody listens.\n“LISTEN!” says Aunt Rosa. And the whole town listens.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "On Sunday evening everyone has come.",
+     "tokens": [
+        {"text":"Domenica","lang":"it","lemma":"domenica","meaning":"Sunday","new":false,"post":" "},
+        {"text":"sera","lang":"it","lemma":"sera","meaning":"evening","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"venuti","lang":"it","lemma":"venire","meaning":"came","new":false,"post":" "},
+        {"text":"tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "There are people at every table, and there are children under the tables.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"gente","lang":"it","lemma":"gente","meaning":"people","new":true,"post":" "},
+        {"text":"a","lang":"it","lemma":"a","meaning":"to","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":true,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ci","lang":"it","lemma":"ci","meaning":"there","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"bambini","lang":"it","lemma":"bambino","meaning":"children","new":false,"post":" "},
+        {"text":"sotto","lang":"it","lemma":"sotto","meaning":"under","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"tavoli","lang":"it","lemma":"tavolo","meaning":"tables","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "Aunt Rosa has made coffee for the whole town.",
+     "tokens": [
+        {"text":"Zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"preparato","lang":"it","lemma":"preparare","meaning":"prepared","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "translation": "Piero is sitting next to the doctor, who has a hand on his wrist.",
+     "tokens": [
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"seduto","lang":"it","lemma":"sedersi","meaning":"sat down","new":false,"post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"al","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"medico","lang":"it","lemma":"medico","meaning":"doctor","new":false,"post":", "},
+        {"text":"who has a hand on his wrist","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "Tess climbs onto a chair.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"climbs onto a chair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "She looks for her courage.",
+     "tokens": [
+        {"text":"Cerca","lang":"it","lemma":"cercare","meaning":"looks for","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"coraggio","lang":"it","lemma":"coraggio","meaning":"courage","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“Dear friends, listen, please,” she says.",
+     "tokens": [
+        {"text":"Cari","lang":"it","lemma":"caro","meaning":"dear","new":false,"pre":"“","post":" "},
+        {"text":"amici","lang":"it","lemma":"amico","meaning":"friends","new":false,"post":", "},
+        {"text":"ascoltate","lang":"it","lemma":"ascoltare","meaning":"listen","new":true,"post":", "},
+        {"text":"per favore","lang":"it","lemma":"per favore","meaning":"please","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s8",
+     "newLine": true,
+     "translation": "Nobody listens.",
+     "tokens": [
+        {"text":"Nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"post":" "},
+        {"text":"ascolta","lang":"it","lemma":"ascoltare","meaning":"listens","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s9",
+     "newLine": true,
+     "translation": "“LISTEN!” says Aunt Rosa.",
+     "tokens": [
+        {"text":"ASCOLTATE","lang":"it","lemma":"ascoltare","meaning":"listen","new":false,"pre":"“","post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s10",
+     "translation": "And the whole town listens.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"ascolta","lang":"it","lemma":"ascoltare","meaning":"listens","new":false,"post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "“Before the festival I got one word wrong,” says Tess. “A small word, but an important one. Then I saw that it was important, and I said nothing. It’s my fault.”\nHer voice is small, but she continues.\n“This week I wrote to the English people. They didn’t know that someone works in that boatyard every day. They’ve already answered, yesterday.” She holds up the letter. “They aren’t signing. They never wanted this.”\nPeople look at Davide, by the coffee machine. He isn’t happy, but he doesn’t go out.\n“But Davide’s father can try with someone else. So we have to try too. I have an idea.”\n“What idea?” asks the woman with the tomatoes.\n“The town is selling, and we buy. All together.”\nSomeone laughs. “That’s not an idea, it’s a dream!”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "“Before the festival I got one word wrong,” says Tess.",
+     "tokens": [
+        {"text":"Prima","lang":"it","lemma":"prima","meaning":"before","new":false,"pre":"“","post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"festa","lang":"it","lemma":"festa","meaning":"festival","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"sbagliato","lang":"it","lemma":"sbagliare","meaning":"made a mistake","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "“A small word, but an important one.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"importante","lang":"it","lemma":"importante","meaning":"important","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "Then I saw that it was important, and I said nothing.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"visto","lang":"it","lemma":"vedere","meaning":"seen","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"era","lang":"it","lemma":"essere","meaning":"was","new":false,"post":" "},
+        {"text":"importante","lang":"it","lemma":"importante","meaning":"important","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"detto","lang":"it","lemma":"dire","meaning":"said","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "It’s my fault.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"colpa","lang":"it","lemma":"colpa","meaning":"fault","new":false,"phrase":"colpa mia: my fault","post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"phrase":"colpa mia: my fault","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "Her voice is small, but she continues.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"sua","lang":"it","lemma":"suo","meaning":"his","new":false,"post":" "},
+        {"text":"voce","lang":"it","lemma":"voce","meaning":"voice","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"piccola","lang":"it","lemma":"piccolo","meaning":"small","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"continua","lang":"it","lemma":"continuare","meaning":"continues","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "newLine": true,
+     "translation": "“This week I wrote to the English people.",
+     "tokens": [
+        {"text":"Questa","lang":"it","lemma":"questo","meaning":"this","new":false,"pre":"“","post":" "},
+        {"text":"settimana","lang":"it","lemma":"settimana","meaning":"week","new":false,"post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"scritto","lang":"it","lemma":"scrivere","meaning":"written","new":false,"post":" "},
+        {"text":"agli","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"inglesi","lang":"it","lemma":"inglese","meaning":"English","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "They didn’t know that someone works in that boatyard every day.",
+     "tokens": [
+        {"text":"Loro","lang":"it","lemma":"loro","meaning":"they","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sapevano","lang":"it","lemma":"sapere","meaning":"knew","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":true,"post":" "},
+        {"text":"lavora","lang":"it","lemma":"lavorare","meaning":"works","new":false,"post":" "},
+        {"text":"in","lang":"it","lemma":"in","meaning":"in","new":false,"post":" "},
+        {"text":"quel","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "They’ve already answered, yesterday.”",
+     "tokens": [
+        {"text":"Hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"già","lang":"it","lemma":"già","meaning":"already","new":false,"post":" "},
+        {"text":"risposto","lang":"it","lemma":"rispondere","meaning":"answered","new":false,"post":", "},
+        {"text":"ieri","lang":"it","lemma":"ieri","meaning":"yesterday","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "translation": "She holds up the letter.",
+     "tokens": [
+        {"text":"She holds up the letter","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "“They aren’t signing.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"firmano","lang":"it","lemma":"firmare","meaning":"sign","new":true,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "translation": "They never wanted this.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"hanno","lang":"it","lemma":"avere","meaning":"have","new":false,"post":" "},
+        {"text":"mai","lang":"it","lemma":"mai","meaning":"never","new":false,"post":" "},
+        {"text":"voluto","lang":"it","lemma":"volere","meaning":"wanted","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "newLine": true,
+     "translation": "People look at Davide, by the coffee machine.",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"gente","lang":"it","lemma":"gente","meaning":"people","new":false,"post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":", "},
+        {"text":"by the coffee machine","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s13",
+     "translation": "He isn’t happy, but he doesn’t go out.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"contento","lang":"it","lemma":"contento","meaning":"happy","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"esce","lang":"it","lemma":"uscire","meaning":"goes out","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s14",
+     "newLine": true,
+     "translation": "“But Davide’s father can try with someone else.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"padre","lang":"it","lemma":"padre","meaning":"father","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Davide","lang":"name","post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":" "},
+        {"text":"provare","lang":"it","lemma":"provare","meaning":"to try","new":true,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"altro","lang":"it","lemma":"altro","meaning":"other","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s15",
+     "translation": "So we have to try too.",
+     "tokens": [
+        {"text":"Allora","lang":"it","lemma":"allora","meaning":"then","new":false,"post":" "},
+        {"text":"dobbiamo","lang":"it","lemma":"dovere","meaning":"we have to","new":false,"post":" "},
+        {"text":"provare","lang":"it","lemma":"provare","meaning":"to try","new":false,"post":" "},
+        {"text":"anche","lang":"it","lemma":"anche","meaning":"also","new":false,"post":" "},
+        {"text":"noi","lang":"it","lemma":"noi","meaning":"we","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s16",
+     "translation": "I have an idea.”",
+     "tokens": [
+        {"text":"Ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"idea","lang":"it","lemma":"idea","meaning":"idea","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s17",
+     "newLine": true,
+     "translation": "“What idea?” asks the woman with the tomatoes.",
+     "tokens": [
+        {"text":"Che","lang":"it","lemma":"che","meaning":"that","new":false,"pre":"“","post":" "},
+        {"text":"idea","lang":"it","lemma":"idea","meaning":"idea","new":false,"post":"?” "},
+        {"text":"asks the woman with the tomatoes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s18",
+     "newLine": true,
+     "translation": "“The town is selling, and we buy.",
+     "tokens": [
+        {"text":"Il","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"vende","lang":"it","lemma":"vendere","meaning":"sells","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"noi","lang":"it","lemma":"noi","meaning":"we","new":false,"post":" "},
+        {"text":"compriamo","lang":"it","lemma":"comprare","meaning":"we buy","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s19",
+     "translation": "All together.”",
+     "tokens": [
+        {"text":"Tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":" "},
+        {"text":"insieme","lang":"it","lemma":"insieme","meaning":"together","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s20",
+     "newLine": true,
+     "translation": "Someone laughs.",
+     "tokens": [
+        {"text":"Qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":false,"post":" "},
+        {"text":"ride","lang":"it","lemma":"ridere","meaning":"laughs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p2s21",
+     "translation": "“That’s not an idea, it’s a dream!”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"idea","lang":"it","lemma":"idea","meaning":"idea","new":false,"post":", "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"sogno","lang":"it","lemma":"sogno","meaning":"dream","new":false,"post":"!”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "Now all the people are talking. Tess gets a verb wrong, and three people correct it, and then they start correcting each other. She continues.\n“Every boat in this town came out of that door,” she says. “One has my grandmother’s name. For Luca that boatyard is the most important thing in the world. And every family is important. Every family puts in what it can.”\n“It’s a lovely idea, for people without money,” says the priest. “Are we ready? And if the money isn’t enough?”\n“I don’t know if it’s enough,” says Tess. “But we have a week to try.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "Now all the people are talking.",
+     "tokens": [
+        {"text":"Adesso","lang":"it","lemma":"adesso","meaning":"now","new":false,"post":" "},
+        {"text":"tutta","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"gente","lang":"it","lemma":"gente","meaning":"people","new":false,"post":" "},
+        {"text":"parla","lang":"it","lemma":"parlare","meaning":"speaks","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Tess gets a verb wrong, and three people correct it, and then they start correcting each other.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"gets a verb wrong, and three people correct it, and then they start correcting each other","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "She continues.",
+     "tokens": [
+        {"text":"Lei","lang":"it","lemma":"lei","meaning":"she","new":false,"post":" "},
+        {"text":"continua","lang":"it","lemma":"continuare","meaning":"continues","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“Every boat in this town came out of that door,” she says.",
+     "tokens": [
+        {"text":"Ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"pre":"“","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":" "},
+        {"text":"paese","lang":"it","lemma":"paese","meaning":"town","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"uscita","lang":"it","lemma":"uscire","meaning":"went out","new":false,"post":" "},
+        {"text":"da","lang":"it","lemma":"da","meaning":"from","new":false,"post":" "},
+        {"text":"quella","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "“One has my grandmother’s name.",
+     "tokens": [
+        {"text":"Una","lang":"it","lemma":"un","meaning":"a","new":false,"pre":"“","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"mia","lang":"it","lemma":"mio","meaning":"my","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "translation": "For Luca that boatyard is the most important thing in the world.",
+     "tokens": [
+        {"text":"Per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"quel","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"cosa","lang":"it","lemma":"cosa","meaning":"what","new":false,"post":" "},
+        {"text":"più","lang":"it","lemma":"più","meaning":"more","new":false,"post":" "},
+        {"text":"importante","lang":"it","lemma":"importante","meaning":"important","new":false,"post":" "},
+        {"text":"del","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"mondo","lang":"it","lemma":"mondo","meaning":"world","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "translation": "And every family is important.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"importante","lang":"it","lemma":"importante","meaning":"important","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "Every family puts in what it can.”",
+     "tokens": [
+        {"text":"Ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":" "},
+        {"text":"mette","lang":"it","lemma":"mettere","meaning":"puts","new":false,"post":" "},
+        {"text":"quello","lang":"it","lemma":"quello","meaning":"that","new":false,"post":" "},
+        {"text":"che","lang":"it","lemma":"che","meaning":"that","new":false,"post":" "},
+        {"text":"può","lang":"it","lemma":"potere","meaning":"can","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "“It’s a lovely idea, for people without money,” says the priest.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bella","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"idea","lang":"it","lemma":"idea","meaning":"idea","new":false,"post":", "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"gente","lang":"it","lemma":"gente","meaning":"people","new":false,"post":" "},
+        {"text":"senza","lang":"it","lemma":"senza","meaning":"without","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":",” "},
+        {"text":"says the priest","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "“Are we ready?",
+     "tokens": [
+        {"text":"Siamo","lang":"it","lemma":"essere","meaning":"we are","new":false,"pre":"“","post":" "},
+        {"text":"pronti","lang":"it","lemma":"pronto","meaning":"ready","new":false,"post":"?"}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "translation": "And if the money isn’t enough?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"se","lang":"it","lemma":"se","meaning":"if","new":false,"post":" "},
+        {"text":"i","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"soldi","lang":"it","lemma":"soldi","meaning":"money","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"abbastanza","lang":"it","lemma":"abbastanza","meaning":"enough","new":true,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "newLine": true,
+     "translation": "“I don’t know if it’s enough,” says Tess.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"lo","lang":"it","lemma":"lo","meaning":"it","new":false,"post":" "},
+        {"text":"so","lang":"it","lemma":"sapere","meaning":"I know","new":false,"post":" "},
+        {"text":"se","lang":"it","lemma":"se","meaning":"if","new":false,"post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"abbastanza","lang":"it","lemma":"abbastanza","meaning":"enough","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "translation": "“But we have a week to try.”",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"abbiamo","lang":"it","lemma":"avere","meaning":"we have","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"settimana","lang":"it","lemma":"settimana","meaning":"week","new":false,"post":" "},
+        {"text":"per","lang":"it","lemma":"per","meaning":"for","new":false,"post":" "},
+        {"text":"provare","lang":"it","lemma":"provare","meaning":"to try","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "“I’ve thought enough,” says Piero from his chair. “Let’s try!”\nSilence. Then the man with the hat gets up. For two weeks he has eaten his croissant without a word. Slowly he takes off his hat, which nobody has ever seen him do.\n“Where do I sign?” he says.\nAnd he signs. Then a woman signs, then another family, then a whole table. Sofia signs twice, and the doctor has to explain to her why she can’t.\n“It still isn’t enough,” says Rosa. She puts the key on top of the paper, so that nothing blows away. It’s the key to the boatyard. “But almost. Keep going!”",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "“I’ve thought enough,” says Piero from his chair.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"ho","lang":"it","lemma":"avere","meaning":"I have","new":false,"post":" "},
+        {"text":"pensato","lang":"it","lemma":"pensare","meaning":"thought","new":false,"post":" "},
+        {"text":"abbastanza","lang":"it","lemma":"abbastanza","meaning":"enough","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Piero","lang":"name","post":" "},
+        {"text":"from his chair","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "“Let’s try!”",
+     "tokens": [
+        {"text":"Proviamo","lang":"it","lemma":"provare","meaning":"we try","new":false,"pre":"“","post":"!”"}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "newLine": true,
+     "translation": "Silence.",
+     "tokens": [
+        {"text":"Silenzio","lang":"it","lemma":"silenzio","meaning":"silence","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "translation": "Then the man with the hat gets up.",
+     "tokens": [
+        {"text":"Then the man with the hat gets up","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "For two weeks he has eaten his croissant without a word.",
+     "tokens": [
+        {"text":"For two weeks he has eaten his croissant without a word","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "Slowly he takes off his hat, which nobody has ever seen him do.",
+     "tokens": [
+        {"text":"Slowly he takes off his hat, which nobody has ever seen him do","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "“Where do I sign?” he says.",
+     "tokens": [
+        {"text":"Dove","lang":"it","lemma":"dove","meaning":"where","new":false,"pre":"“","post":" "},
+        {"text":"firmo","lang":"it","lemma":"firmare","meaning":"I sign","new":false,"post":"?” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "And he signs.",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"firma","lang":"it","lemma":"firmare","meaning":"signs","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s9",
+     "translation": "Then a woman signs, then another family, then a whole table.",
+     "tokens": [
+        {"text":"Poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"firma","lang":"it","lemma":"firmare","meaning":"signs","new":false,"post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"donna","lang":"it","lemma":"donna","meaning":"woman","new":false,"post":", "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"altra","lang":"it","lemma":"altro","meaning":"other","new":false,"post":" "},
+        {"text":"famiglia","lang":"it","lemma":"famiglia","meaning":"family","new":false,"post":", "},
+        {"text":"poi","lang":"it","lemma":"poi","meaning":"then","new":false,"post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"all","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"tavolo","lang":"it","lemma":"tavolo","meaning":"table","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s10",
+     "translation": "Sofia signs twice, and the doctor has to explain to her why she can’t.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"firma","lang":"it","lemma":"firmare","meaning":"signs","new":false,"post":" "},
+        {"text":"due","lang":"it","lemma":"due","meaning":"two","new":false,"post":" "},
+        {"text":"volte","lang":"it","lemma":"volta","meaning":"times","new":false,"post":", "},
+        {"text":"and the doctor has to explain to her why she can’t","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s11",
+     "newLine": true,
+     "translation": "“It still isn’t enough,” says Rosa.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"abbastanza","lang":"it","lemma":"abbastanza","meaning":"enough","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Rosa","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s12",
+     "translation": "She puts the key on top of the paper, so that nothing blows away.",
+     "tokens": [
+        {"text":"She puts the key on top of the paper, so that nothing blows away","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s13",
+     "translation": "It’s the key to the boatyard.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"chiave","lang":"it","lemma":"chiave","meaning":"key","new":false,"post":" "},
+        {"text":"del","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"cantiere","lang":"it","lemma":"cantiere","meaning":"boatyard","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s14",
+     "translation": "“But almost.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"pre":"“","post":" "},
+        {"text":"quasi","lang":"it","lemma":"quasi","meaning":"almost","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s15",
+     "translation": "Keep going!”",
+     "tokens": [
+        {"text":"Continuate","lang":"it","lemma":"continuare","meaning":"keep going","new":false,"post":"!”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "Tess is still on the chair when she feels the wind.\nWhile Tess was speaking, someone opened the door. Everyone was listening, and nobody saw anything.\nThere’s someone near the door. He is still in his work clothes, and he looks as if he has driven all night.\nHe has arrived late, but he has arrived.\nLuca has heard every word. He doesn’t smile. But he doesn’t leave. He closes the door and sits down.\n“Go on,” he says.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "Tess is still on the chair when she feels the wind.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"ancora","lang":"it","lemma":"ancora","meaning":"still","new":false,"post":" "},
+        {"text":"sulla","lang":"it","lemma":"su","meaning":"on the","new":false,"post":" "},
+        {"text":"sedia","lang":"it","lemma":"sedia","meaning":"chair","new":false,"extra":true,"post":" "},
+        {"text":"quando","lang":"it","lemma":"quando","meaning":"when","new":false,"post":" "},
+        {"text":"sente","lang":"it","lemma":"sentire","meaning":"hears","new":false,"post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"vento","lang":"it","lemma":"vento","meaning":"wind","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "newLine": true,
+     "translation": "While Tess was speaking, someone opened the door.",
+     "tokens": [
+        {"text":"Mentre","lang":"it","lemma":"mentre","meaning":"while","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"parlava","lang":"it","lemma":"parlare","meaning":"was speaking","new":false,"post":", "},
+        {"text":"qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"aperto","lang":"it","lemma":"aprire","meaning":"opened","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "Everyone was listening, and nobody saw anything.",
+     "tokens": [
+        {"text":"Tutti","lang":"it","lemma":"tutto","meaning":"everyone","new":false,"post":" "},
+        {"text":"ascoltavano","lang":"it","lemma":"ascoltare","meaning":"were listening","new":false,"post":", "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"nessuno","lang":"it","lemma":"nessuno","meaning":"no one","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"visto","lang":"it","lemma":"vedere","meaning":"seen","new":false,"post":" "},
+        {"text":"niente","lang":"it","lemma":"niente","meaning":"nothing","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "There’s someone near the door.",
+     "tokens": [
+        {"text":"C’","lang":"it","lemma":"ci","meaning":"there","new":false},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"qualcuno","lang":"it","lemma":"qualcuno","meaning":"someone","new":false,"post":" "},
+        {"text":"vicino","lang":"it","lemma":"vicino","meaning":"near","new":false,"post":" "},
+        {"text":"alla","lang":"it","lemma":"a","meaning":"to the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "He is still in his work clothes, and he looks as if he has driven all night.",
+     "tokens": [
+        {"text":"He is still in his work clothes, and he looks as if he has driven all night","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "newLine": true,
+     "translation": "He has arrived late, but he has arrived.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"arrivato","lang":"it","lemma":"arrivare","meaning":"arrived","new":false,"post":" "},
+        {"text":"tardi","lang":"it","lemma":"tardi","meaning":"late","new":false,"post":", "},
+        {"text":"ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"arrivato","lang":"it","lemma":"arrivare","meaning":"arrived","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "Luca has heard every word.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"sentito","lang":"it","lemma":"sentire","meaning":"heard","new":false,"post":" "},
+        {"text":"ogni","lang":"it","lemma":"ogni","meaning":"every","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "translation": "He doesn’t smile.",
+     "tokens": [
+        {"text":"He doesn’t smile","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "But he doesn’t leave.",
+     "tokens": [
+        {"text":"Ma","lang":"it","lemma":"ma","meaning":"but","new":false,"post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"va","lang":"it","lemma":"andare","meaning":"goes","new":false,"phrase":"va via: goes out, goes away","post":" "},
+        {"text":"via","lang":"it","lemma":"via","meaning":"away","new":false,"extra":true,"phrase":"va via: goes out, goes away","post":"."}
+       ]
+    },
+    {
+     "id": "p5s10",
+     "translation": "He closes the door and sits down.",
+     "tokens": [
+        {"text":"Chiude","lang":"it","lemma":"chiudere","meaning":"closes","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"porta","lang":"it","lemma":"porta","meaning":"door","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"si","lang":"it","lemma":"si","meaning":"himself","new":false,"phrase":"si siede: sits down","post":" "},
+        {"text":"siede","lang":"it","lemma":"sedersi","meaning":"sits down","new":false,"phrase":"si siede: sits down","post":"."}
+       ]
+    },
+    {
+     "id": "p5s11",
+     "newLine": true,
+     "translation": "“Go on,” he says.",
+     "tokens": [
+        {"text":"Continua","lang":"it","lemma":"continuare","meaning":"continues","new":false,"pre":"“","post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Two pasts together",
+  "body": "The two past tenses work as a team. The soft one says what was going on (*parlava*, *ascoltavano*). The other says what suddenly happened (*ha aperto*).",
+  "examples": [
+   {
+    "sentence": "p5s2",
+    "translation": "While Tess was speaking, someone opened the door."
+   },
+   {
+    "sentence": "p5s3",
+    "translation": "Everyone was listening, and nobody saw anything."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "it",
+   "prompt": "Cosa hanno risposto gli inglesi?",
+   "options": [
+    "Che non firmano",
+    "Che comprano tutto",
+    "Che arrivano domani"
+   ],
+   "answer": 0,
+   "promptEn": "What did the English people answer?",
+   "optionsEn": [
+    "That they aren’t signing",
+    "That they’re buying everything",
+    "That they’re arriving tomorrow"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Qual è l’idea di Tess?",
+   "options": [
+    "Vendere il bar",
+    "Comprare il cantiere tutti insieme",
+    "Tornare a Perth"
+   ],
+   "answer": 1,
+   "promptEn": "What is Tess’s idea?",
+   "optionsEn": [
+    "To sell the café",
+    "To buy the boatyard all together",
+    "To go back to Perth"
+   ]
+  },
+  {
+   "lang": "it",
+   "prompt": "Chi firma per primo?",
+   "options": [
+    "Sofia",
+    "Piero",
+    "L’uomo che non parlava più con Tess"
+   ],
+   "answer": 2,
+   "promptEn": "Who signs first?",
+   "optionsEn": [
+    "Sofia",
+    "Piero",
+    "The man who had stopped talking to Tess"
+   ]
+  }
+ ],
+ "hook": "Someone is standing by the door, still in his work clothes. He has heard everything.",
+ "teaser": "Tomorrow: a long walk, and the hardest conversation of the summer."
+}

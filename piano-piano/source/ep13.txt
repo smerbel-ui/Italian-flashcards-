@@ -1,0 +1,56 @@
+it: Lontano
+en: Far Out
+new: andare; fare; oggi; sole; vento; onda; paura; lontano; cielo; adesso; volta
+grammar: Andare and fare
+body: Two very common verbs that follow their own path. To go: *vado, vai, va, andiamo*. To do or make: *faccio, fai, fa, facciamo*. *Andiamo!* also means "Let's go!", and *fare una domanda* means "to ask a question".
+hook: The engine coughs and stops. The sun is going down, and neither phone has a signal.
+teaser: Tomorrow: a very long night, and one jacket between two.
+---
+"§[Cosa fai oggi]<What are you doing today>?" asks Luca.
+Tess almost drops a cup. [Luca non fa domande]<Luca doesn't ask questions>.
+"[Oggi? Lavoro con te]<Today? I'm working with you>."
+"[No]. [Oggi non lavoriamo]<Today we aren't working>."
+"[Perché]?"
+" He looks at the window. "[È estate, c'è il sole. Andiamo]<It's summer, it's sunny. Let's go>."
+"[Dove andiamo]<Where are we going>?"
+"§[Andiamo lontano]<We're going far>," says Luca.
+Behind the coffee machine, [zia Rosa]<Aunt Rosa> has gone very quiet, so that nobody will notice her.
+
+[Luca ha anche una piccola barca]<Luca also has a little boat>. [Non è nuova e non è bella, ma va]<It isn't new and it isn't beautiful, but it goes>.
+[Il cielo è blu, il mare è blu]<The sky is blue, the sea is blue>. [C'è un vento]<There's a wind>, but only a small one, and it smells of salt. "[Il vento è buono]<The wind is good>," says Luca.
+"[Fai tu%%Used for "you steer". Too vague?%%]<You do it>," says Luca, and he gives her the handle that steers.
+"[Io? Adesso]<Me? Now>?"
+"[Adesso]."
+[Tess ha paura, ma prende]<Tess is afraid, but she takes> it. [La barca va]<The boat goes> left. [La barca va]<The boat goes> right. [Poi la barca fa]<Then the boat makes> a full circle around [un uomo vecchio]<an old man> with a fishing rod, who takes off his hat and prays.
+"[Piano! Vai piano]<Slowly! Go slowly>!" shouts Luca, holding on [con due mani]<with two hands>.
+"[Vado piano]<I'm going slowly>!"
+"[Non è vero]<That's not true>! You drive like my sister!"
+[Poi]<Then> he is laughing. It's the laugh from the [mercato], the low, surprised one. [Forse è il vento, forse è il sole]<Maybe it's the wind, maybe it's the sun>. [Ma questa volta è per lei]<But this time it's for her>.
+
+[Vanno lontano]<They go far>. [Qui il mare è verde]<Here the sea is green>. [Un'onda]<A wave> comes over the side, [e poi un'onda molto grande]<and then a very big wave>, and they are both wet from head to foot.
+"[Ancora una volta]<One more time>!" shouts Tess.
+[Adesso Porto Sereno è piccolo e lontano]<Now Porto Sereno is small and far away>. It's only a white line between [il mare e il cielo]<the sea and the sky>.
+"[Vedi la casa bianca]<Do you see the white house>?" Luca is standing [vicino a lei]<near her>, pointing over her shoulder. "[È la casa di tua zia]<It's your aunt's house>."
+From here she can cover it with one finger. The desk in Perth, and the plastic badge, [sono ancora più{more} lontani]<are even farther away>.
+"[Hai paura del mare]<Are you afraid of the sea>?" he asks her.
+"[No]. [Ho paura di tutto, ma non del mare]<I'm afraid of everything, but not of the sea>."
+[È la prima{first} volta che]<It's the first time that> she has said that to anyone. He doesn't laugh, [e non fa domande]<and he doesn't ask questions>. He only nods, as if she has told him her name.
+
+They eat [pane e limoni]<bread and lemons>. They swim. [Oggi]<Today> there is no clock, and no hour to pay for. [Quando]<When> she looks up, [il sole è vicino al mare]<the sun is near the sea>, and the light is turning gold.
+"[È sera]<It's evening>," says Luca. "[Andiamo a casa]<Let's go home>."
+
+He pulls the cord. The engine coughs.
+"[Cosa fa]<What's it doing>?" asks Tess.
+"[Fa sempre questo%%Said of a boat engine. "Fa sempre così" is more usual.%%]<It always does this>." He pulls it again. It coughs [ancora una volta]<one more time>, and then it stops.
+Now it is very quiet. [Il vento va]<The wind goes> round them, softly. [Le onde sono piccole]<The waves are small>, and they tap on the wood, one after another.
+Luca holds up his phone [al cielo]<to the sky>. It works in the harbour. Out here, it doesn't. Tess tries hers, and there is nothing.
+"Luca?" she says. "[Hai paura]<Are you afraid>?"
+"[No]," he says, too fast.
+"Luca."
+He sits down across from her. [Guarda le onde, il cielo, il sole]<He looks at the waves, the sky, the sun>. Then he looks at Tess.
+"[Adesso]... [sì]," he says.
+[Il sole]<The sun> touches [il mare]<the sea> and goes out, like a lamp.
+---
+Q: What happens when Tess steers? | *She goes round in a circle | She falls in | She finds an island
+Q: What does Tess tell Luca? | That she wants to go home | *That she's afraid of everything except the sea | That she can't swim
+Q: Why can't they get home? | The boat has a hole | There's a storm | *The engine stops

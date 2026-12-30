@@ -52,6 +52,19 @@ const curl = (s) => s
   .replace(/\.\.\./g, "\u2026");
 const isUpper = (c) => /[A-ZÀÈÉÌÒÙ]/.test(c);
 
+// [A. B]<X. Y> is two sentences: treat it as [A]<X>. [B]<Y>
+function splitBrackets(line) {
+  return line.replace(/\[([^\]]+)\]<([^>]*)>/g, (all, it, en) => {
+    const cut = (x) => x.split(/(?<=[.!?]) (?=[A-ZÀÈÉÌÒÙ])/);
+    const a = cut(it), b = cut(en);
+    if (a.length < 2 || a.length !== b.length) return all;
+    return a.map((x, i) => {
+      const end = i < a.length - 1 ? x.match(/[.!?]+$/)[0] : "";
+      return `[${end ? x.slice(0, -end.length) : x}]<${end ? b[i].replace(/[.!?]+$/, "") : b[i]}>${end}`;
+    }).join(" ");
+  });
+}
+
 // Split a line into sentences, keeping [..]<..> stretches whole.
 function splitSentences(line) {
   const out = [];
@@ -206,7 +219,11 @@ for (const f of files) {
   const paragraphs = body.split(/\n\s*\n/).map((block, pi) => {
     const sentences = [];
     block.split("\n").forEach((line, li) => {
-      splitSentences(line.trim()).forEach((src, si) => {
+      // Catch a forgotten bracket here, before it confuses everything after it.
+      if (line.replace(/\[[^\[\]<>]+\](?:<[^\[\]<>]+>)?/g, "").match(/[\[\]<>]/)) {
+        problems.push(`${f}: a bracket is missing in: ${line}`); return;
+      }
+      splitSentences(splitBrackets(line.trim())).forEach((src, si) => {
         const id = `p${pi + 1}s${sentences.length + 1}`;
         const s = parseSentence(src.trim(), `${f} ${id}`);
         finishTokens(s);

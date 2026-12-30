@@ -1,0 +1,76 @@
+it: Domande
+en: Questions
+new: chi; cosa; dove; perché; quando; domanda; sapere; lui; ma; vero
+grammar: Asking questions
+body: To ask a yes-or-no question, just raise your voice at the end: *Parli inglese?* For the rest, put *chi*, *cosa*, *dove*, *quando* or *perché* first. Add *vero?* to the end of a sentence to mean "right?".
+hook: "Sunday. Lunch. You come." And then: "Don't show him the photo."
+teaser: Tomorrow: Sunday lunch, and an old man who has seen a ghost.
+---
+[Tess ha una domanda]<Tess has a question>. In fact [Tess ha molte domande]<Tess has a lot of questions>. She writes them on the back of an old menu, [in italiano]<in Italian>, with help from a dictionary that is older than she is.
+[Chi è questa donna?]<Who is this woman?>
+[Dove trovi una barca come questa?]<Where do you find a boat like this?>
+[Di chi è la barca?]<Whose boat is it?>
+[Quando? Dove? Perché?]<When? Where? Why?>
+"[Cosa hai in mano]<What have you got in your hand>?" says [zia Rosa]<Aunt Rosa>.
+"A list. For [il mercato]<the market>."
+"[Ma]<But> it's Monday," says Rosa.
+
+At the boatyard Luca is working. Tess stands next to him and coughs.
+"[Cosa]?" says Luca.
+"[Ho una domanda]<I have a question>," she says.
+"[Una domanda]<A question>?"
+"[Ho molte domande]<I have a lot of questions>."
+"[Cos'è]<What is it>?" He holds out his [mano], and he reads the menu from top to bottom. Then he takes the pencil from behind his ear, and he corrects it.
+"[Ma]<But>... I want the answers!" says Tess. "Not the spelling! [Tu capisci]<Do you understand>?"
+"[Forse]," says Luca.
+Luca adds an accent [a perché]<to "perché">. He gives her seven out of ten.
+
+She takes back the menu.
+"[Di chi è la barca]<Whose boat is it>?" she reads aloud.
+"[Non so]<I don't know>."
+[Quando]? 1965?"
+"[Non so quando]<I don't know when>."
+"[Perché ha il nome della nonna]<Why does it have my grandmother's name>?"
+"[Non so]<I don't know>."
+"[Cosa sai]<What do you know>, Luca?"
+He thinks about it, and goes on sanding. "[So dov'è il caffè]<I know where the coffee is>," he says. "[So dov'è lo zucchero]<I know where the sugar is>. [E so dov'è il sale]<And I know where the salt is>."
+Tess's mouth falls open. It has been almost three weeks.
+"[Tu sai del sale%%Clear, but would you say "Lo sai del sale"?%%]<You know about the salt>!" she says. "[Perché non parli]<Why don't you speak>? You drank it! All of it! [Perché]?"
+"[È vero]<That's true>," says Luca. "[È una buona domanda]<It's a good question>."
+
+That is too much.
+"§[Perché non parli]<Why don't you speak>?" she says again, louder. "[Tu sai tutto e non parli]<You know everything and you don't speak>! [Sei come un limone]<You're like a lemon>! [Sei bello, ma]<You're beautiful, but>..."
+She stops. She plays the sentence back in her head. All of it was correct. That is the problem.
+Luca has stopped sanding.
+"[Un limone]<A lemon>," he says.
+"[Sì]."
+"[Bello]."
+"[Ma un limone]<But a lemon>," says Tess, with her face on fire.
+He bends over the wood again, a little too late to hide it. [È un sorriso piccolo, ma è un sorriso vero]<It's a small smile, but it's a real smile>.
+
+So she does the thing she has been afraid to do for five [giorni]. She opens the [cornetto] packet and puts [la foto]<the photo> on his bench.
+Luca wipes his [mani] on his shirt, both sides, before he touches it.
+"[È Elena, vero]<It's Elena, right>?" he asks.
+"[Sì]. [È la nonna]<It's Grandma>."
+"[Ha gli occhi di Tess]<She has Tess's eyes>," he says. He seems to be telling the [foto], not her.
+"§[E lui? Chi è lui]<And him? Who is he>?"
+[Luca non parla]<Luca doesn't speak>. He looks at the [ragazzo giovane]<young man> in the photo, at the paint on his arms and [le mani grandi]<the big hands>. [Ma]<But> Tess is looking at the [mani] that are holding the photo. [Sono grandi]<They're big>. There is paint on them too.
+"[Tu sai chi è lui, vero]<You know who he is, right>?" she says quietly.
+
+He gives her back the [foto], very carefully, by its [bianco] edge.
+"[Ho un nonno]<I have a grandfather>," he says at last. "[Lui sa]<He knows>."
+"[Dov'è]<Where is he>? [Quando]... [quando parlo con lui]<when do I talk to him>?"
+"Sunday," says Luca. "Lunch. You come."
+There is a short silence. The waves go in and out.
+"That was English," says Tess.
+"[Non parlo inglese]<I don't speak English>."
+"You just said four words of [inglese]!"
+"[So]<I know> four [parole]," says Luca, and he picks up his sandpaper.
+She is already at the door when he speaks again. He isn't smiling now.
+"Tess. [La foto]<The photo>. Don't show him."
+"[Perché]?"
+[Ma lui non parla]<But he doesn't speak>. It is, after all, only [una domanda]<a question>.
+---
+Q: What does Luca do with Tess's list of questions? | He answers them all | *He corrects the spelling | He throws it away
+Q: What does Luca finally admit? | *That he knew about the salt | That he hates coffee | That he painted the name
+Q: What does Tess notice about the boy in the photo? | He looks sad | *He has the same hands as Luca | He is holding a letter

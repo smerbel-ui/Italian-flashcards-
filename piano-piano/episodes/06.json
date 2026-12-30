@@ -1,0 +1,1043 @@
+{
+ "schemaVersion": 1,
+ "episode": 6,
+ "title": {
+  "it": "Il nome",
+  "en": "The Name"
+ },
+ "newWords": [
+  {
+   "lemma": "lavorare",
+   "pos": "verb",
+   "meaning": "to work"
+  },
+  {
+   "lemma": "guardare",
+   "pos": "verb",
+   "meaning": "to look at"
+  },
+  {
+   "lemma": "trovare",
+   "pos": "verb",
+   "meaning": "to find"
+  },
+  {
+   "lemma": "giorno",
+   "pos": "noun",
+   "meaning": "day"
+  },
+  {
+   "lemma": "mano",
+   "pos": "noun",
+   "meaning": "hand"
+  },
+  {
+   "lemma": "vecchio",
+   "pos": "adjective",
+   "meaning": "old"
+  },
+  {
+   "lemma": "nome",
+   "pos": "noun",
+   "meaning": "name"
+  },
+  {
+   "lemma": "nonna",
+   "pos": "noun",
+   "meaning": "grandmother"
+  },
+  {
+   "lemma": "con",
+   "pos": "word",
+   "meaning": "with"
+  },
+  {
+   "lemma": "questo",
+   "pos": "word",
+   "meaning": "this"
+  }
+ ],
+ "paragraphs": [
+  {
+   "id": "p1",
+   "translation": "So now every day has a shape. In the morning Tess makes coffee. In the afternoon, for one hour, she is at the boatyard.\n“You work with Luca?” says Aunt Rosa, polishing a glass that is already clean.\n“I work with Luca. It’s only for the paint.”\n“For the paint,” Rosa tells the coffee machine.",
+   "sentences": [
+    {
+     "id": "p1s1",
+     "translation": "So now every day has a shape.",
+     "tokens": [
+        {"text":"So now every","lang":"en","post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":true,"post":" "},
+        {"text":"has a shape","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s2",
+     "translation": "In the morning Tess makes coffee.",
+     "tokens": [
+        {"text":"In the morning","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"makes","lang":"en","post":" "},
+        {"text":"caffè","lang":"it","lemma":"caffè","meaning":"coffee","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p1s3",
+     "translation": "In the afternoon, for one hour, she is at the boatyard.",
+     "tokens": [
+        {"text":"In the afternoon, for one hour, she is at the boatyard","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s4",
+     "newLine": true,
+     "translation": "“You work with Luca?” says Aunt Rosa, polishing a glass that is already clean.",
+     "tokens": [
+        {"text":"Lavori","lang":"it","lemma":"lavorare","meaning":"you work","new":true,"pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":true,"post":" "},
+        {"text":"Luca","lang":"name","post":"?” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"zia","lang":"it","lemma":"zia","meaning":"aunt","new":false,"post":" "},
+        {"text":"Rosa","lang":"name","post":", "},
+        {"text":"polishing a glass that is already clean","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p1s5",
+     "newLine": true,
+     "translation": "“I work with Luca.",
+     "tokens": [
+        {"text":"Lavoro","lang":"it","lemma":"lavorare","meaning":"work","new":false,"pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p1s6",
+     "translation": "It’s only for the paint.”",
+     "tokens": [
+        {"text":"It’s only for the paint","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p1s7",
+     "newLine": true,
+     "translation": "“For the paint,” Rosa tells the coffee machine.",
+     "tokens": [
+        {"text":"For the paint","lang":"en","pre":"“","post":",” "},
+        {"text":"Rosa","lang":"name","post":" "},
+        {"text":"tells the coffee machine","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "translation": "By the fourth day her hands hurt. Tess’s hands are blue, and there is dust in her ears. The worst part is that she likes it. She keeps waiting for the feeling to pass.\nLuca shows her how to find the rough places. He closes his eyes and moves one hand over the wood. “Not with your eyes,” he says. “You find everything with your hand.”\nTess closes her eyes. “I find… dust.”\n“Slowly,” says Luca. “Look with your hands.”",
+   "sentences": [
+    {
+     "id": "p2s1",
+     "translation": "By the fourth day her hands hurt.",
+     "tokens": [
+        {"text":"By the fourth","lang":"en","post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":" "},
+        {"text":"her","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":true,"post":" "},
+        {"text":"hurt","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s2",
+     "translation": "Tess’s hands are blue, and there is dust in her ears.",
+     "tokens": [
+        {"text":"Le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":", "},
+        {"text":"and there is dust in her ears","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s3",
+     "translation": "The worst part is that she likes it.",
+     "tokens": [
+        {"text":"The worst part is that she likes it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s4",
+     "translation": "She keeps waiting for the feeling to pass.",
+     "tokens": [
+        {"text":"She keeps waiting for the feeling to pass","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s5",
+     "newLine": true,
+     "translation": "Luca shows her how to find the rough places.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"shows her how to find the rough places","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s6",
+     "translation": "He closes his eyes and moves one hand over the wood.",
+     "tokens": [
+        {"text":"He closes his eyes and moves one","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"over the wood","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s7",
+     "translation": "“Not with your eyes,” he says.",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"gli","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"occhi","lang":"it","lemma":"occhio","meaning":"eyes","new":false,"extra":true,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s8",
+     "translation": "“You find everything with your hand.”",
+     "tokens": [
+        {"text":"Trovi","lang":"it","lemma":"trovare","meaning":"you find","new":true,"pre":"“","post":" "},
+        {"text":"tutto","lang":"it","lemma":"tutto","meaning":"everything","new":false,"extra":true,"post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p2s9",
+     "newLine": true,
+     "translation": "Tess closes her eyes.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"closes her eyes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p2s10",
+     "translation": "“I find… dust.”",
+     "tokens": [
+        {"text":"Trovo","lang":"it","lemma":"trovare","meaning":"I find","new":false,"pre":"“","post":"… "},
+        {"text":"dust","lang":"en","post":".”"}
+       ]
+    },
+    {
+     "id": "p2s11",
+     "newLine": true,
+     "translation": "“Slowly,” says Luca.",
+     "tokens": [
+        {"text":"Piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"pre":"“","post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p2s12",
+     "translation": "“Look with your hands.”",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"look","new":true,"pre":"“","post":" "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"le","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "translation": "He talks a little more now. Not much. Perhaps ten words a day.\n“This is old,” he says, with his thumb on a patch of grey. “This is very old.”\n“And this?”\nHe looks at it for a long time. “This is… blue.”\nThat was a joke. It was a small one, but it was a joke.\n“You talk, talk, talk,” he says on the sixth day, when she is telling him about Perth. “And you don’t work.”\n“I work and I talk. I’m very Italian.”",
+   "sentences": [
+    {
+     "id": "p3s1",
+     "translation": "He talks a little more now.",
+     "tokens": [
+        {"text":"He talks a little more now","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s2",
+     "translation": "Not much.",
+     "tokens": [
+        {"text":"Not much","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s3",
+     "translation": "Perhaps ten words a day.",
+     "tokens": [
+        {"text":"Perhaps ten","lang":"en","post":" "},
+        {"text":"parole","lang":"it","lemma":"parola","meaning":"words","new":false,"post":" "},
+        {"text":"a","lang":"en","post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s4",
+     "newLine": true,
+     "translation": "“This is old,” he says, with his thumb on a patch of grey.",
+     "tokens": [
+        {"text":"Questo","lang":"it","lemma":"questo","meaning":"this","new":true,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":true,"post":",” "},
+        {"text":"he says, with his thumb on a patch of grey","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s5",
+     "translation": "“This is very old.”",
+     "tokens": [
+        {"text":"Questo","lang":"it","lemma":"questo","meaning":"this","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s6",
+     "newLine": true,
+     "translation": "“And this?”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"questo","lang":"it","lemma":"questo","meaning":"this","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p3s7",
+     "newLine": true,
+     "translation": "He looks at it for a long time.",
+     "tokens": [
+        {"text":"He looks at it for a long time","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s8",
+     "translation": "“This is… blue.”",
+     "tokens": [
+        {"text":"Questo","lang":"it","lemma":"questo","meaning":"this","new":false,"pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"… "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s9",
+     "newLine": true,
+     "translation": "That was a joke.",
+     "tokens": [
+        {"text":"That was a joke","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s10",
+     "translation": "It was a small one, but it was a joke.",
+     "tokens": [
+        {"text":"It was a small one, but it was a joke","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p3s11",
+     "newLine": true,
+     "translation": "“You talk, talk, talk,” he says on the sixth day, when she is telling him about Perth.",
+     "tokens": [
+        {"text":"Tu","lang":"it","lemma":"tu","meaning":"you","new":false,"pre":"“","post":" "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":", "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":", "},
+        {"text":"parli","lang":"it","lemma":"parlare","meaning":"you speak","new":false,"post":",” "},
+        {"text":"he says on the sixth","lang":"en","post":" "},
+        {"text":"giorno","lang":"it","lemma":"giorno","meaning":"day","new":false,"post":", "},
+        {"text":"when she is telling him about","lang":"en","post":" "},
+        {"text":"Perth","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p3s12",
+     "translation": "“And you don’t work.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"lavori","lang":"it","lemma":"lavorare","meaning":"you work","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p3s13",
+     "newLine": true,
+     "translation": "“I work and I talk.",
+     "tokens": [
+        {"text":"Io","lang":"it","lemma":"io","meaning":"I","new":false,"pre":"“","post":" "},
+        {"text":"lavoro","lang":"it","lemma":"lavorare","meaning":"work","new":false,"post":" "},
+        {"text":"e","lang":"it","lemma":"e","meaning":"and","new":false,"post":" "},
+        {"text":"parlo","lang":"it","lemma":"parlare","meaning":"I speak","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p3s14",
+     "translation": "I’m very Italian.”",
+     "tokens": [
+        {"text":"Sono","lang":"it","lemma":"essere","meaning":"I am","new":false,"post":" "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"italiana","lang":"it","lemma":"italiano","meaning":"Italian","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "translation": "Sofia comes to the door with a water for them. She looks at her brother. She looks at Tess, and at four hands on one boat.\n“Good morning,” she says, like a person who has found a very good seat at the cinema. “Work well!” And she leaves.\n“She’s a good sister,” says Luca.\n“She’s a good friend,” says Tess.",
+   "sentences": [
+    {
+     "id": "p4s1",
+     "translation": "Sofia comes to the door with a water for them.",
+     "tokens": [
+        {"text":"Sofia","lang":"name","post":" "},
+        {"text":"comes to the door with","lang":"en","post":" "},
+        {"text":"un’","lang":"it","lemma":"un","meaning":"a","new":false},
+        {"text":"acqua","lang":"it","lemma":"acqua","meaning":"water","new":false,"post":" "},
+        {"text":"for them","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s2",
+     "translation": "She looks at her brother.",
+     "tokens": [
+        {"text":"She looks at her","lang":"en","post":" "},
+        {"text":"fratello","lang":"it","lemma":"fratello","meaning":"brother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s3",
+     "translation": "She looks at Tess, and at four hands on one boat.",
+     "tokens": [
+        {"text":"She looks at","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"and at four","lang":"en","post":" "},
+        {"text":"mani","lang":"it","lemma":"mano","meaning":"hands","new":false,"post":" "},
+        {"text":"on one","lang":"en","post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p4s4",
+     "newLine": true,
+     "translation": "“Good morning,” she says, like a person who has found a very good seat at the cinema.",
+     "tokens": [
+        {"text":"Buongiorno","lang":"it","lemma":"buongiorno","meaning":"good morning","new":false,"pre":"“","post":",” "},
+        {"text":"she says, like a person who has found a very good seat at the cinema","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s5",
+     "translation": "“Work well!”",
+     "tokens": [
+        {"text":"Lavorate","lang":"it","lemma":"lavorare","meaning":"you work","new":false,"pre":"“","post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"!”"}
+       ]
+    },
+    {
+     "id": "p4s6",
+     "translation": "And she leaves.",
+     "tokens": [
+        {"text":"And she leaves","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p4s7",
+     "newLine": true,
+     "translation": "“She’s a good sister,” says Luca.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"she is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"buona","lang":"it","lemma":"buono","meaning":"good","new":false,"post":" "},
+        {"text":"sorella","lang":"it","lemma":"sorella","meaning":"sister","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Luca","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p4s8",
+     "newLine": true,
+     "translation": "“She’s a good friend,” says Tess.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"she is","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"buona","lang":"it","lemma":"buono","meaning":"good","new":false,"post":" "},
+        {"text":"amica","lang":"it","lemma":"amico","meaning":"friend","new":false,"post":",” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "translation": "There is more than one blue. Under the new blue there is an old, very old blue. Under that there is a green, and a dark red.\n“Yes!” says Tess. “How… like a tree. One ring, one year.”\n“I don’t understand.”\nShe draws a tree in the dust. Luca looks at the boat, and then at the little tree, and he nods, as if she has said something true.",
+   "sentences": [
+    {
+     "id": "p5s1",
+     "translation": "There is more than one blue.",
+     "tokens": [
+        {"text":"There is more than one","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s2",
+     "translation": "Under the new blue there is an old, very old blue.",
+     "check": "\"Vecchio\" for a colour is simple but odd. \"Antico\"?",
+     "tokens": [
+        {"text":"Under the new","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"there is","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":", "},
+        {"text":"molto","lang":"it","lemma":"molto","meaning":"very","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p5s3",
+     "translation": "Under that there is a green, and a dark red.",
+     "tokens": [
+        {"text":"Under that there is a green, and a dark red","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s4",
+     "newLine": true,
+     "translation": "“Yes!” says Tess.",
+     "tokens": [
+        {"text":"Sì","lang":"it","lemma":"sì","meaning":"yes","new":false,"pre":"“","post":"!” "},
+        {"text":"says","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":"."}
+       ]
+    },
+    {
+     "id": "p5s5",
+     "translation": "“How… like a tree.",
+     "tokens": [
+        {"text":"Come","lang":"it","lemma":"come","meaning":"how","new":false,"pre":"“","post":"… "},
+        {"text":"like a tree","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s6",
+     "translation": "One ring, one year.”",
+     "tokens": [
+        {"text":"One ring, one","lang":"en","post":" "},
+        {"text":"anno","lang":"it","lemma":"anno","meaning":"year","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s7",
+     "newLine": true,
+     "translation": "“I don’t understand.”",
+     "tokens": [
+        {"text":"Non","lang":"it","lemma":"non","meaning":"not","new":false,"pre":"“","post":" "},
+        {"text":"capisco","lang":"it","lemma":"capire","meaning":"I understand","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p5s8",
+     "newLine": true,
+     "translation": "She draws a tree in the dust.",
+     "tokens": [
+        {"text":"She draws","lang":"en","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"tree in the dust","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p5s9",
+     "translation": "Luca looks at the boat, and then at the little tree, and he nods, as if she has said something true.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"barca","lang":"it","lemma":"barca","meaning":"boat","new":false,"post":", "},
+        {"text":"and then at the little tree, and he nods, as if she has said something true","lang":"en","post":"."}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "translation": "It is Tess who finds it.\nShe is working high up at the front, on the left side, with her hand, not with her eyes. Her fingers find a line. It isn’t a crack. A crack doesn’t turn a corner.\n“Luca,” she says. “Look here.”\nLuca looks. He puts his hand where her hand is, and he goes very quiet, even for him.\n“Is it a word?” she whispers.\n“No. It’s a name.”\n“You didn’t know that it had a name?”\nHe shakes his head. “I’ve worked here… two years,” he says. “And it doesn’t have a name.”",
+   "sentences": [
+    {
+     "id": "p6s1",
+     "translation": "It is Tess who finds it.",
+     "tokens": [
+        {"text":"It is","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"who","lang":"en","post":" "},
+        {"text":"trova","lang":"it","lemma":"trovare","meaning":"finds","new":false,"post":" "},
+        {"text":"it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s2",
+     "newLine": true,
+     "translation": "She is working high up at the front, on the left side, with her hand, not with her eyes.",
+     "tokens": [
+        {"text":"She is working high up at the front, on the left side","lang":"en","post":", "},
+        {"text":"con","lang":"it","lemma":"con","meaning":"with","new":false,"post":" "},
+        {"text":"la","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":", "},
+        {"text":"not with her eyes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s3",
+     "translation": "Her fingers find a line.",
+     "tokens": [
+        {"text":"Her fingers","lang":"en","post":" "},
+        {"text":"trovano","lang":"it","lemma":"trovare","meaning":"find","new":false,"post":" "},
+        {"text":"a line","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s4",
+     "translation": "It isn’t a crack.",
+     "tokens": [
+        {"text":"It isn’t a crack","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s5",
+     "translation": "A crack doesn’t turn a corner.",
+     "tokens": [
+        {"text":"A crack doesn’t turn a corner","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s6",
+     "newLine": true,
+     "translation": "“Luca,” she says.",
+     "tokens": [
+        {"text":"Luca","lang":"name","pre":"“","post":",” "},
+        {"text":"she says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s7",
+     "translation": "“Look here.”",
+     "tokens": [
+        {"text":"Guarda","lang":"it","lemma":"guardare","meaning":"look","new":false,"pre":"“","post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s8",
+     "newLine": true,
+     "translation": "Luca looks.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"guarda","lang":"it","lemma":"guardare","meaning":"looks at","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p6s9",
+     "translation": "He puts his hand where her hand is, and he goes very quiet, even for him.",
+     "tokens": [
+        {"text":"He puts his","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"where her","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"is, and he goes very quiet, even for him","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s10",
+     "newLine": true,
+     "translation": "“Is it a word?” she whispers.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"is it","new":false,"pre":"“","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"parola","lang":"it","lemma":"parola","meaning":"word","new":false,"post":"?” "},
+        {"text":"she whispers","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s11",
+     "newLine": true,
+     "translation": "“No.",
+     "tokens": [
+        {"text":"No","lang":"it","lemma":"no","meaning":"no","new":false,"pre":"“","post":"."}
+       ]
+    },
+    {
+     "id": "p6s12",
+     "translation": "It’s a name.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":true,"post":".”"}
+       ]
+    },
+    {
+     "id": "p6s13",
+     "newLine": true,
+     "translation": "“You didn’t know that it had a name?”",
+     "tokens": [
+        {"text":"You didn’t know that it had","lang":"en","pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"?”"}
+       ]
+    },
+    {
+     "id": "p6s14",
+     "newLine": true,
+     "translation": "He shakes his head.",
+     "tokens": [
+        {"text":"He shakes his head","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s15",
+     "translation": "“I’ve worked here… two years,” he says.",
+     "tokens": [
+        {"text":"Lavoro","lang":"it","lemma":"lavorare","meaning":"work","new":false,"pre":"“","post":" "},
+        {"text":"qui","lang":"it","lemma":"qui","meaning":"here","new":false,"post":"… "},
+        {"text":"two","lang":"en","post":" "},
+        {"text":"anni","lang":"it","lemma":"anno","meaning":"years","new":false,"post":",” "},
+        {"text":"he says","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p6s16",
+     "translation": "“And it doesn’t have a name.”",
+     "tokens": [
+        {"text":"E","lang":"it","lemma":"e","meaning":"and","new":false,"pre":"“","post":" "},
+        {"text":"non","lang":"it","lemma":"non","meaning":"not","new":false,"post":" "},
+        {"text":"ha","lang":"it","lemma":"avere","meaning":"has","new":false,"post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":".”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "translation": "After that they don’t talk. They work, little by little. A straight line comes up through the red, and then three short ones. E. A line with a corner. L. They are shoulder to shoulder, and neither of them moves away. E again. N. The hour ended a long time ago, and nobody mentions it.\nA.\nLuca blows away the dust. He wipes a hand across his face and leaves it blue.\n“Elena,” he reads. “It’s a beautiful name. An old name.”\nTess doesn’t answer.\n“Tess? Are you all right?”",
+   "sentences": [
+    {
+     "id": "p7s1",
+     "translation": "After that they don’t talk.",
+     "tokens": [
+        {"text":"After that they don’t talk","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s2",
+     "translation": "They work, little by little.",
+     "tokens": [
+        {"text":"They work","lang":"en","post":", "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":" "},
+        {"text":"piano","lang":"it","lemma":"piano","meaning":"slowly","new":false,"phrase":"piano piano: little by little, nice and slowly","post":"."}
+       ]
+    },
+    {
+     "id": "p7s3",
+     "translation": "A straight line comes up through the red, and then three short ones.",
+     "tokens": [
+        {"text":"A straight line comes up through the red, and then three short ones","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s4",
+     "translation": "E.",
+     "tokens": [
+        {"text":"E","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s5",
+     "translation": "A line with a corner.",
+     "tokens": [
+        {"text":"A line with a corner","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s6",
+     "translation": "L.",
+     "tokens": [
+        {"text":"L","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s7",
+     "translation": "They are shoulder to shoulder, and neither of them moves away.",
+     "tokens": [
+        {"text":"They are shoulder to shoulder, and neither of them moves away","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s8",
+     "translation": "E again.",
+     "tokens": [
+        {"text":"E again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s9",
+     "translation": "N.",
+     "tokens": [
+        {"text":"N","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s10",
+     "translation": "The hour ended a long time ago, and nobody mentions it.",
+     "tokens": [
+        {"text":"The hour ended a long time ago, and nobody mentions it","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s11",
+     "newLine": true,
+     "translation": "A.",
+     "tokens": [
+        {"text":"A","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s12",
+     "newLine": true,
+     "translation": "Luca blows away the dust.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"blows away the dust","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s13",
+     "translation": "He wipes a hand across his face and leaves it blue.",
+     "tokens": [
+        {"text":"He wipes","lang":"en","post":" "},
+        {"text":"una","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"across his face and leaves it","lang":"en","post":" "},
+        {"text":"blu","lang":"it","lemma":"blu","meaning":"blue","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s14",
+     "newLine": true,
+     "translation": "“Elena,” he reads.",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":",” "},
+        {"text":"he reads","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s15",
+     "translation": "“It’s a beautiful name.",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"bel","lang":"it","lemma":"bello","meaning":"beautiful","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p7s16",
+     "translation": "An old name.”",
+     "tokens": [
+        {"text":"Un","lang":"it","lemma":"un","meaning":"a","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"vecchio","lang":"it","lemma":"vecchio","meaning":"old","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p7s17",
+     "newLine": true,
+     "translation": "Tess doesn’t answer.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"doesn’t answer","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p7s18",
+     "newLine": true,
+     "translation": "“Tess?",
+     "tokens": [
+        {"text":"Tess","lang":"name","pre":"“","post":"?"}
+       ]
+    },
+    {
+     "id": "p7s19",
+     "translation": "Are you all right?”",
+     "tokens": [
+        {"text":"Stai","lang":"it","lemma":"stare","meaning":"you are","new":false,"post":" "},
+        {"text":"bene","lang":"it","lemma":"bene","meaning":"well","new":false,"post":"?”"}
+       ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "translation": "She puts her hand flat against the letters. She is thinking of her grandmother, who always smelled of lemons. If anyone asked her about Italy, she said that it was all a long time ago, and got up to wash the dishes.\n“Elena is…” Tess has to start again. “It’s my grandmother’s name.”\n“Tess’s grandmother?”\n“My grandmother. Elena.”\nLuca looks at the name. Then he looks at Tess, as if there might be something written under her paint too.",
+   "sentences": [
+    {
+     "id": "p8s1",
+     "translation": "She puts her hand flat against the letters.",
+     "tokens": [
+        {"text":"She puts her","lang":"en","post":" "},
+        {"text":"mano","lang":"it","lemma":"mano","meaning":"hand","new":false,"post":" "},
+        {"text":"flat against the letters","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s2",
+     "translation": "She is thinking of her grandmother, who always smelled of lemons.",
+     "tokens": [
+        {"text":"She is thinking of her","lang":"en","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":true,"post":", "},
+        {"text":"who always smelled of lemons","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s3",
+     "translation": "If anyone asked her about Italy, she said that it was all a long time ago, and got up to wash the dishes.",
+     "tokens": [
+        {"text":"If anyone asked her about","lang":"en","post":" "},
+        {"text":"Italy","lang":"name","post":", "},
+        {"text":"she said that it was all a long time ago, and got up to wash the dishes","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s4",
+     "newLine": true,
+     "translation": "“Elena is…”",
+     "tokens": [
+        {"text":"Elena","lang":"name","pre":"“","post":" "},
+        {"text":"è","lang":"it","lemma":"essere","meaning":"is","new":false,"post":"…”"}
+       ]
+    },
+    {
+     "id": "p8s5",
+     "translation": "Tess has to start again.",
+     "tokens": [
+        {"text":"Tess","lang":"name","post":" "},
+        {"text":"has to start again","lang":"en","post":"."}
+       ]
+    },
+    {
+     "id": "p8s6",
+     "translation": "“It’s my grandmother’s name.”",
+     "tokens": [
+        {"text":"È","lang":"it","lemma":"essere","meaning":"it is","new":false,"pre":"“","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":" "},
+        {"text":"della","lang":"it","lemma":"di","meaning":"of the","new":false,"post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":".”"}
+       ]
+    },
+    {
+     "id": "p8s7",
+     "newLine": true,
+     "translation": "“Tess’s grandmother?”",
+     "tokens": [
+        {"text":"La","lang":"it","lemma":"il","meaning":"the","new":false,"pre":"“","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":" "},
+        {"text":"di","lang":"it","lemma":"di","meaning":"of","new":false,"post":" "},
+        {"text":"Tess","lang":"name","post":"?”"}
+       ]
+    },
+    {
+     "id": "p8s8",
+     "newLine": true,
+     "translation": "“My grandmother.",
+     "tokens": [
+        {"text":"My","lang":"en","pre":"“","post":" "},
+        {"text":"nonna","lang":"it","lemma":"nonna","meaning":"grandmother","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s9",
+     "translation": "Elena.”",
+     "tokens": [
+        {"text":"Elena","lang":"name","post":".”"}
+       ]
+    },
+    {
+     "id": "p8s10",
+     "newLine": true,
+     "translation": "Luca looks at the name.",
+     "tokens": [
+        {"text":"Luca","lang":"name","post":" "},
+        {"text":"looks at","lang":"en","post":" "},
+        {"text":"il","lang":"it","lemma":"il","meaning":"the","new":false,"post":" "},
+        {"text":"nome","lang":"it","lemma":"nome","meaning":"name","new":false,"post":"."}
+       ]
+    },
+    {
+     "id": "p8s11",
+     "translation": "Then he looks at Tess, as if there might be something written under her paint too.",
+     "tokens": [
+        {"text":"Then he looks at","lang":"en","post":" "},
+        {"text":"Tess","lang":"name","post":", "},
+        {"text":"as if there might be something written under her paint too","lang":"en","post":"."}
+       ]
+    }
+   ]
+  }
+ ],
+ "grammar": {
+  "title": "Verbs in -are",
+  "body": "Most Italian verbs end in *-are*. Take off the ending and add *-o* for “I”, *-i* for “you” and *-a* for “he” or “she”: *lavoro, lavori, lavora*. The same pattern works for *guardare*, *trovare* and *parlare*.",
+  "examples": [
+   {
+    "sentence": "p1s5",
+    "translation": "“I work with Luca."
+   },
+   {
+    "sentence": "p5s9",
+    "translation": "Luca looks at the boat, and then at the little tree, and he nods, as if she has said something true."
+   }
+  ]
+ },
+ "questions": [
+  {
+   "lang": "en",
+   "prompt": "What is the worst part of the work, for Tess?",
+   "options": [
+    "The dust",
+    "She likes it",
+    "Her hands hurt"
+   ],
+   "answer": 1
+  },
+  {
+   "lang": "en",
+   "prompt": "What do they find under the paint?",
+   "options": [
+    "A hole",
+    "A date",
+    "A name"
+   ],
+   "answer": 2
+  },
+  {
+   "lang": "en",
+   "prompt": "Who was Elena?",
+   "options": [
+    "Tess’s grandmother",
+    "Luca’s mother",
+    "Sofia’s best friend"
+   ],
+   "answer": 0
+  }
+ ],
+ "hook": "Under the paint there is a name. It’s her grandmother’s.",
+ "teaser": "Tomorrow: a broken cup, and a photo from 1965."
+}

@@ -1,0 +1,43 @@
+it: Il primo settembre
+en: The First of September
+new: autobus; correre; salire; minuto; ora; mancare; subito; verso
+grammar: Small words before the verb
+body: *Mi*, *ti* and their friends stand before the verb: *ti chiamo* (I'll call you), *mi vedi* (you see me). With *mancare* the picture is turned round: *mi manchi* means "you are missing to me", so "I miss you".
+hook: A blue hand pushes a folded page through the window of a moving bus. "Per Tess."
+teaser: Tomorrow: the last page. This letter arrives.
+---
+[È il primo settembre, è presto, e l'autobus per la città è già in piazza]<It's the first of September, it's early, and the bus to the city is already in the square>.
+[Zia Rosa abbraccia Tess e mette il pane nella sua valigia]<Aunt Rosa hugs Tess and puts some bread in her case>. It's a very small case.
+"[Hai il biglietto? Hai il telefono]<Do you have your ticket? Do you have your phone>? [Studia bene]<Study hard>," she whispers.
+"[Sì, zia]<Yes, Aunt Rosa>. [Ora salgo]<I'm getting on now>."
+Tess looks along the harbour road. [Spera ancora. Non vuole salire]<She's still hoping. She doesn't want to get on>. [Poi sale{salire:gets on}, si siede e guarda dall'ultima finestra%%A bus window is really "il finestrino".%%]<Then she gets on, sits down and looks out of the last window>.
+[Mancano dieci{ten} minuti]<There are ten minutes left>.
+
+At the boatyard, Luca is painting a boat that doesn't need painting. [Sofia arriva correndo]<Sofia arrives running>.
+"[Cosa fai qui]<What are you doing here>?" she shouts. "[Lei è sull'autobus! Ora]<She's on the bus! Now>!"
+"[Ha deciso]<She has decided>," says Luca. "[È libera, e io ho promesso di non chiedere]<She's free, and I promised not to ask>." [Mette il blu dove c'è già il blu]<He puts blue where there's blue already>. "§[Mi manca già]<I miss her already>."
+"§[Ti manca, e l'autobus è ancora in piazza]<You miss her, and the bus is still in the square>!" Sofia shouts for one whole [minuto]. She has been saving it up since June. "[Sei innamorato, e non hai coraggio]<You're in love, and you have no courage>! [Ascolta, questo è importante]<Listen, this is important>! [Il nonno ha messo la sua lettera dentro una barca, e non si è mai perdonato]<Grandpa put his letter inside a boat, and he never forgave himself>! [E tu? Dove metti la tua]<And you? Where will you put yours>? [Se non chiedi, lei non può restare]<If you don't ask, she can't stay>. [Chiedi! Chiedi ora, subito]<Ask! Ask now, right away>!"
+Luca looks at the boat. He looks at his blue hand.
+"[Una carta]<Some paper>," he says. "[Subito]<Right away>!"
+"[Finalmente]<At last>!" shouts Sofia, at the ceiling.
+
+[Scrive per tre minuti]<He writes for three minutes>. [Non sceglie le parole, non prova, non cambia niente]<He doesn't choose the words, he doesn't practise, he doesn't change anything>. [Non è perfetto{perfect}, ma è abbastanza]<It isn't perfect, but it's enough>.
+[E ora corre]<And now he runs>.
+[Corre verso il porto, verso il bar, verso la piazza]<He runs towards the harbour, towards the café, towards the square>. [La gente apre le finestre]<People open their windows>. "[Corri subito, Luca]<Run right now, Luca>!" shouts the woman with the tomatoes. Even the thin orange cat gets out of his way.
+[Manca meno di un minuto]<There's less than a minute left>. [È il minuto più lungo dell'estate]<It's the longest minute of the summer>.
+[L'autobus parte]<The bus leaves>.
+
+[Tess guarda il mare che va via]<Tess watches the sea going away>. [Mi manchi, pensa]<I miss you, she thinks>. [Il mare è diverso senza Luca]<The sea is different without Luca>. It's ridiculous. She'll be back this evening.
+[Poi sente una voce]<Then she hears a voice>.
+[Qualcuno corre verso l'autobus]<Someone is running towards the bus>. He runs badly, the way he dances. [Ha una carta in mano]<He has a piece of paper in his hand>.
+"[Tess! Apri]<Tess! Open it>!"
+[Lei apre subito la finestra]<She opens the window right away>. "Luca! [Cosa]<What>..."
+[Lui non può parlare, ma continua a correre]<He can't speak, but he keeps running>. [Mancano due passi, manca un passo]<Two steps to go, one step to go>...
+[E una mano blu arriva alla finestra, e lascia una lettera nella mano di Tess]<And a blue hand reaches the window, and leaves a letter in Tess's hand>.
+[Poi la strada sale{salire:climbs}, e Luca è sempre più piccolo]<Then the road climbs, and Luca is smaller and smaller>.
+Tess turns the paper over. [Ci sono solo due parole]<There are only two words>.
+[Per]<For> Tess.
+---
+QI: Cosa fa Luca quando arriva Sofia? | Dorme | *Lavora a una barca | Scrive una lettera || What is Luca doing when Sofia arrives? | Sleeping | Working on a boat | Writing a letter
+QI: Perché corre Luca? | *Vuole dare una lettera a Tess | È tardi per il lavoro | Cerca Sofia || Why is Luca running? | He wants to give Tess a letter | He's late for work | He's looking for Sofia
+QI: Quando torna Tess? | Mai | A settembre dell'anno dopo | *Questa sera || When is Tess coming back? | Never | In September of next year | This evening

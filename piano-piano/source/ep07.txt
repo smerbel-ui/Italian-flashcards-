@@ -1,0 +1,46 @@
+it: Una foto
+en: A Photograph
+new: piccolo; grande; nuovo; giovane; bianco; foto; donna; uomo; in; forse
+grammar: Adjectives that match
+body: An adjective changes to match its noun. With a masculine noun it's *piccolo*, with a feminine noun it's *piccola*: *il porto è piccolo*, *la casa è piccola*. Adjectives in *-e*, like *grande* and *giovane*, are the same for both.
+hook: The man beside her grandmother isn't her grandfather.
+teaser: Tomorrow: market day, too many lemons, and a stranger in a white shirt.
+---
+"[Zia]<Aunt Rosa>," says Tess that evening, as if it doesn't matter at all, "[la barca ha un nome]<the boat has a name>."
+Rosa is drying cups. "[Sì]? [Molte barche hanno un nome]<A lot of boats have a name>."
+"[Il nome è Elena]<The name is Elena>."
+The cup hits the floor. It breaks into one [grande] piece and about a hundred [piccoli] ones.
+"[Scusa]," says Rosa. "My [mani] are wet. Elena. [È{it is} un nome]<It's a name>... it's a very common name, Tess."
+"[Come la nonna]<Like Grandma>."
+"[Sì]. [Come la nonna]<Like Grandma>." Rosa is on her knees now, with a brush, and Tess can't see her face. "[Forse]... [forse] somebody just liked it."
+"[Forse]," says Tess.
+Rosa sweeps the same clean tile three times. For [una donna]<a woman> who talks to her coffee machine, she is suddenly very quiet.
+
+§[La casa di zia Rosa è piccola e bianca]<Aunt Rosa's house is small and white>, and it sits on top of the café like a hat. Tess's room has [una piccola]<a small> window, a bed, and [un grande]<a big> cupboard that doesn't close.
+At midnight she is still awake. She lies there and thinks about [il nome]<the name>. Then she gets up, [piano piano]<very quietly>, and opens the cupboard.
+There are blankets, and a radio, and one red shoe. At the back [Tess trova]<Tess finds> a box. And [in] the box there are hundreds of [foto].
+
+She sits on the floor with a torch [e guarda]<and looks>.
+[Una foto di zia Rosa, giovane]<A photo of Aunt Rosa, young>, with very [grandi] glasses. [La sorella di zia Rosa]<Aunt Rosa's sister>, who is Tess's mother, on a beach, [giovane] and cross. [Un uomo con una barca]<A man with a boat>. [Una donna con un cornetto]<A woman with a croissant>, for some reason. [Un uomo e una donna]<A man and a woman> on a [bianco] scooter, both of them shouting.
+The [foto] at the top are [nuove]. Then they are not so [nuove]. Then they are [vecchie], and the colours have gone soft. [Piano piano]<Little by little>, Tess goes back through the [anni].
+
+The last one is [una foto molto piccola]<a very small photo> with a [bianco] edge. She holds it under the light.
+§[Il porto è piccolo]<The harbour is small> and out of focus, but she knows that wall. She knows that church. [È{it is} Porto Sereno]<It's Porto Sereno>.
+[La donna nella foto è giovane]<The woman in the photo is young>. She has a [bianco] dress, and the wind has blown her hair across her face, and she is laughing so hard that she has blurred.
+Tess has never seen her [nonna] laugh like that. [La nonna]<Grandma> smiled politely, like somebody waiting for a bus.
+But [è{it is} la nonna]<it's Grandma>. It's her nose. It is also, unfortunately, Tess's nose.
+
+Behind her there is [una barca]<a boat>, up on wooden legs. [Non è una barca vecchia]<It isn't an old boat>. [In questa foto la barca è nuova]<In this photo the boat is new>. Tess can't see the colour, and she can't read [il nome]<the name>, but she doesn't need to. She has had her [mani] on that wood every [giorno] for a week.
+
+And beside her [nonna] there is [un uomo]<a man>.
+[È{he is} giovane, forse molto giovane]<He's young, maybe very young>. [È un ragazzo]<He's a boy>, really. [Ha le mani grandi]<He has big hands>, and his sleeves are rolled up, and there is paint on his arms. He isn't looking at the camera. [Guarda la donna]<He's looking at the woman>. He looks at her as if the photographer, and the [porto], and the whole [mare] behind them have not been invited.
+Tess turns over the [foto]. Someone has written on the back [in blu]<in blue>: Elena, Porto Sereno, 1965.
+
+Tess has seen a thousand [foto] of her grandfather. He was [un uomo piccolo]<a small man>, and round, and kind, and he had no hair at twenty-two.
+She looks again at [il ragazzo con le mani grandi]<the boy with the big hands>.
+"[Tu non sei il nonno]<You're not Grandpa>," she whispers. "[Sei un amico]<Are you a friend>? [Un buon amico, forse]<A good friend, maybe>?"
+[Il ragazzo nella foto]<The boy in the photo> goes on looking at Elena. [Un uomo giovane, una donna giovane, una barca nuova]<A young man, a young woman, a new boat>. It's 1965, and something is about to happen, and nobody [in] this family has ever said one [parola] about it.
+---
+Q: How does Rosa react to the name on the boat? | She laughs | *She drops a cup | She calls Luca
+Q: Where does Tess find the photo? | *In a box in the cupboard | In the boat | Behind the coffee machine
+Q: What is strange about the photo? | The boat is missing | Her grandmother looks sad | *The man isn't Tess's grandfather
